@@ -1,18 +1,18 @@
 {
-  "startedAt": "2026-11-29T02:05:44.400Z",
+  "startedAt": "2026-11-29T17:54:05.192Z",
   "model": "gemini:gemini-3.5-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 7,
+            "results": 8,
             "errors": []
           },
           "bing": {
@@ -21,25 +21,27 @@
             "errors": []
           },
           "duckduckgo": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
+            "ok": 1,
+            "results": 10,
+            "errors": [
+              "원신 픽업 기원 일정: HTTP 202"
+            ]
           }
         },
         "pagesFetched": 6,
         "pageErrors": 0,
-        "irrelevant": 13,
+        "irrelevant": 12,
         "newsResolved": 6,
         "official": 0,
-        "results": 22,
+        "results": 17,
         "pages": 6
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 7,
+      "accepted": 7,
       "rejected": [],
       "search": {
         "providers": {
@@ -59,20 +61,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
-        "irrelevant": 25,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 15,
         "newsResolved": 5,
         "official": 0,
         "results": 23,
-        "pages": 6
+        "pages": 5
       }
     },
     {
       "game": "zzz",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
@@ -94,10 +96,10 @@
         },
         "pagesFetched": 6,
         "pageErrors": 0,
-        "irrelevant": 28,
+        "irrelevant": 20,
         "newsResolved": 6,
         "official": 0,
-        "results": 24,
+        "results": 23,
         "pages": 6
       }
     },
@@ -111,7 +113,7 @@
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 24,
+            "results": 23,
             "errors": []
           },
           "bing": {
@@ -121,13 +123,13 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 23,
+            "results": 24,
             "errors": []
           }
         },
         "pagesFetched": 6,
         "pageErrors": 0,
-        "irrelevant": 33,
+        "irrelevant": 23,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -137,14 +139,14 @@
     {
       "game": "nikke",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 23,
+            "results": 20,
             "errors": []
           },
           "bing": {
@@ -160,7 +162,7 @@
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 13,
+        "irrelevant": 10,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -193,7 +195,7 @@
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 18,
+        "irrelevant": 28,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -203,8 +205,8 @@
     {
       "game": "arknights",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
@@ -220,16 +222,16 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 29,
+            "results": 30,
             "errors": []
           }
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 32,
+        "irrelevant": 22,
         "newsResolved": 0,
         "official": 15,
-        "results": 22,
+        "results": 23,
         "pages": 20
       }
     },
@@ -259,7 +261,7 @@
         },
         "pagesFetched": 6,
         "pageErrors": 0,
-        "irrelevant": 29,
+        "irrelevant": 14,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -269,8 +271,8 @@
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -286,13 +288,13 @@
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 19,
+            "results": 20,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 23,
+        "irrelevant": 22,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -325,7 +327,7 @@
         },
         "pagesFetched": 6,
         "pageErrors": 0,
-        "irrelevant": 33,
+        "irrelevant": 23,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -345,7 +347,7 @@
         "하스미",
         "모에"
       ],
-      "posts": 170,
+      "posts": 160,
       "attached": 6,
       "errors": []
     },
@@ -357,8 +359,8 @@
         "그란",
         "알레그리아"
       ],
-      "posts": 80,
-      "attached": 2,
+      "posts": 63,
+      "attached": 0,
       "errors": []
     },
     {
@@ -377,8 +379,8 @@
   "quotaStop": null,
   "stats": {
     "added": 2,
-    "updated": 21,
-    "unchanged": 27
+    "updated": 27,
+    "unchanged": 22
   },
-  "finishedAt": "2026-11-29T02:09:26.437Z"
+  "finishedAt": "2026-11-29T17:57:21.289Z"
 }
