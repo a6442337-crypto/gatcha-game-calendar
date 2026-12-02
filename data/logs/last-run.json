@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-12-01T09:56:41.428Z",
+  "startedAt": "2026-12-02T06:57:54.183Z",
   "model": "gemini:gemini-3.5-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
@@ -17,7 +17,7 @@
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 10,
             "errors": []
           },
           "duckduckgo": {
@@ -26,31 +26,31 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 11,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 0,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 5
+        "pages": 2
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 8,
-      "accepted": 8,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 4,
+            "results": 5,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 10,
             "errors": []
           },
           "duckduckgo": {
@@ -59,26 +59,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 17,
-        "newsResolved": 4,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 19,
+        "newsResolved": 5,
         "official": 0,
-        "results": 21,
-        "pages": 5
+        "results": 22,
+        "pages": 4
       }
     },
     {
       "game": "zzz",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 9,
+            "results": 7,
             "errors": []
           },
           "bing": {
@@ -92,26 +92,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
-        "irrelevant": 20,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 9,
         "newsResolved": 6,
         "official": 0,
-        "results": 23,
-        "pages": 6
+        "results": 21,
+        "pages": 4
       }
     },
     {
       "game": "bluearchive",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 14,
+      "accepted": 14,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 22,
+            "results": 24,
             "errors": []
           },
           "bing": {
@@ -121,24 +121,24 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 24,
+            "results": 23,
             "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
-        "irrelevant": 40,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 31,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 6
+        "pages": 4
       }
     },
     {
       "game": "nikke",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 1,
+      "accepted": 1,
       "rejected": [],
       "search": {
         "providers": {
@@ -158,13 +158,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 20,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 21,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 5
+        "pages": 3
       }
     },
     {
@@ -187,13 +187,13 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 27,
             "errors": []
           }
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 37,
+        "irrelevant": 5,
         "newsResolved": 4,
         "official": 0,
         "results": 25,
@@ -224,26 +224,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 11,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 1,
         "newsResolved": 0,
         "official": 15,
         "results": 22,
-        "pages": 20
+        "pages": 18
       }
     },
     {
       "game": "endfield",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 9,
+            "results": 5,
             "errors": []
           },
           "bing": {
@@ -257,26 +257,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
-        "irrelevant": 14,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 11,
         "newsResolved": 0,
         "official": 0,
-        "results": 25,
-        "pages": 6
+        "results": 23,
+        "pages": 4
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
+      "found": 1,
+      "accepted": 1,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 10,
+            "results": 11,
             "errors": []
           },
           "bing": {
@@ -290,13 +290,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 12,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 1,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 5
+        "pages": 3
       }
     },
     {
@@ -319,17 +319,17 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 29,
+            "results": 28,
             "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
-        "irrelevant": 13,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 19,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 6
+        "pages": 5
       }
     }
   ],
@@ -345,7 +345,7 @@
         "하스미",
         "모에"
       ],
-      "posts": 153,
+      "posts": 143,
       "attached": 6,
       "errors": []
     },
@@ -357,7 +357,7 @@
         "그란",
         "알레그리아"
       ],
-      "posts": 62,
+      "posts": 69,
       "attached": 1,
       "errors": []
     },
@@ -376,9 +376,9 @@
   ],
   "quotaStop": null,
   "stats": {
-    "added": 7,
-    "updated": 22,
-    "unchanged": 17
+    "added": 2,
+    "updated": 13,
+    "unchanged": 30
   },
-  "finishedAt": "2026-12-01T09:59:48.659Z"
+  "finishedAt": "2026-12-02T07:00:56.947Z"
 }
