@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:43:08.869Z",
+  "updatedAt": "2026-12-03T21:03:22.840Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -2677,8 +2677,8 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 38,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 39,
       "history": [
         {
           "at": "2026-11-01T16:04:04.104Z",
@@ -2810,8 +2810,8 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 111,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 113,
       "history": [
         {
           "at": "2026-11-20T02:20:02.010Z",
@@ -2875,7 +2875,7 @@
       "end": "2026-11-24T16:00:00.000Z",
       "allDay": true,
       "confidence": 0.95,
-      "status": "unverified",
+      "status": "confirmed",
       "basis": "official",
       "major": false,
       "rerun": false,
@@ -2887,11 +2887,15 @@
         {
           "title": "원신 7.2 '종말의 서막' 업데이트 총정리 (11월 4일)",
           "url": "https://asecurity.dev/entry/genshin-7-2-launch-guide"
+        },
+        {
+          "title": "원신 7.2 종말의 서막, 11월 4일 업데이트 | 웹진 인벤",
+          "url": "https://www.inven.co.kr/webzine/news/?news=322566&site=indie"
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -4383,8 +4387,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 4,
       "history": [
         {
           "at": "2026-12-01T09:56:41.428Z",
@@ -4443,8 +4447,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 154,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 160,
       "history": [
         {
           "at": "2026-11-30T02:43:14.224Z",
@@ -4608,11 +4612,15 @@
         {
           "title": "스타레일 픽업 일정 · 이벤트 워프 이력 | BannerHistory",
           "url": "https://bannerhistory.app/ko/hsr-pickup-history"
+        },
+        {
+          "title": "붕괴: 스타레일 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/hsr/"
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-01T09:56:41.428Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -5867,8 +5875,8 @@
         "at": "2026-11-25T05:55:42.720Z"
       },
       "firstSeen": "2026-11-10T17:04:46.203Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 45,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 46,
       "history": [
         {
           "at": "2026-11-18T18:06:42.836Z",
@@ -5917,8 +5925,8 @@
         }
       ],
       "firstSeen": "2026-11-20T02:20:02.010Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 12,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 13,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -5958,8 +5966,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 10,
       "history": []
     },
     {
@@ -5988,8 +5996,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 20,
       "history": []
     },
     {
@@ -6651,8 +6659,8 @@
         }
       ],
       "firstSeen": "2026-11-05T17:26:32.911Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-19T18:18:57.113Z",
@@ -6894,6 +6902,48 @@
       "history": []
     },
     {
+      "id": "e3a84e4add59",
+      "game": "arknights",
+      "server": "kr",
+      "type": "event",
+      "title": "나만의 로도스 아일랜드 팀 최강 라인업 공유 이벤트",
+      "description": "진지 축구 챔피언십 팀 라인업을 캡처하여 댓글로 공유하는 이벤트입니다.",
+      "start": "2026-11-22T15:00:00.000Z",
+      "end": "2026-12-07T14:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.99,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[공식 공지] 나만의 로도스 아일랜드 팀 최강 라인업 공유 이벤트(~12/7)",
+          "url": "https://cafe.naver.com/arknightskor/1250534"
+        }
+      ],
+      "firstSeen": "2026-11-24T20:11:08.464Z",
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 14,
+      "history": [
+        {
+          "at": "2026-11-25T04:13:00.420Z",
+          "start": "2026-11-23T09:11:00.000Z",
+          "end": "2026-12-07T14:59:00.000Z"
+        },
+        {
+          "at": "2026-11-25T19:19:05.170Z",
+          "start": "2026-11-22T15:00:00.000Z",
+          "end": "2026-12-07T14:59:00.000Z"
+        },
+        {
+          "at": "2026-12-03T21:00:01.818Z",
+          "start": "2026-11-23T07:00:00.000Z",
+          "end": "2026-12-07T14:59:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "926d0c3fded1",
       "game": "bluearchive",
       "server": "kr",
@@ -6918,43 +6968,6 @@
       "lastSeen": "2026-11-26T19:03:44.239Z",
       "seenCount": 2,
       "history": []
-    },
-    {
-      "id": "e3a84e4add59",
-      "game": "arknights",
-      "server": "kr",
-      "type": "event",
-      "title": "나만의 로도스 아일랜드 팀 최강 라인업 공유 이벤트",
-      "description": "진지 축구 챔피언십 최강 라인업을 캡처하여 댓글로 공유하는 공식 이벤트가 진행됩니다.",
-      "start": "2026-11-23T07:00:00.000Z",
-      "end": "2026-12-07T14:59:00.000Z",
-      "allDay": false,
-      "confidence": 0.99,
-      "status": "confirmed",
-      "basis": "official",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[공식 공지] 나만의 로도스 아일랜드 팀 최강 라인업 공유 이벤트(~12/7)",
-          "url": "https://cafe.naver.com/arknightskor/1250534"
-        }
-      ],
-      "firstSeen": "2026-11-24T20:11:08.464Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 13,
-      "history": [
-        {
-          "at": "2026-11-25T04:13:00.420Z",
-          "start": "2026-11-23T09:11:00.000Z",
-          "end": "2026-12-07T14:59:00.000Z"
-        },
-        {
-          "at": "2026-11-25T19:19:05.170Z",
-          "start": "2026-11-22T15:00:00.000Z",
-          "end": "2026-12-07T14:59:00.000Z"
-        }
-      ]
     },
     {
       "id": "425ed4333e84",
@@ -7121,8 +7134,8 @@
         }
       ],
       "firstSeen": "2026-11-17T18:36:28.203Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-12-02T16:48:46.631Z",
@@ -7207,8 +7220,8 @@
         "at": "2026-11-24T05:20:07.320Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7267,8 +7280,8 @@
         "at": "2026-11-24T05:20:07.320Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7311,8 +7324,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 22,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7371,8 +7384,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 22,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7443,8 +7456,8 @@
         }
       ],
       "firstSeen": "2026-11-04T17:16:53.474Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 27,
       "history": []
     },
     {
@@ -7497,8 +7510,8 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 92,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 93,
       "history": [
         {
           "at": "2026-11-20T02:20:02.010Z",
@@ -7748,8 +7761,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 22,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -7894,8 +7907,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -7938,8 +7951,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8154,8 +8167,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 66,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 69,
       "history": []
     },
     {
@@ -8433,12 +8446,12 @@
       "game": "arknights",
       "server": "kr",
       "type": "event",
-      "title": "재개방 SideStory 불을 쫓는 낙엽",
-      "description": "재개방 SideStory 불을 쫓는 낙엽 및 관련 콘텐츠가 개방됩니다.",
+      "title": "재개방 SideStory [불을 쫓는 낙엽]",
+      "description": "재개방 SideStory '불을 쫓는 낙엽' 이벤트 스테이지 및 관련 콘텐츠가 개방됩니다.",
       "start": "2026-11-30T07:00:00.000Z",
-      "end": null,
+      "end": "2026-12-13T18:59:00.000Z",
       "allDay": false,
-      "confidence": 0.95,
+      "confidence": 0.99,
       "status": "confirmed",
       "basis": "official",
       "major": false,
@@ -8454,9 +8467,15 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 8,
-      "history": []
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 9,
+      "history": [
+        {
+          "at": "2026-12-03T21:00:01.818Z",
+          "start": "2026-11-30T07:00:00.000Z",
+          "end": null
+        }
+      ]
     },
     {
       "id": "86ffe17e9434",
@@ -8464,11 +8483,11 @@
       "server": "kr",
       "type": "banner",
       "title": "재개방 콜라보 이벤트 헤드헌팅 불꽃으로 벼려진 (키린R 야토, 레우스S 느와르 코르네)",
-      "description": "재개방 콜라보 이벤트 헤드헌팅을 통해 ★5 가드 레우스S 느와르 코르네의 채용 확률이 상승합니다.",
+      "description": "콜라보 오퍼레이터 5성 가드 레우스S 느와르 코르네의 채용 확률이 상승합니다.",
       "start": "2026-11-30T07:00:00.000Z",
       "end": "2026-12-13T18:59:00.000Z",
       "allDay": false,
-      "confidence": 0.95,
+      "confidence": 0.99,
       "status": "confirmed",
       "basis": "official",
       "major": false,
@@ -8492,8 +8511,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 20,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -8713,12 +8732,12 @@
       "game": "arknights",
       "server": "kr",
       "type": "banner",
-      "title": "커널 헤드헌팅 (안젤리나, 미즈키, 플래티넘, 브로카, 플린트)",
-      "description": "커널 헤드헌팅을 통해 6성 스페셜리스트 미즈키의 채용 확률이 상승합니다.",
+      "title": "커널 헤드헌팅 확률 UP (안젤리나, 미즈키, 플래티넘, 브로카, 플린트)",
+      "description": "안젤리나, 미즈키, 플래티넘, 브로카, 플린트의 채용 확률이 상승하는 커널 헤드헌팅이 진행됩니다.",
       "start": "2026-11-30T19:00:00.000Z",
       "end": "2026-12-14T18:59:00.000Z",
       "allDay": false,
-      "confidence": 0.95,
+      "confidence": 0.99,
       "status": "confirmed",
       "basis": "official",
       "major": false,
@@ -8730,8 +8749,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 8,
       "history": []
     },
     {
@@ -8983,8 +9002,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 27,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 28,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9039,8 +9058,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 6,
       "history": []
     },
     {
@@ -9202,6 +9221,32 @@
       "history": []
     },
     {
+      "id": "a630809073bb",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "event",
+      "title": "우마무스메 4.5주년 기념 캠페인 제1탄",
+      "description": "로그인 쥬얼 지급, 무료 픽업 참여, 기념 미션 및 육성 부담 완화 캠페인 진행",
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": "2027-01-19T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[게임스테이션] '우마무스메' 4.5주년·'손자국메달' 캠페인 등",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905433"
+        }
+      ],
+      "firstSeen": "2026-12-03T21:00:01.818Z",
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "82a331dd2b5d",
       "game": "nikke",
       "server": "kr",
@@ -9254,6 +9299,32 @@
       "history": []
     },
     {
+      "id": "4e20f089dce2",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "banner",
+      "title": "비블로스 픽업 이벤트",
+      "description": "신규 캐릭터 비블로스 등장 및 무료 픽업 참여 혜택 제공",
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[게임스테이션] '우마무스메' 4.5주년·'손자국메달' 캠페인 등",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905433"
+        }
+      ],
+      "firstSeen": "2026-12-03T21:00:01.818Z",
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "0807c3bf9b42",
       "game": "wuwa",
       "server": "kr",
@@ -9291,8 +9362,8 @@
         }
       ],
       "firstSeen": "2026-11-10T17:04:46.203Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 77,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 78,
       "history": []
     },
     {
@@ -9346,7 +9417,7 @@
       "end": "2026-12-21T03:59:00.000Z",
       "allDay": false,
       "confidence": 0.95,
-      "status": "unverified",
+      "status": "confirmed",
       "basis": "official",
       "major": false,
       "rerun": true,
@@ -9358,11 +9429,15 @@
         {
           "title": "X에서 명조:워더링 웨이브 님",
           "url": "https://x.com/WW_KR_Official/status/2127960956282212759"
+        },
+        {
+          "title": "명조 3.8 픽업 일정: 현재 픽업·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -9401,9 +9476,9 @@
       "server": "kr",
       "type": "banner",
       "title": "수수 복각 기원 (단비에서 전하는 연꽃 바람의 축복)",
-      "description": "명조 3.8 버전 수수 복각 이벤트 튜닝 하반기 진행",
+      "description": "명조 3.8 버전 후반 캐릭터 이벤트 튜닝으로 수수 픽업이 진행됩니다.",
       "start": "2026-12-03T02:00:00.000Z",
-      "end": "2026-12-21T03:59:00.000Z",
+      "end": "2026-12-21T14:59:59.000Z",
       "allDay": false,
       "confidence": 0.9,
       "status": "unverified",
@@ -9414,12 +9489,22 @@
         {
           "title": "명조: 워더링 웨이브 픽업·이벤트 일정 | 픽업캘린더",
           "url": "https://www.pickupcal.com/games/wuthering/"
+        },
+        {
+          "title": "명조 3.8 픽업 일정: 현재 픽업·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-01T09:56:41.428Z",
-      "seenCount": 1,
-      "history": []
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 2,
+      "history": [
+        {
+          "at": "2026-12-03T21:00:01.818Z",
+          "start": "2026-12-03T02:00:00.000Z",
+          "end": "2026-12-21T03:59:00.000Z"
+        }
+      ]
     },
     {
       "id": "e6075e38f4b4",
@@ -9459,8 +9544,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 10,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9606,6 +9691,36 @@
       "history": []
     },
     {
+      "id": "44c62d94d19f",
+      "game": "arknights",
+      "server": "kr",
+      "type": "event",
+      "title": "AGF 2026 로도스 아일랜드 특별 임무",
+      "description": "AGF 2026 행사장에서 아미야 인형탈을 찾아 사진을 찍고 공유하는 공식 오프라인 연계 이벤트입니다.",
+      "start": "2026-12-03T15:00:00.000Z",
+      "end": "2026-12-06T14:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.99,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[공식 공지] [명일방주 × AGF 2026] 로도스 아일랜드 특별 임무: 아미야 인형탈을 찾아라!(~12/6)",
+          "url": "https://cafe.naver.com/arknightskor/1250910"
+        },
+        {
+          "title": "[공식 공지] '일반 헤드헌팅 확률 UP' 이벤트 안내",
+          "url": "https://cafe.naver.com/arknightskor/1250904"
+        }
+      ],
+      "firstSeen": "2026-12-03T21:00:01.818Z",
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "56435a5bbf8c",
       "game": "arknights",
       "server": "kr",
@@ -9679,8 +9794,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 24,
       "history": []
     },
     {
@@ -9705,8 +9820,8 @@
         }
       ],
       "community": {
-        "posts": 18,
-        "authors": 18,
+        "posts": 15,
+        "authors": 14,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -9714,15 +9829,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 18,
-            "authors": 18
+            "posts": 15,
+            "authors": 14
           }
         },
-        "at": "2026-12-03T11:39:26.224Z"
+        "at": "2026-12-03T21:00:01.818Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -9747,24 +9862,24 @@
         }
       ],
       "community": {
-        "posts": 13,
-        "authors": 11,
-        "recommended": 0,
+        "posts": 18,
+        "authors": 17,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 11
+            "posts": 18,
+            "authors": 17
           }
         },
-        "at": "2026-12-03T11:39:26.224Z"
+        "at": "2026-12-03T21:00:01.818Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -9789,8 +9904,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 13,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 14,
       "history": []
     },
     {
@@ -9857,8 +9972,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 8,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10053,7 +10168,23 @@
       "firstSeen": "2026-12-03T11:39:26.224Z",
       "lastSeen": "2026-12-03T11:39:26.224Z",
       "seenCount": 1,
-      "history": []
+      "history": [],
+      "community": {
+        "posts": 10,
+        "authors": 8,
+        "recommended": 0,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 10,
+            "authors": 8
+          }
+        },
+        "at": "2026-12-03T21:00:01.818Z"
+      }
     },
     {
       "id": "f9a3f886c8ef",
@@ -10161,7 +10292,23 @@
       "firstSeen": "2026-12-03T11:39:26.224Z",
       "lastSeen": "2026-12-03T11:39:26.224Z",
       "seenCount": 1,
-      "history": []
+      "history": [],
+      "community": {
+        "posts": 4,
+        "authors": 4,
+        "recommended": 0,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 4,
+            "authors": 4
+          }
+        },
+        "at": "2026-12-03T21:00:01.818Z"
+      }
     },
     {
       "id": "312031ecf743",
@@ -10261,8 +10408,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 17,
       "history": []
     },
     {
@@ -10303,8 +10450,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-03T21:00:01.818Z",
+      "seenCount": 10,
       "history": []
     },
     {
