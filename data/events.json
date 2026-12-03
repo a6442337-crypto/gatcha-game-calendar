@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:52:05.461Z",
+  "updatedAt": "2026-12-03T11:43:08.869Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -4121,8 +4121,8 @@
         }
       ],
       "firstSeen": "2026-11-09T19:51:11.090Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 13,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 14,
       "history": []
     },
     {
@@ -4349,8 +4349,8 @@
         }
       ],
       "firstSeen": "2026-11-03T02:55:38.900Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 36,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 37,
       "history": []
     },
     {
@@ -4939,8 +4939,8 @@
         }
       ],
       "firstSeen": "2026-11-07T15:41:18.208Z",
-      "lastSeen": "2026-12-01T09:56:41.428Z",
-      "seenCount": 102,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 103,
       "history": [
         {
           "at": "2026-11-10T17:04:46.203Z",
@@ -6644,11 +6644,15 @@
         {
           "title": "[공식 공지] '일반 헤드헌팅 확률 UP' 이벤트 안내",
           "url": "https://cafe.naver.com/arknightskor/1250414"
+        },
+        {
+          "title": "'일반 헤드헌팅 확률 UP' 이벤트 안내",
+          "url": "https://cafe.naver.com/arknightskor/1250904"
         }
       ],
       "firstSeen": "2026-11-05T17:26:32.911Z",
-      "lastSeen": "2026-11-25T06:22:24.261Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-11-19T18:18:57.113Z",
@@ -7117,8 +7121,8 @@
         }
       ],
       "firstSeen": "2026-11-17T18:36:28.203Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 29,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 30,
       "history": [
         {
           "at": "2026-12-02T16:48:46.631Z",
@@ -7203,8 +7207,8 @@
         "at": "2026-11-24T05:20:07.320Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 22,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7263,8 +7267,8 @@
         "at": "2026-11-24T05:20:07.320Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 22,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7307,8 +7311,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 20,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 21,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7367,8 +7371,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 20,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 21,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7890,8 +7894,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -7934,8 +7938,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8150,8 +8154,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 64,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 66,
       "history": []
     },
     {
@@ -8450,8 +8454,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 8,
       "history": []
     },
     {
@@ -8488,8 +8492,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 18,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -8592,8 +8596,8 @@
         }
       ],
       "firstSeen": "2026-11-26T19:03:44.239Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 6,
       "history": []
     },
     {
@@ -8709,7 +8713,7 @@
       "game": "arknights",
       "server": "kr",
       "type": "banner",
-      "title": "커널 헤드헌팅 (안젤리나, 미즈키 등 픽업)",
+      "title": "커널 헤드헌팅 (안젤리나, 미즈키, 플래티넘, 브로카, 플린트)",
       "description": "커널 헤드헌팅을 통해 6성 스페셜리스트 미즈키의 채용 확률이 상승합니다.",
       "start": "2026-11-30T19:00:00.000Z",
       "end": "2026-12-14T18:59:00.000Z",
@@ -8726,8 +8730,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 7,
       "history": []
     },
     {
@@ -8780,8 +8784,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8979,8 +8983,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 27,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9035,8 +9039,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -9124,8 +9128,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 106,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 107,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9280,11 +9284,15 @@
         {
           "title": "X에서 명조:워더링 웨이브 님",
           "url": "https://x.com/WW_KR_Official/status/2127960956282212759"
+        },
+        {
+          "title": "명조 3.8 픽업 일정: 현재 픽업·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
         }
       ],
       "firstSeen": "2026-11-10T17:04:46.203Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 76,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 77,
       "history": []
     },
     {
@@ -9298,7 +9306,7 @@
       "end": "2026-12-21T03:59:00.000Z",
       "allDay": false,
       "confidence": 0.95,
-      "status": "unverified",
+      "status": "confirmed",
       "basis": "official",
       "major": false,
       "rerun": true,
@@ -9310,11 +9318,15 @@
         {
           "title": "X에서 명조:워더링 웨이브 님",
           "url": "https://x.com/WW_KR_Official/status/2127960956282212759"
+        },
+        {
+          "title": "명조 3.8 픽업 일정: 현재 픽업·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 3,
       "history": [
         {
           "at": "2026-12-02T16:48:46.631Z",
@@ -9372,11 +9384,15 @@
         {
           "title": "X에서 명조:워더링 웨이브 님",
           "url": "https://x.com/WW_KR_Official/status/2127960956282212759"
+        },
+        {
+          "title": "명조 3.8 픽업 일정: 현재 픽업·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
         }
       ],
       "firstSeen": "2026-12-02T16:48:46.631Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -9410,8 +9426,8 @@
       "game": "nikke",
       "server": "kr",
       "type": "banner",
-      "title": "브래디 : 산타 슈톨렌 특수 모집",
-      "description": "한정 니케 '브래디 : 산타 슈톨렌'의 특수 모집이 시작됩니다.",
+      "title": "브래디 : 산타 슈톨렌 픽업 모집",
+      "description": "브래디 : 산타 슈톨렌 캐릭터의 신규 특수 모집이 진행됩니다.",
       "start": "2026-12-03T09:00:00.000Z",
       "end": "2026-12-23T19:59:00.000Z",
       "allDay": false,
@@ -9436,11 +9452,15 @@
         {
           "title": "승리의 여신: 니케, 12월 '겨울' 이벤트가 다가온다",
           "url": "https://www.thisisgame.com/articles/433511"
+        },
+        {
+          "title": "Pick Up 모집 안내 - 「브래디 : 산타 슈톨렌」",
+          "url": "https://game.naver.com/lounge/nikke/board/detail/8518597"
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 9,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9574,11 +9594,15 @@
         {
           "title": "[명일방주 × AGF 2026] 부스 이미지 공개!",
           "url": "https://cafe.naver.com/arknightskor/1250827"
+        },
+        {
+          "title": "[명일방주 × AGF 2026] 로도스 아일랜드 특별 임무: 아미야 인형탈을 찾아라!",
+          "url": "https://cafe.naver.com/arknightskor/1250910"
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 22,
       "history": []
     },
     {
@@ -9655,8 +9679,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 23,
       "history": []
     },
     {
@@ -9681,8 +9705,8 @@
         }
       ],
       "community": {
-        "posts": 15,
-        "authors": 14,
+        "posts": 18,
+        "authors": 18,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -9690,15 +9714,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 14
+            "posts": 18,
+            "authors": 18
           }
         },
-        "at": "2026-12-02T16:48:46.631Z"
+        "at": "2026-12-03T11:39:26.224Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 15,
       "history": []
     },
     {
@@ -9723,8 +9747,8 @@
         }
       ],
       "community": {
-        "posts": 2,
-        "authors": 2,
+        "posts": 13,
+        "authors": 11,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -9732,15 +9756,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 2,
-            "authors": 2
+            "posts": 13,
+            "authors": 11
           }
         },
-        "at": "2026-12-02T16:48:46.631Z"
+        "at": "2026-12-03T11:39:26.224Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 15,
       "history": []
     },
     {
@@ -9765,8 +9789,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-02T16:48:46.631Z",
-      "seenCount": 12,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 13,
       "history": []
     },
     {
@@ -9826,11 +9850,15 @@
         {
           "title": "승리의 여신: 니케, 12월 '겨울' 이벤트가 다가온다",
           "url": "https://www.thisisgame.com/articles/433511"
+        },
+        {
+          "title": "승리의 여신: 니케 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/nikke/"
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-01T09:56:41.428Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9895,8 +9923,8 @@
         }
       ],
       "community": {
-        "posts": 15,
-        "authors": 10,
+        "posts": 8,
+        "authors": 8,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -9904,15 +9932,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 10
+            "posts": 8,
+            "authors": 8
           }
         },
-        "at": "2026-11-25T19:19:05.170Z"
+        "at": "2026-12-03T11:39:26.224Z"
       },
       "firstSeen": "2026-11-18T18:06:42.836Z",
-      "lastSeen": "2026-11-27T19:00:42.152Z",
-      "seenCount": 19,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 22,
       "history": []
     },
     {
@@ -10002,6 +10030,32 @@
       "history": []
     },
     {
+      "id": "cfa21c986e14",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "banner",
+      "title": "가을 케이에스 미라클 픽업 가챠",
+      "description": "단거리 마장 및 팀레용 버퍼로 활약하는 가을 케이에스 미라클 육성 우마무스메 픽업.",
+      "start": "2026-12-17T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[우마무스메] 미래시 가이드 - 무소과금(26.12.03)",
+          "url": "https://swallow91.tistory.com/502"
+        }
+      ],
+      "firstSeen": "2026-12-03T11:39:26.224Z",
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "f9a3f886c8ef",
       "game": "bluearchive",
       "server": "kr",
@@ -10080,6 +10134,32 @@
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
       "lastSeen": "2026-11-30T22:39:13.283Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "64300c74b3bf",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "banner",
+      "title": "에스푸아르 시티 픽업 가챠",
+      "description": "더트 및 마일 1티어 주자인 에스푸아르 시티 육성 우마무스메 픽업.",
+      "start": "2026-12-28T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[우마무스메] 미래시 가이드 - 무소과금(26.12.03)",
+          "url": "https://swallow91.tistory.com/502"
+        }
+      ],
+      "firstSeen": "2026-12-03T11:39:26.224Z",
+      "lastSeen": "2026-12-03T11:39:26.224Z",
       "seenCount": 1,
       "history": []
     },
@@ -10181,8 +10261,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -10223,8 +10303,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-03T11:39:26.224Z",
+      "seenCount": 9,
       "history": []
     },
     {
