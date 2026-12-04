@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:48:39.404Z",
+  "updatedAt": "2026-12-04T18:13:01.743Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -4355,11 +4355,15 @@
         {
           "title": "붕스 4.7 픽업 총정리",
           "url": "https://www.gamsgo.com/ko/blog/honkai-star-rail-4-7-banners"
+        },
+        {
+          "title": "게임메카",
+          "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1783024"
         }
       ],
       "firstSeen": "2026-11-03T02:55:38.900Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 38,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 39,
       "history": []
     },
     {
@@ -4452,8 +4456,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-03T21:00:01.818Z",
-      "seenCount": 160,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 163,
       "history": [
         {
           "at": "2026-11-30T02:43:14.224Z",
@@ -5813,7 +5817,7 @@
       "confidence": 0.95,
       "status": "confirmed",
       "basis": "official",
-      "major": false,
+      "major": true,
       "rerun": false,
       "sources": [
         {
@@ -5823,11 +5827,15 @@
         {
           "title": "메이플스토리 블루 아카이브 컬래버, 학생 21명 모집…가을 3차 업데이트 실시 - 창업일보",
           "url": "https://www.news33.net/news/articleView.html?idxno=119430"
+        },
+        {
+          "title": "[정보] 메이플 겨울 쇼케이스는 12/12(토)! 블루 아카이브와의 콜라보도 진행 - 인벤",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323317"
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-11-30T22:39:13.283Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -6664,8 +6672,8 @@
         }
       ],
       "firstSeen": "2026-11-05T17:26:32.911Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 34,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 35,
       "history": [
         {
           "at": "2026-11-19T18:18:57.113Z",
@@ -6975,6 +6983,32 @@
       "history": []
     },
     {
+      "id": "c6e2220286be",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "event",
+      "title": "시즌 콘텐츠 '바닷속 폐허'",
+      "description": "커뮤니티 가이드에서 안내된 바닷속 폐허 시즌 진행 일정입니다.",
+      "start": "2026-11-22T16:00:00.000Z",
+      "end": "2026-12-21T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "명조 채널 - 아카라이브",
+          "url": "https://arca.live/b/wutheringwaves"
+        }
+      ],
+      "firstSeen": "2026-12-04T18:01:44.964Z",
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "425ed4333e84",
       "game": "arknights",
       "server": "kr",
@@ -7139,8 +7173,8 @@
         }
       ],
       "firstSeen": "2026-11-17T18:36:28.203Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-12-02T16:48:46.631Z",
@@ -7225,8 +7259,8 @@
         "at": "2026-11-24T05:20:07.320Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 25,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7285,8 +7319,8 @@
         "at": "2026-11-24T05:20:07.320Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 25,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7329,8 +7363,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7389,8 +7423,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -7461,8 +7495,8 @@
         }
       ],
       "firstSeen": "2026-11-04T17:16:53.474Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 28,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 29,
       "history": []
     },
     {
@@ -7515,8 +7549,8 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 94,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 95,
       "history": [
         {
           "at": "2026-11-20T02:20:02.010Z",
@@ -7722,7 +7756,7 @@
       "server": "kr",
       "type": "update",
       "title": "「뜻밖의 만남, 버섯 동산 대모험」 버전 업데이트",
-      "description": "신규 콘텐츠와 스토리가 포함된 버전 업데이트가 적용되었습니다.",
+      "description": "신규 오퍼레이터 케르와 함께하는 「뜻밖의 만남, 버섯 동산 대모험」 버전 업데이트가 적용됩니다.",
       "start": "2026-11-24T16:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -7766,8 +7800,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -7912,8 +7946,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 25,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 26,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -7960,8 +7994,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 25,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 26,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8173,11 +8207,15 @@
         {
           "title": "림버스 컴퍼니 픽업 일정 · 특정 추출 배너 히스토리 | BannerHistory",
           "url": "https://bannerhistory.app/ko/limbus-pickup-history"
+        },
+        {
+          "title": "오트쿠튀르 그레고르·이상 신규 인격 특정 추출",
+          "url": "https://gagether.wiki/ko/games/limbus/items/research-limbus-global-haute-couture-gregor-yi-sang-20261126"
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 72,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 75,
       "history": []
     },
     {
@@ -8476,8 +8514,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 10,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 11,
       "history": [
         {
           "at": "2026-12-03T21:00:01.818Z",
@@ -8520,8 +8558,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 22,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -8624,8 +8662,8 @@
         }
       ],
       "firstSeen": "2026-11-26T19:03:44.239Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 7,
       "history": []
     },
     {
@@ -8758,8 +8796,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 10,
       "history": []
     },
     {
@@ -8812,8 +8850,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 25,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9011,8 +9049,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-03T21:00:01.818Z",
-      "seenCount": 28,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 29,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9067,8 +9105,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 8,
       "history": []
     },
     {
@@ -9233,24 +9271,24 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 3,
       "history": [],
       "community": {
-        "posts": 15,
-        "authors": 15,
-        "recommended": 3,
+        "posts": 2,
+        "authors": 2,
+        "recommended": 2,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 15
+            "posts": 2,
+            "authors": 2
           }
         },
-        "at": "2026-12-04T10:39:44.731Z"
+        "at": "2026-12-04T18:01:44.964Z"
       }
     },
     {
@@ -9354,6 +9392,32 @@
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
       "lastSeen": "2026-11-30T22:39:13.283Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "9b95868df83a",
+      "game": "nikke",
+      "server": "kr",
+      "type": "update",
+      "title": "겨울맞이 크리스마스 대규모 업데이트",
+      "description": "산타와 루돌프 테마를 바탕으로 한 12월 크리스마스 맞이 겨울 대규모 업데이트가 적용됩니다.",
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "'승리의 여신: 니케', 크리스마스 맞이 대규모 업데이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aVEdfSVNoeWRmdlZleTh3Q19vNDF3dTdmV1FHc0dlRFJDOVZsenQtMWlkUHdZUXNBcEppUjlqRlJfYU1sdkMwMy1TVEQ0QQ?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-04T18:01:44.964Z",
+      "lastSeen": "2026-12-04T18:01:44.964Z",
       "seenCount": 1,
       "history": []
     },
@@ -9577,8 +9641,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-03T21:00:01.818Z",
-      "seenCount": 10,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 11,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9723,8 +9787,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 24,
       "history": []
     },
     {
@@ -9831,8 +9895,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 25,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 26,
       "history": []
     },
     {
@@ -9857,8 +9921,8 @@
         }
       ],
       "community": {
-        "posts": 21,
-        "authors": 14,
+        "posts": 18,
+        "authors": 18,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -9866,15 +9930,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 21,
-            "authors": 14
+            "posts": 18,
+            "authors": 18
           }
         },
-        "at": "2026-12-04T10:39:44.731Z"
+        "at": "2026-12-04T18:01:44.964Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 18,
       "history": []
     },
     {
@@ -9899,24 +9963,24 @@
         }
       ],
       "community": {
-        "posts": 19,
-        "authors": 17,
-        "recommended": 2,
+        "posts": 16,
+        "authors": 16,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 19,
-            "authors": 17
+            "posts": 16,
+            "authors": 16
           }
         },
-        "at": "2026-12-04T10:39:44.731Z"
+        "at": "2026-12-04T18:01:44.964Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 18,
       "history": []
     },
     {
@@ -9941,8 +10005,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -9967,8 +10031,8 @@
         }
       ],
       "firstSeen": "2026-12-02T06:57:54.183Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10009,8 +10073,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-03T21:00:01.818Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 9,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10081,7 +10145,7 @@
         }
       ],
       "community": {
-        "posts": 8,
+        "posts": 10,
         "authors": 8,
         "recommended": 0,
         "reliable": 0,
@@ -10090,15 +10154,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 8,
+            "posts": 10,
             "authors": 8
           }
         },
-        "at": "2026-12-03T11:39:26.224Z"
+        "at": "2026-12-04T18:01:44.964Z"
       },
       "firstSeen": "2026-11-18T18:06:42.836Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 27,
       "history": []
     },
     {
@@ -10127,8 +10191,8 @@
         }
       ],
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10153,8 +10217,8 @@
         }
       ],
       "firstSeen": "2026-12-02T06:57:54.183Z",
-      "lastSeen": "2026-12-02T06:57:54.183Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10265,8 +10329,8 @@
         }
       ],
       "firstSeen": "2026-12-03T11:39:26.224Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 3,
       "history": [],
       "community": {
         "posts": 10,
@@ -10282,7 +10346,7 @@
             "authors": 8
           }
         },
-        "at": "2026-12-04T10:39:44.731Z"
+        "at": "2026-12-04T18:01:44.964Z"
       }
     },
     {
@@ -10307,8 +10371,92 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 12,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 13,
+      "history": []
+    },
+    {
+      "id": "979b0c5bb89d",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "banner",
+      "title": "이치카(수영복) 픽업 모집",
+      "description": "한정 복각 학생 이치카(수영복) 픽업 모집 예상 일정입니다.",
+      "start": "2026-12-21T15:00:00.000Z",
+      "end": "2027-01-05T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        }
+      ],
+      "community": {
+        "posts": 13,
+        "authors": 12,
+        "recommended": 1,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 13,
+            "authors": 12
+          }
+        },
+        "at": "2026-12-04T18:01:44.964Z"
+      },
+      "firstSeen": "2026-12-04T10:39:44.731Z",
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "df099bb7ea57",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "banner",
+      "title": "세이아(수영복) 픽업 모집",
+      "description": "한정 복각 학생 세이아(수영복) 픽업 모집 예상 일정입니다.",
+      "start": "2026-12-21T15:00:00.000Z",
+      "end": "2027-01-05T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        }
+      ],
+      "community": {
+        "posts": 14,
+        "authors": 14,
+        "recommended": 0,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 14,
+            "authors": 14
+          }
+        },
+        "at": "2026-12-04T18:01:44.964Z"
+      },
+      "firstSeen": "2026-12-04T10:39:44.731Z",
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10346,91 +10494,7 @@
             "authors": 4
           }
         },
-        "at": "2026-12-04T10:39:44.731Z"
-      },
-      "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "979b0c5bb89d",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "이치카(수영복) 픽업 모집",
-      "description": "한정 학생 이치카(수영복)의 복각 픽업 모집 이벤트입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": true,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 16,
-        "authors": 14,
-        "recommended": 1,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 16,
-            "authors": 14
-          }
-        },
-        "at": "2026-12-04T10:39:44.731Z"
-      },
-      "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "df099bb7ea57",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "세이아(수영복) 픽업 모집",
-      "description": "한정 학생 세이아(수영복)의 복각 픽업 모집 이벤트입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": true,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 17,
-        "authors": 16,
-        "recommended": 0,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 17,
-            "authors": 16
-          }
-        },
-        "at": "2026-12-04T10:39:44.731Z"
+        "at": "2026-12-04T18:01:44.964Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-04T10:39:44.731Z",
@@ -10463,8 +10527,8 @@
         }
       ],
       "firstSeen": "2026-11-25T09:51:07.031Z",
-      "lastSeen": "2026-11-25T09:51:07.031Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10489,12 +10553,12 @@
         }
       ],
       "firstSeen": "2026-12-03T11:39:26.224Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 3,
       "history": [],
       "community": {
-        "posts": 5,
-        "authors": 4,
+        "posts": 8,
+        "authors": 6,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -10502,11 +10566,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 5,
-            "authors": 4
+            "posts": 8,
+            "authors": 6
           }
         },
-        "at": "2026-12-04T10:39:44.731Z"
+        "at": "2026-12-04T18:01:44.964Z"
       }
     },
     {
@@ -10581,8 +10645,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 19,
       "history": []
     },
     {
@@ -10623,8 +10687,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 11,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 12,
       "history": []
     },
     {
@@ -10674,12 +10738,12 @@
       "game": "endfield",
       "server": "kr",
       "type": "event",
-      "title": "1주년 페스티벌: 집결! 1st 프로토콜 온라인",
-      "description": "일산 KINTEX에서 개최되는 명일방주: 엔드필드 1주년 페스티벌 오프라인 행사입니다.",
+      "title": "명일방주: 엔드필드 1주년 페스티벌: 집결! 1st 프로토콜",
+      "description": "일산 KINTEX 제2전시장에서 개최되는 명일방주: 엔드필드 1주년 오프라인 페스티벌 행사입니다.",
       "start": "2027-01-08T16:00:00.000Z",
       "end": "2027-01-10T16:00:00.000Z",
       "allDay": true,
-      "confidence": 0.8,
+      "confidence": 0.85,
       "status": "unverified",
       "basis": "community",
       "major": true,
@@ -10691,8 +10755,8 @@
         }
       ],
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 2,
       "history": []
     }
   ]

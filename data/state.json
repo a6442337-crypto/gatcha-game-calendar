@@ -1,15 +1,15 @@
 {
   "lastCollected": {
-    "genshin:kr": "2026-12-04T10:39:44.731Z",
-    "bluearchive:kr": "2026-12-04T10:39:44.731Z",
-    "starrail:kr": "2026-12-04T10:39:44.731Z",
-    "zzz:kr": "2026-12-04T10:39:44.731Z",
-    "wuwa:kr": "2026-12-04T10:39:44.731Z",
-    "nikke:kr": "2026-12-04T10:39:44.731Z",
-    "umamusume:kr": "2026-12-04T10:39:44.731Z",
-    "limbus:kr": "2026-12-04T10:39:44.731Z",
-    "endfield:kr": "2026-12-04T10:39:44.731Z",
-    "arknights:kr": "2026-12-04T10:39:44.731Z"
+    "genshin:kr": "2026-12-04T18:01:44.964Z",
+    "bluearchive:kr": "2026-12-04T18:01:44.964Z",
+    "starrail:kr": "2026-12-04T18:01:44.964Z",
+    "zzz:kr": "2026-12-04T18:01:44.964Z",
+    "wuwa:kr": "2026-12-04T18:01:44.964Z",
+    "nikke:kr": "2026-12-04T18:01:44.964Z",
+    "umamusume:kr": "2026-12-04T18:01:44.964Z",
+    "limbus:kr": "2026-12-04T18:01:44.964Z",
+    "endfield:kr": "2026-12-04T18:01:44.964Z",
+    "arknights:kr": "2026-12-04T18:01:44.964Z"
   },
-  "lastGoodModel": "gemini-3.6-flash"
+  "lastGoodModel": "gemini-3-flash-preview"
 }
