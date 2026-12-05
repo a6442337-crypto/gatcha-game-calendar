@@ -1,23 +1,26 @@
 {
-  "startedAt": "2026-12-05T02:55:06.176Z",
-  "model": "gemini:gemini-3-flash-preview+gemini:gemini-3.8-flash+gemini:gemini-3.7-flash+gemini:gemini-3.6-flash",
+  "startedAt": "2026-12-05T18:02:09.572Z",
+  "model": "gemini:gemini-3.6-flash",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
-      "rejected": [],
+      "found": 7,
+      "accepted": 5,
+      "rejected": [
+        "바르카 기원: 미래시 대상 게임 아님",
+        "니콜 기원: 미래시 대상 게임 아님"
+      ],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 7,
+            "results": 8,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 10,
             "errors": []
           },
           "duckduckgo": {
@@ -26,20 +29,53 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 20,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 0,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 2
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 5,
+      "accepted": 5,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 2,
+            "results": 5,
+            "errors": []
+          },
+          "bing": {
+            "ok": 2,
+            "results": 20,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 2,
+            "results": 19,
+            "errors": []
+          }
+        },
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 7,
+        "newsResolved": 5,
+        "official": 0,
+        "results": 25,
+        "pages": 5
+      }
+    },
+    {
+      "game": "zzz",
+      "server": "kr",
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -55,57 +91,24 @@
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 20,
+            "results": 19,
             "errors": []
           }
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 17,
+        "irrelevant": 29,
         "newsResolved": 6,
         "official": 0,
-        "results": 25,
+        "results": 22,
         "pages": 5
-      }
-    },
-    {
-      "game": "zzz",
-      "server": "kr",
-      "found": 5,
-      "accepted": 5,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 2,
-            "results": 8,
-            "errors": []
-          },
-          "bing": {
-            "ok": 2,
-            "results": 0,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          }
-        },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 29,
-        "newsResolved": 0,
-        "official": 0,
-        "results": 25,
-        "pages": 4
       }
     },
     {
       "game": "bluearchive",
       "server": "kr",
-      "found": 17,
-      "accepted": 17,
+      "found": 11,
+      "accepted": 11,
       "rejected": [],
       "search": {
         "providers": {
@@ -116,19 +119,19 @@
           },
           "bing": {
             "ok": 3,
-            "results": 17,
+            "results": 26,
             "errors": []
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 24,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 11,
-        "newsResolved": 0,
+        "irrelevant": 14,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
         "pages": 4
@@ -137,19 +140,19 @@
     {
       "game": "nikke",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 24,
+            "results": 22,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -160,7 +163,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 21,
+        "irrelevant": 2,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -170,22 +173,19 @@
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 8,
+      "accepted": 8,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 1,
+            "ok": 3,
             "results": 3,
-            "errors": [
-              "우마무스메 한섭 픽업 가챠 일정: HTTP 429",
-              "우마무스메 한섭 미래시 픽업: HTTP 429"
-            ]
+            "errors": []
           },
           "bing": {
             "ok": 3,
-            "results": 17,
+            "results": 27,
             "errors": []
           },
           "duckduckgo": {
@@ -196,7 +196,7 @@
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 22,
+        "irrelevant": 12,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -206,8 +206,8 @@
     {
       "game": "arknights",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
@@ -218,7 +218,7 @@
           },
           "bing": {
             "ok": 3,
-            "results": 10,
+            "results": 30,
             "errors": []
           },
           "duckduckgo": {
@@ -229,7 +229,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 21,
+        "irrelevant": 2,
         "newsResolved": 0,
         "official": 15,
         "results": 25,
@@ -246,12 +246,12 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 7,
+            "results": 8,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 10,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -260,26 +260,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 15,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 2,
         "newsResolved": 0,
         "official": 0,
-        "results": 24,
-        "pages": 3
+        "results": 25,
+        "pages": 4
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 11,
+            "results": 9,
             "errors": []
           },
           "bing": {
@@ -322,17 +322,17 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 30,
+            "results": 29,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
+        "pagesFetched": 5,
+        "pageErrors": 1,
         "irrelevant": 11,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     }
   ],
@@ -348,8 +348,8 @@
         "카스미",
         "하스미"
       ],
-      "posts": 150,
-      "attached": 10,
+      "posts": 149,
+      "attached": 9,
       "errors": []
     },
     {
@@ -362,7 +362,7 @@
         "에스푸아르",
         "시티"
       ],
-      "posts": 100,
+      "posts": 99,
       "attached": 2,
       "errors": []
     },
@@ -375,18 +375,15 @@
       "errors": []
     }
   ],
-  "apiCalls": 14,
+  "apiCalls": 11,
   "modelNotes": [
-    "후보 모델: gemini-3-flash-preview, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-    "gemini-3-flash-preview: 응답 지연 60초 초과",
-    "gemini-3.8-flash: 응답 지연 60초 초과",
-    "gemini-3.7-flash: 응답 지연 60초 초과"
+    "후보 모델: gemini-3.6-flash, gemini-3.8-flash, gemini-3.7-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 11,
-    "updated": 9,
-    "unchanged": 34
+    "added": 7,
+    "updated": 12,
+    "unchanged": 31
   },
-  "finishedAt": "2026-12-05T03:05:32.452Z"
+  "finishedAt": "2026-12-05T18:07:47.734Z"
 }
