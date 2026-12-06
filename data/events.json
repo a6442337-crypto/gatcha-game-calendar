@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:30:54.089Z",
+  "updatedAt": "2026-12-06T18:11:19.323Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -3756,8 +3756,8 @@
         }
       ],
       "firstSeen": "2026-11-25T06:42:03.184Z",
-      "lastSeen": "2026-11-25T07:02:12.754Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -3765,12 +3765,12 @@
       "game": "bluearchive",
       "server": "kr",
       "type": "event",
-      "title": "200회 무료 모집 이벤트",
-      "description": "5주년 맞아 200회 무료 모집 진행, 영입 부담 감소",
+      "title": "무료 200회 모집 이벤트 시작",
+      "description": "5주년 기념으로 200회 무료 모집을 예고",
       "start": "2026-11-07T15:00:00.000Z",
       "end": null,
       "allDay": true,
-      "confidence": 0.6,
+      "confidence": 0.7,
       "status": "unverified",
       "basis": "community",
       "major": false,
@@ -3782,7 +3782,33 @@
         }
       ],
       "firstSeen": "2026-11-25T07:02:12.754Z",
-      "lastSeen": "2026-11-25T07:02:12.754Z",
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "e22500248027",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "update",
+      "title": "모집 개편 및 역대급 보상 발표 (5주년)",
+      "description": "5주년을 맞아 모집 시스템 개편과 대규모 보상 발표",
+      "start": "2026-11-07T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "모집 개편 및 역대급 보상 발표! ‘블루 아카이브’ 5주년 키보토스 라이브 - 게임어바웃",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQ01rZDdkX2ZudVk4NDVzM3FLTzZXNFRRbkRtdGU2T2c2NTB5djVidjI3aWZfU1ZJR2ZnbmVkdV80RWsxLVVvMVpSTWUzSEk1TFg4QzZ3bDhUZ0E1UlRHaG5qQlJKUTJHbUl6dA?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-06T17:55:10.704Z",
+      "lastSeen": "2026-12-06T17:55:10.704Z",
       "seenCount": 1,
       "history": []
     },
@@ -3921,11 +3947,15 @@
         {
           "title": "블루 아카이브 5주년 무료 200회 모집 총정리",
           "url": "https://blog.naver.com/lemon64246/224470532298"
+        },
+        {
+          "title": "블루 아카이브 역대급 5주년 \"무료 200뽑, 페스 선택권\" - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnMEV4OVMtNjlUS2x3ZExxMnk5Z2dHbkZVLXNxcGlYU1M0clVUN1BvQVZOWU9SRm9OdDJjYlQzOFZSMzRHQjFYYm54Q2NpeGptZ3p4VG12Qno1WTlJTjVqOEhodElZZkF3dnhWdA?oc=5"
         }
       ],
       "firstSeen": "2026-11-25T06:42:03.184Z",
-      "lastSeen": "2026-11-25T06:42:03.184Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -4175,8 +4205,8 @@
       "game": "bluearchive",
       "server": "kr",
       "type": "livestream",
-      "title": "5주년 기념 파레이돌리아 시연 바통",
-      "description": "5주년을 맞아 파레이돌리아 시연 바통 진행",
+      "title": "파레이돌리아 시연 바통 (5주년)",
+      "description": "5주년 기념 파레이돌리아 시연 및 바통 행사 진행",
       "start": "2026-11-10T15:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -4189,11 +4219,15 @@
         {
           "title": "[요즘 넥슨게임즈] 블루아카 5주년→ 파레이돌리아 시연 바통 - 게임와이",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NWUttTDhOdlVZZ0xlUjFxLVNpeWhhMEtpLXdqYXBPRDlHZFJJVF9EaUxRa1VHamZST3FfaHdVb3I5V2R0N3VPLWlJaTNNeEtoV3IxUGU2VUp4RmhfNzlWR3BMc2NNQdIBakFVX3lxTE9MZFhlTVlvX256bUhkUFRSVno4cVBHbkdUQlZUM3BqVTdCOEtGTGRHUjdXRE5mdnkxb1ZXWThMRGVlTkVRd2pURE8wWHN6amFMN04tc2RhTnkyYWNYNERrUG5VaEloV0NGQmc?oc=5"
+        },
+        {
+          "title": "[요즘 넥슨게임즈] 블루아카 5주년→ 파레이돌리아 시연 바통 - 게임와이",
+          "url": "http://www.gamey.kr/news/articleView.html?idxno=3019633"
         }
       ],
       "firstSeen": "2026-11-25T07:02:12.754Z",
-      "lastSeen": "2026-11-25T07:02:12.754Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -6260,6 +6294,32 @@
       "firstSeen": "2026-11-24T20:11:08.464Z",
       "lastSeen": "2026-12-05T02:55:06.176Z",
       "seenCount": 3,
+      "history": []
+    },
+    {
+      "id": "a1b01c368439",
+      "game": "nikke",
+      "server": "kr",
+      "type": "update",
+      "title": "다중 게임 업데이트 (니케 포함)",
+      "description": "니케를 포함한 여러 게임의 동시 업데이트, 새로운 콘텐츠와 시스템 개선 포함",
+      "start": "2026-11-18T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.8,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[게임 업데이트] 승리의 여신: 니케-마블 퓨처파이트-메이플스토리-어둠의전설-우마무스메 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SYm0teUo2d2UwS3ZveG0zMU9GNXFGLTcyemJEUVpTSlF6VmZBYkZEbHRDSlNZbEdlMkEyaHRCZWhuZG9LZVFFZDVkazlXVG54Z2FMa2hpNA?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-06T17:55:10.704Z",
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -8337,8 +8397,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 80,
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 84,
       "history": []
     },
     {
@@ -9059,8 +9119,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 28,
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 29,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9549,8 +9609,38 @@
         }
       ],
       "firstSeen": "2026-12-04T18:01:44.964Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 4,
+      "history": []
+    },
+    {
+      "id": "6ef9a358518c",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "event",
+      "title": "4.5주년 기념 이벤트",
+      "description": "우마무스메 4.5주년을 기념하는 대형 이벤트가 시작되었습니다.",
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.86,
+      "status": "confirmed",
+      "basis": "official",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "우마무스메 가차 픽업 정보 | GameTora",
+          "url": "https://gametora.com/ko/umamusume/gacha"
+        },
+        {
+          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
+          "url": "https://swallow91.tistory.com/502"
+        }
+      ],
+      "firstSeen": "2026-12-06T17:55:10.704Z",
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -10390,20 +10480,20 @@
         }
       ],
       "community": {
-        "posts": 18,
-        "authors": 16,
-        "recommended": 0,
+        "posts": 15,
+        "authors": 14,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 18,
-            "authors": 16
+            "posts": 15,
+            "authors": 14
           }
         },
-        "at": "2026-12-06T02:21:14.553Z"
+        "at": "2026-12-06T17:55:10.704Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
@@ -10432,20 +10522,20 @@
         }
       ],
       "community": {
-        "posts": 17,
-        "authors": 12,
-        "recommended": 1,
+        "posts": 15,
+        "authors": 13,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 17,
-            "authors": 12
+            "posts": 15,
+            "authors": 13
           }
         },
-        "at": "2026-12-06T02:21:14.553Z"
+        "at": "2026-12-06T17:55:10.704Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
@@ -11046,20 +11136,20 @@
         }
       ],
       "community": {
-        "posts": 18,
-        "authors": 16,
-        "recommended": 0,
+        "posts": 17,
+        "authors": 15,
+        "recommended": 3,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 18,
-            "authors": 16
+            "posts": 17,
+            "authors": 15
           }
         },
-        "at": "2026-12-06T02:21:14.553Z"
+        "at": "2026-12-06T17:55:10.704Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
@@ -11089,7 +11179,7 @@
       ],
       "community": {
         "posts": 12,
-        "authors": 12,
+        "authors": 11,
         "recommended": 1,
         "reliable": 0,
         "sites": [
@@ -11098,10 +11188,10 @@
         "by": {
           "dcinside": {
             "posts": 12,
-            "authors": 12
+            "authors": 11
           }
         },
-        "at": "2026-12-06T02:21:14.553Z"
+        "at": "2026-12-06T17:55:10.704Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
@@ -11130,8 +11220,8 @@
         }
       ],
       "community": {
-        "posts": 2,
-        "authors": 2,
+        "posts": 5,
+        "authors": 3,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11139,11 +11229,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 2,
-            "authors": 2
+            "posts": 5,
+            "authors": 3
           }
         },
-        "at": "2026-12-06T02:21:14.553Z"
+        "at": "2026-12-06T17:55:10.704Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-05T02:55:06.176Z",
@@ -11172,20 +11262,20 @@
         }
       ],
       "community": {
-        "posts": 10,
-        "authors": 9,
-        "recommended": 2,
+        "posts": 15,
+        "authors": 14,
+        "recommended": 5,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 10,
-            "authors": 9
+            "posts": 15,
+            "authors": 14
           }
         },
-        "at": "2026-12-06T02:21:14.553Z"
+        "at": "2026-12-06T17:55:10.704Z"
       },
       "firstSeen": "2026-12-05T02:55:06.176Z",
       "lastSeen": "2026-12-05T02:55:06.176Z",
@@ -11696,6 +11786,36 @@
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-04T18:01:44.964Z",
       "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "932b8ebd6fb2",
+      "game": "endfield",
+      "server": "kr",
+      "type": "event",
+      "title": "1주년 페스티벌",
+      "description": "2027년 1월 10일~11일에 진행되는 1주년 페스티벌",
+      "start": "2027-01-09T16:00:00.000Z",
+      "end": "2027-01-11T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "confirmed",
+      "basis": "community",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/endfield/"
+        },
+        {
+          "title": "명일방주: 엔드필드 - 변경을 넘어 최전방으로 - Gryphline",
+          "url": "https://endfield.gryphline.com/ko-kr"
+        }
+      ],
+      "firstSeen": "2026-12-06T17:55:10.704Z",
+      "lastSeen": "2026-12-06T17:55:10.704Z",
+      "seenCount": 1,
       "history": []
     },
     {
