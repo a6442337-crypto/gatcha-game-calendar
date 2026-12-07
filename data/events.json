@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:44:20.847Z",
+  "updatedAt": "2026-12-07T23:09:41.776Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -3761,32 +3761,6 @@
       "history": []
     },
     {
-      "id": "c9b119b0d43a",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "event",
-      "title": "무료 200회 모집 이벤트 시작",
-      "description": "5주년 기념으로 200회 무료 모집을 예고",
-      "start": "2026-11-07T15:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "200회 무료 모집에 터진 함성…블루 아카이브, 5주년 맞아 영입 부담 낮춘다 - 데일리안",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZTVMcmdzZVB4ZXIyUHNDeTNfQzJlOGhqRm0xZEVWa09aMkdkQVFxTDFrQ0dSSV8yMVBHdnRfMnJ4UkJfakZpM2UwSHkwbjZQMXdlR0tzVVhSVWQxX2s1cTFzT1NtOTVLWmpzbGJBREdRRDlaLS1rbzlKTUVEMFdyUVNialI0REViN1dQdy1sLVNiUUkxQjY2eGxYS2hmRlowRmp3U2lCM3pqUlAxTllOMWo5NEhSQ2hmNnZoSlNyclc2VFNBODE5WlR0WUVKLUZjUGl4bDljSFBuMmo0a240LXlfcHY5WlB4eVpOYXhydEFheWNNQ3VrLQ?oc=5"
-        }
-      ],
-      "firstSeen": "2026-11-25T07:02:12.754Z",
-      "lastSeen": "2026-12-06T17:55:10.704Z",
-      "seenCount": 2,
-      "history": []
-    },
-    {
       "id": "e22500248027",
       "game": "bluearchive",
       "server": "kr",
@@ -3951,11 +3925,41 @@
         {
           "title": "블루 아카이브 역대급 5주년 \"무료 200뽑, 페스 선택권\" - 게임플",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnMEV4OVMtNjlUS2x3ZExxMnk5Z2dHbkZVLXNxcGlYU1M0clVUN1BvQVZOWU9SRm9OdDJjYlQzOFZSMzRHQjFYYm54Q2NpeGptZ3p4VG12Qno1WTlJTjVqOEhodElZZkF3dnhWdA?oc=5"
+        },
+        {
+          "title": "200회 무료 모집에 터진 함성…블루 아카이브, 5주년 맞아 영입 부담 낮춘다 - 데일리안",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZTVMcmdzZVB4ZXIyUHNDeTNfQzJlOGhqRm0xZEVWa09aMkdkQVFxTDFrQ0dSSV8yMVBHdnRfMnJ4UkJfakZpM2UwSHkwbjZQMXdlR0tzVVhSVWQxX2s1cTFzT1NtOTVLWmpzbGJBREdRRDlaLS1rbzlKTUVEMFdyUVNialI0REViN1dQdy1sLVNiUUkxQjY2eGxYS2hmRlowRmp3U2lCM3pqUlAxTllOMWo5NEhSQ2hmNnZoSlNyclc2VFNBODE5WlR0WUVKLUZjUGl4bDljSFBuMmo0a240LXlfcHY5WlB4eVpOYXhydEFheWNNQ3VrLQ?oc=5"
         }
       ],
       "firstSeen": "2026-11-25T06:42:03.184Z",
-      "lastSeen": "2026-12-06T17:55:10.704Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 5,
+      "history": []
+    },
+    {
+      "id": "86910c614739",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "event",
+      "title": "모집 스택 도입 (200회 무료 모집)",
+      "description": "200회 모집 스택 도입으로 200회 채우면 픽업 캐릭터를 확정 지급",
+      "start": "2026-11-09T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oM1Z6aWhHMmoxWTVmLUtHa241UUhrdGU5MXYzc2xsdUxrVTZuVXFzc1hpTGVnMkNZQW8xM3RZdnJSalZFQ1FGSU9RZHhCWFM3ZVRkY293?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-07T22:55:42.067Z",
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -4432,8 +4436,8 @@
         }
       ],
       "firstSeen": "2026-11-03T02:55:38.900Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 41,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 42,
       "history": []
     },
     {
@@ -5461,8 +5465,8 @@
         }
       ],
       "firstSeen": "2026-11-12T17:36:56.499Z",
-      "lastSeen": "2026-11-25T09:51:07.031Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 27,
       "history": [
         {
           "at": "2026-11-13T17:14:24.190Z",
@@ -6133,11 +6137,15 @@
         {
           "title": "[우마무스메] 11월 스케줄+레이스 이벤트 안내 - 모바일 게임 정보 ...",
           "url": "https://m.ruliweb.com/news/board/320108/read/2296372"
+        },
+        {
+          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
+          "url": "https://swallow91.tistory.com/502"
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 22,
       "history": []
     },
     {
@@ -6799,8 +6807,8 @@
         }
       ],
       "firstSeen": "2026-11-05T17:26:32.911Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 39,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 40,
       "history": [
         {
           "at": "2026-11-19T18:18:57.113Z",
@@ -7225,8 +7233,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-01T09:56:41.428Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 17,
       "history": [
         {
           "at": "2026-11-21T02:17:19.333Z",
@@ -7988,8 +7996,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 27,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 28,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8134,8 +8142,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -8182,8 +8190,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8406,8 +8414,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 87,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 90,
       "history": []
     },
     {
@@ -8762,8 +8770,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 16,
       "history": [
         {
           "at": "2026-12-03T21:00:01.818Z",
@@ -8806,8 +8814,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 27,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -9048,8 +9056,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 15,
       "history": []
     },
     {
@@ -9128,8 +9136,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9379,8 +9387,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9443,8 +9451,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 11,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 12,
       "history": []
     },
     {
@@ -9510,8 +9518,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 110,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 113,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9626,8 +9634,8 @@
         }
       ],
       "firstSeen": "2026-12-04T18:01:44.964Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 6,
       "history": []
     },
     {
@@ -9683,6 +9691,32 @@
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
       "lastSeen": "2026-11-30T22:39:13.283Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "5e42626655f8",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "event",
+      "title": "4.5주년 기념 캠페인 및 손자국 메달 캠페인",
+      "description": "한국 서버 서비스 4.5주년을 기념하여 손자국 메달 캠페인 등 다양한 보상 이벤트가 진행됩니다.",
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[게임스테이션] '우마무스메' 4.5주년·'손자국메달' 캠페인·'엘소드' 신규 캐릭터·희망스튜디오 '기부 이벤트'·'낙원' 더 게임 어워드 출품·'낚시의 신'-'로아' 업뎃·'리니지' 일본서 프리오픈·스게-업서드 벤처스 '퍼블리싱'·'애니팡2'-'보노보노' 제휴 - 뉴스웍스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzU0dJTm1lUWhZangwSDN3MXVrVDh1UVpxWGFrb2o2ZXg5NmY0TWxQYWZtTm16bUoyM2hsbXM4T0owakNJRFlnTjFKNnc4el9RVzIxUmdiUWFHcWNiWkdURjg1eVVPU1YwUzBFX2RoVdIBc0FVX3lxTFBPdlFzZzQ3WkptQUdNNzJRVExscENfcDRnaGUwQnp2Rm5lMnVsNVNPcVNucjlQeVRNVzZ2eHJlajZjMHhObXVvZTM1VW1hdFRHTDRRNk5melhpVWdOOS1zbVZqaGlSMzkyN1BURktHYnJldkU?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-07T22:55:42.067Z",
+      "lastSeen": "2026-12-07T22:55:42.067Z",
       "seenCount": 1,
       "history": []
     },
@@ -9989,8 +10023,8 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 6,
       "history": [
         {
           "at": "2026-12-07T02:33:59.867Z",
@@ -10066,13 +10100,13 @@
       "server": "kr",
       "type": "banner",
       "title": "Pick Up 모집 - 브래디 : 산타 슈톨렌",
-      "description": "크리스마스 한정 신규 SSR 니케 브래디 : 산타 슈톨렌의 픽업 모집이 진행됩니다.",
+      "description": "겨울 시즌 한정 SSR 니케 브래디 : 산타 슈톨렌의 특수 모집이 진행됩니다.",
       "start": "2026-12-03T09:00:00.000Z",
       "end": "2026-12-23T19:59:00.000Z",
       "allDay": false,
       "confidence": 0.9,
       "status": "confirmed",
-      "basis": "community",
+      "basis": "official",
       "major": false,
       "rerun": false,
       "sources": [
@@ -10103,11 +10137,15 @@
         {
           "title": "'승리의 여신: 니케', 크리스마스 맞이 대규모 업데이트 - 전자신문",
           "url": "https://www.etnews.com/20261203000341"
+        },
+        {
+          "title": "'승리의 여신: 니케', 크리스마스 맞이 대규모 업데이트 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aVEdfSVNoeWRmdlZleTh3Q19vNDF3dTdmV1FHc0dlRFJDOVZsenQtMWlkUHdZUXNBcEppUjlqRlJfYU1sdkMwMy1TVEQ0QQ?oc=5"
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 19,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10199,11 +10237,15 @@
         {
           "title": "[명일방주 × AGF 2026] 박사님과 함께한 둘째 날의 기록",
           "url": "https://cafe.naver.com/arknightskor/1251002"
+        },
+        {
+          "title": "[공식 공지] [명일방주 × AGF 2026] 박사님과 함께한 3일간의 현장 스케치",
+          "url": "https://cafe.naver.com/arknightskor/1251063"
         }
       ],
       "firstSeen": "2026-11-05T17:26:32.911Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 18,
       "history": []
     },
     {
@@ -10520,20 +10562,20 @@
         }
       ],
       "community": {
-        "posts": 15,
-        "authors": 14,
-        "recommended": 1,
+        "posts": 18,
+        "authors": 18,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 14
+            "posts": 18,
+            "authors": 18
           }
         },
-        "at": "2026-12-06T17:55:10.704Z"
+        "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
       "lastSeen": "2026-12-07T02:33:59.867Z",
@@ -10562,7 +10604,7 @@
         }
       ],
       "community": {
-        "posts": 15,
+        "posts": 16,
         "authors": 13,
         "recommended": 0,
         "reliable": 0,
@@ -10571,11 +10613,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
+            "posts": 16,
             "authors": 13
           }
         },
-        "at": "2026-12-06T17:55:10.704Z"
+        "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
       "lastSeen": "2026-12-07T02:33:59.867Z",
@@ -10609,38 +10651,12 @@
       "history": []
     },
     {
-      "id": "d20ea10b1a44",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "event",
-      "title": "호크마 제약해제결전",
-      "description": "야외 신비 특수장갑 호크마 제약해제결전이 시작됩니다.",
-      "start": "2026-12-08T15:00:00.000Z",
-      "end": "2027-01-04T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.8,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "firstSeen": "2026-12-02T06:57:54.183Z",
-      "lastSeen": "2026-12-04T18:01:44.964Z",
-      "seenCount": 2,
-      "history": []
-    },
-    {
       "id": "4d96dfacd55c",
       "game": "nikke",
       "server": "kr",
       "type": "banner",
-      "title": "키리 : 블라인드 루돌프 특수 모집",
-      "description": "한정 복각 니케 '키리 : 블라인드 루돌프'의 특수 모집이 시작됩니다.",
+      "title": "키리 : 블라인드 루돌프 픽업 모집",
+      "description": "겨울 시즌 한정 SSR 니케 키리 : 블라인드 루돌프의 특수 모집이 예정되어 있습니다.",
       "start": "2026-12-09T20:00:00.000Z",
       "end": "2026-12-31T14:59:00.000Z",
       "allDay": false,
@@ -10648,7 +10664,7 @@
       "status": "confirmed",
       "basis": "official",
       "major": false,
-      "rerun": true,
+      "rerun": false,
       "sources": [
         {
           "title": "승리의 여신: 니케 - 신규 업데이트",
@@ -10669,11 +10685,15 @@
         {
           "title": "승리의 여신: 니케 픽업·이벤트 일정 | 픽업캘린더",
           "url": "https://www.pickupcal.com/games/nikke/"
+        },
+        {
+          "title": "레벨인피니트 '승리의여신: 니케', 겨울맞이 대규모 업데이트 - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16dkxraG5aQ1BKakRuM09lZkN2VnJMb1B0RDdsSnpCNFVqM2Z4NndEYXZsZ09mMDBOOFFTbVdQcnV6YjFiaU5hS3dZMjFuU0VKMmlYczZR?oc=5"
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 12,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 13,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10720,65 +10740,35 @@
         }
       ],
       "community": {
-        "posts": 10,
-        "authors": 8,
-        "recommended": 0,
+        "posts": 4,
+        "authors": 4,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 10,
-            "authors": 8
+            "posts": 4,
+            "authors": 4
           }
         },
-        "at": "2026-12-04T18:01:44.964Z"
+        "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-11-18T18:06:42.836Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 34,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 37,
       "history": []
     },
     {
-      "id": "c3825a5d257c",
+      "id": "c6931aece23e",
       "game": "umamusume",
       "server": "kr",
-      "type": "event",
-      "title": "우마무스메 4.5주년 캠페인 & 신규 시나리오 (무인도에 어서오세요)",
-      "description": "4.5주년 기념 캠페인과 함께 신규 육성 시나리오 '무인도에 어서오세요 -DESIGN YOUR ISLAND-'가 개최됩니다.",
+      "type": "update",
+      "title": "신규 시나리오 '무인도에 어서오세요 -DESIGN YOUR ISLAND-'",
+      "description": "4.5주년을 맞아 업데이트되는 신규 육성 시나리오로, 섬을 건설하며 우마무스메를 육성합니다.",
       "start": "2026-12-12T15:00:00.000Z",
       "end": null,
-      "allDay": true,
-      "confidence": 0.85,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": true,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.11.19)",
-          "url": "https://swallow91.tistory.com/502"
-        },
-        {
-          "title": "[게임스테이션] '우마무스메' 4.5주년·'손자국메달' 캠페인·'엘소드' 신규 캐릭터·희망스튜디오 '기부 이벤트'·'낙원' 더 게임 어워드 출품·'낚시의 신'-'로아' 업뎃·'리니지' 일본서 프리오픈·스게-업서드 벤처스 '퍼블리싱'·'애니팡2'-'보노보노' 제휴 - 뉴스웍스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzU0dJTm1lUWhZangwSDN3MXVrVDh1UVpxWGFrb2o2ZXg5NmY0TWxQYWZtTm16bUoyM2hsbXM4T0owakNJRFlnTjFKNnc4el9RVzIxUmdiUWFHcWNiWkdURjg1eVVPU1YwUzBFX2RoVdIBc0FVX3lxTFBPdlFzZzQ3WkptQUdNNzJRVExscENfcDRnaGUwQnp2Rm5lMnVsNVNPcVNucjlQeVRNVzZ2eHJlajZjMHhObXVvZTM1VW1hdFRHTDRRNk5melhpVWdOOS1zbVZqaGlSMzkyN1BURktHYnJldkU?oc=5"
-        }
-      ],
-      "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-04T18:01:44.964Z",
-      "seenCount": 2,
-      "history": []
-    },
-    {
-      "id": "c5c32d2ac216",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "event",
-      "title": "페로로지라 총력전",
-      "description": "실내 신비 특수장갑 페로로지라 총력전이 진행됩니다.",
-      "start": "2026-12-14T15:00:00.000Z",
-      "end": "2026-12-21T15:00:00.000Z",
       "allDay": true,
       "confidence": 0.8,
       "status": "predicted",
@@ -10787,14 +10777,80 @@
       "rerun": false,
       "sources": [
         {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
+          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
+          "url": "https://swallow91.tistory.com/502"
         }
       ],
-      "firstSeen": "2026-12-02T06:57:54.183Z",
-      "lastSeen": "2026-12-04T18:01:44.964Z",
-      "seenCount": 2,
+      "firstSeen": "2026-12-07T22:55:42.067Z",
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 1,
       "history": []
+    },
+    {
+      "id": "2b2b1fc8857b",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "event",
+      "title": "4.5주년 기념 최대 100연차 무료 뽑기",
+      "description": "4.5주년을 기념하여 매일 10연차씩 최대 100회의 무료 뽑기 기회를 제공합니다.",
+      "start": "2026-12-12T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.8,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
+          "url": "https://swallow91.tistory.com/502"
+        }
+      ],
+      "firstSeen": "2026-12-07T22:55:42.067Z",
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "347ae3daa208",
+      "game": "genshin",
+      "server": "kr",
+      "type": "update",
+      "title": "원신 7.3 버전 '그녀가 사랑한 세상' 업데이트",
+      "description": "원신 7.3 버전 '그녀가 사랑한 세상'이 2026년 12월 16일에 업데이트됩니다.",
+      "start": "2026-12-15T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.95,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "원신 픽업 일정 | 픽업지지",
+          "url": "https://pickupgg.com/game/genshin"
+        },
+        {
+          "title": "원신 7.3 ‘그녀가 사랑한 세상’ 16일 업데이트…5성 아나스타샤·다니카 동시 합류 - 위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1181151"
+        },
+        {
+          "title": "호요버스, ‘원신’, 7.3 버전 ‘그녀가 사랑한 세상’ 오는 16일 업데이트 - 게임어바웃",
+          "url": "http://www.gameabout.com/news/articleView.html?idxno=101527"
+        }
+      ],
+      "firstSeen": "2026-12-05T18:02:09.572Z",
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 2,
+      "history": [
+        {
+          "at": "2026-12-07T22:55:42.067Z",
+          "start": "2026-12-15T16:00:00.000Z",
+          "end": "2027-01-27T16:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "14f34994aff1",
@@ -10835,32 +10891,6 @@
           "end": "2027-01-06T16:00:00.000Z"
         }
       ]
-    },
-    {
-      "id": "347ae3daa208",
-      "game": "genshin",
-      "server": "kr",
-      "type": "update",
-      "title": "7.3 버전 업데이트 「그녀가 사랑한 세상」",
-      "description": "원신 7.3 버전 업데이트 패치가 진행됩니다.",
-      "start": "2026-12-15T16:00:00.000Z",
-      "end": "2027-01-27T16:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.85,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "원신 픽업 일정 | 픽업지지",
-          "url": "https://pickupgg.com/game/genshin"
-        }
-      ],
-      "firstSeen": "2026-12-05T18:02:09.572Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 1,
-      "history": []
     },
     {
       "id": "049785f03cbc",
@@ -10989,11 +11019,15 @@
         {
           "title": "원신 2026년 12월 이벤트: 7.3 및 7.4 미리보기",
           "url": "https://topuplist.com/ko/article/genshin-impact-december-2026-events-7-3-livestream-banners-calendar"
+        },
+        {
+          "title": "원신 7.3 ‘그녀가 사랑한 세상’ 16일 업데이트…5성 아나스타샤·다니카 동시 합류 - 위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1181151"
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 42,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 44,
       "history": []
     },
     {
@@ -11022,8 +11056,8 @@
         }
       ],
       "firstSeen": "2026-12-03T11:39:26.224Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 6,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11190,20 +11224,20 @@
         }
       ],
       "community": {
-        "posts": 12,
-        "authors": 11,
-        "recommended": 1,
+        "posts": 9,
+        "authors": 9,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 12,
-            "authors": 11
+            "posts": 9,
+            "authors": 9
           }
         },
-        "at": "2026-12-06T17:55:10.704Z"
+        "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
@@ -11232,20 +11266,20 @@
         }
       ],
       "community": {
-        "posts": 5,
-        "authors": 3,
-        "recommended": 0,
+        "posts": 2,
+        "authors": 2,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 5,
-            "authors": 3
+            "posts": 2,
+            "authors": 2
           }
         },
-        "at": "2026-12-06T17:55:10.704Z"
+        "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-05T02:55:06.176Z",
@@ -11274,8 +11308,8 @@
         }
       ],
       "community": {
-        "posts": 15,
-        "authors": 14,
+        "posts": 11,
+        "authors": 10,
         "recommended": 5,
         "reliable": 0,
         "sites": [
@@ -11283,11 +11317,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 14
+            "posts": 11,
+            "authors": 10
           }
         },
-        "at": "2026-12-06T17:55:10.704Z"
+        "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-12-05T02:55:06.176Z",
       "lastSeen": "2026-12-05T02:55:06.176Z",
@@ -11454,8 +11488,8 @@
         }
       ],
       "firstSeen": "2026-12-03T11:39:26.224Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 6,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11608,8 +11642,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 23,
       "history": []
     },
     {
@@ -11650,8 +11684,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 15,
       "history": []
     },
     {
@@ -11770,34 +11804,8 @@
         }
       ],
       "firstSeen": "2026-11-03T01:37:35.318Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 5,
-      "history": []
-    },
-    {
-      "id": "04f5ccad5c42",
-      "game": "endfield",
-      "server": "kr",
-      "type": "event",
-      "title": "명일방주: 엔드필드 1주년 페스티벌: 집결! 1st 프로토콜",
-      "description": "일산 KINTEX 제2전시장에서 개최되는 명일방주: 엔드필드 1주년 오프라인 페스티벌 행사입니다.",
-      "start": "2027-01-08T16:00:00.000Z",
-      "end": "2027-01-10T16:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.85,
-      "status": "unverified",
-      "basis": "community",
-      "major": true,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "명일방주: 엔드필드 픽업 일정 | 픽업지지",
-          "url": "https://pickupgg.com/game/endfield"
-        }
-      ],
-      "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-04T18:01:44.964Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-07T22:55:42.067Z",
+      "seenCount": 6,
       "history": []
     },
     {
