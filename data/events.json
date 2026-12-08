@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:10:33.063Z",
+  "updatedAt": "2026-12-08T21:30:11.535Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -8162,7 +8162,7 @@
       "server": "kr",
       "type": "banner",
       "title": "케르 픽업 (모루, 배낭, 그리고 벌꿀)",
-      "description": "신규 6성 오퍼레이터 케르의 획득 확률이 증가하는 특별 허가 헤드헌팅 배너입니다.",
+      "description": "6성 오퍼레이터 케르의 특별 허가 헤드헌팅 픽업이 진행됩니다.",
       "start": "2026-11-25T04:00:00.000Z",
       "end": "2026-12-23T03:59:00.000Z",
       "allDay": false,
@@ -8191,11 +8191,15 @@
         {
           "title": "명일방주: 엔드필드",
           "url": "https://endfield.gryphline.com/ko-kr"
+        },
+        {
+          "title": "명일방주: 엔드필드 픽업 일정 | 픽업지지",
+          "url": "https://pickupgg.com/game/endfield"
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -8210,7 +8214,7 @@
       "server": "kr",
       "type": "banner",
       "title": "질베르타 복각 픽업 (떠도는 모든 소망에게)",
-      "description": "질베르타 오퍼레이터의 재구축 복각 헤드헌팅 배너가 진행됩니다.",
+      "description": "질베르타의 복각 헤드헌팅 픽업이 진행됩니다.",
       "start": "2026-11-25T04:00:00.000Z",
       "end": "2026-12-16T03:59:00.000Z",
       "allDay": false,
@@ -8242,8 +8246,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8466,8 +8470,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 92,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 96,
       "history": []
     },
     {
@@ -8866,8 +8870,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 28,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 30,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -9108,8 +9112,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 17,
       "history": []
     },
     {
@@ -9439,8 +9443,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 34,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 35,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9503,8 +9507,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 13,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 14,
       "history": []
     },
     {
@@ -9751,6 +9755,42 @@
       "history": []
     },
     {
+      "id": "82a331dd2b5d",
+      "game": "nikke",
+      "server": "kr",
+      "type": "event",
+      "title": "겨울 스토리 이벤트 - A.C.P.U.! HO HO HOLD IT!",
+      "description": "산타와 루돌프 테마의 겨울 대규모 스토리 이벤트",
+      "start": "2026-12-02T15:00:00.000Z",
+      "end": "2026-12-30T19:59:59.000Z",
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "승리의 여신: 니케, 12월 '겨울' 이벤트가 다가온다",
+          "url": "https://www.thisisgame.com/articles/433511"
+        },
+        {
+          "title": "[니케] 12월 3일 업데이트 — 11~18시 점검, 겨울 이벤트·브래디 12월 24일까지·키리 12월 10일부터",
+          "url": "https://raoncommu.com/board/nikke/852"
+        }
+      ],
+      "firstSeen": "2026-11-30T22:39:13.283Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 2,
+      "history": [
+        {
+          "at": "2026-12-08T21:24:17.146Z",
+          "start": "2026-12-02T15:00:00.000Z",
+          "end": "2026-12-31T15:00:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "5e42626655f8",
       "game": "umamusume",
       "server": "kr",
@@ -9773,32 +9813,6 @@
       ],
       "firstSeen": "2026-12-07T22:55:42.067Z",
       "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "82a331dd2b5d",
-      "game": "nikke",
-      "server": "kr",
-      "type": "event",
-      "title": "A.C.P.U. HO HO HOLD IT! 겨울 이벤트",
-      "description": "A.C.P.U. 스쿼드 멤버들이 등장하는 대형 겨울 스토리 이벤트입니다.",
-      "start": "2026-12-02T15:00:00.000Z",
-      "end": "2026-12-31T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.85,
-      "status": "unverified",
-      "basis": "official",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "승리의 여신: 니케, 12월 '겨울' 이벤트가 다가온다",
-          "url": "https://www.thisisgame.com/articles/433511"
-        }
-      ],
-      "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-11-30T22:39:13.283Z",
       "seenCount": 1,
       "history": []
     },
@@ -10135,8 +10149,8 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 4,
       "history": [
         {
           "at": "2026-12-05T02:55:06.176Z",
@@ -10200,8 +10214,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 20,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 21,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10215,7 +10229,7 @@
       "game": "nikke",
       "server": "kr",
       "type": "banner",
-      "title": "디젤 : 윈터 스위츠 픽업 복각",
+      "title": "픽업 모집 (재합류) - 디젤 : 윈터 스위츠",
       "description": "한정 복각 니케 '디젤 : 윈터 스위츠'의 특수 모집이 진행됩니다.",
       "start": "2026-12-03T09:00:00.000Z",
       "end": "2026-12-23T19:59:00.000Z",
@@ -10229,11 +10243,15 @@
         {
           "title": "니케 픽업 일정 · 특수 모집 이력 | BannerHistory",
           "url": "https://bannerhistory.app/ko/nikke-pickup-history"
+        },
+        {
+          "title": "[니케] 12월 3일 업데이트 — 11~18시 점검, 겨울 이벤트·브래디 12월 24일까지·키리 12월 10일부터",
+          "url": "https://raoncommu.com/board/nikke/852"
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-01T09:56:41.428Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -10519,6 +10537,32 @@
       "history": []
     },
     {
+      "id": "499c3a35a0eb",
+      "game": "nikke",
+      "server": "kr",
+      "type": "event",
+      "title": "협동작전 - 크리스탈 체임버",
+      "description": "크리스탈 체임버 상대로 진행되는 협동작전",
+      "start": "2026-12-04T03:00:00.000Z",
+      "end": "2026-12-06T14:59:59.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[니케] 12월 3일 업데이트 — 11~18시 점검, 겨울 이벤트·브래디 12월 24일까지·키리 12월 10일부터",
+          "url": "https://raoncommu.com/board/nikke/852"
+        }
+      ],
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "f17dbd2e2082",
       "game": "genshin",
       "server": "kr",
@@ -10576,7 +10620,7 @@
       "server": "kr",
       "type": "event",
       "title": "DIVE into OCEAN! 이벤트",
-      "description": "보물찾기 컨텐츠가 포함된 DIVE into OCEAN! 이벤트 진행.",
+      "description": "DIVE into OCEAN! 보물찾기 신규 이벤트 진행.",
       "start": "2026-12-07T15:00:00.000Z",
       "end": "2026-12-22T15:00:00.000Z",
       "allDay": true,
@@ -10592,8 +10636,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 32,
       "history": []
     },
     {
@@ -10601,7 +10645,7 @@
       "game": "bluearchive",
       "server": "kr",
       "type": "update",
-      "title": "2부 Vol.2 오디세이아 편 제1장: 눈동자에 비친 수평선 (전편) 메인 스토리",
+      "title": "2부 Vol.2 오디세이아 편 제1장: 눈동자에 비친 수평선 (전편)",
       "description": "메인 스토리 2부 Vol.2 오디세이아 편 제1장 전편 공개.",
       "start": "2026-12-07T15:00:00.000Z",
       "end": null,
@@ -10618,8 +10662,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 19,
       "history": []
     },
     {
@@ -10648,8 +10692,8 @@
         }
       ],
       "community": {
-        "posts": 20,
-        "authors": 18,
+        "posts": 14,
+        "authors": 13,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -10657,15 +10701,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 20,
-            "authors": 18
+            "posts": 14,
+            "authors": 13
           }
         },
-        "at": "2026-12-08T07:07:17.793Z"
+        "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10700,7 +10744,7 @@
         }
       ],
       "community": {
-        "posts": 20,
+        "posts": 16,
         "authors": 16,
         "recommended": 0,
         "reliable": 0,
@@ -10709,15 +10753,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 20,
+            "posts": 16,
             "authors": 16
           }
         },
-        "at": "2026-12-08T07:07:17.793Z"
+        "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10732,7 +10776,7 @@
       "server": "kr",
       "type": "event",
       "title": "호크마 제약해제결전",
-      "description": "야외 신비 특수장갑 호크마 제약해제결전 진행.",
+      "description": "호크마 야외 신비 특수장갑 제약해제결전 개최.",
       "start": "2026-12-08T15:00:00.000Z",
       "end": "2027-01-04T15:00:00.000Z",
       "allDay": true,
@@ -10748,33 +10792,33 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 2,
       "history": []
     },
     {
-      "id": "a88f43d7bc91",
+      "id": "4b5ed6d9b015",
       "game": "limbus",
       "server": "kr",
-      "type": "banner",
-      "title": "3성 흑수 - 사 뫼르소, 3성 취수야객 싱클레어 및 E.G.O 오혈읍루 이스마엘 픽업",
-      "description": "12월 10일 업데이트로 신규 인격 및 E.G.O 특정 추출 절차탁춘 BokGak이 진행됩니다.",
+      "type": "update",
+      "title": "정기 업데이트 2026-12-10",
+      "description": "2026년 12월 10일 정기 업데이트 예정",
       "start": "2026-12-09T15:00:00.000Z",
       "end": null,
       "allDay": true,
-      "confidence": 0.8,
+      "confidence": 0.9,
       "status": "unverified",
-      "basis": "community",
+      "basis": "official",
       "major": false,
       "rerun": false,
       "sources": [
         {
-          "title": "림버스 컴퍼니 12월 10일 신규 인격·E.G.O 프리뷰",
-          "url": "https://haleta.tistory.com/296"
+          "title": "2026년 12월 10일 정기 업데이트 안내 - 림버스 컴퍼니 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=limbuscompany&no=611883"
         }
       ],
-      "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
       "seenCount": 1,
       "history": []
     },
@@ -10820,8 +10864,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 15,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10831,12 +10875,126 @@
       ]
     },
     {
+      "id": "a88f43d7bc91",
+      "game": "limbus",
+      "server": "kr",
+      "type": "banner",
+      "title": "3성 흑수 - 사 뫼르소, 3성 취수야객 싱클레어 및 E.G.O 오혈읍루 이스마엘 픽업",
+      "description": "다음 배너에서 이스마엘 캐릭터를 추출할 수 있는 기간",
+      "start": "2026-12-10T03:00:00.000Z",
+      "end": "2026-12-24T01:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "림버스 컴퍼니 12월 10일 신규 인격·E.G.O 프리뷰",
+          "url": "https://haleta.tistory.com/296"
+        },
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/limbus/"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 3,
+      "history": [
+        {
+          "at": "2026-12-08T21:24:17.146Z",
+          "start": "2026-12-09T15:00:00.000Z",
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "6d165e6d0d7c",
+      "game": "nikke",
+      "server": "kr",
+      "type": "event",
+      "title": "솔로 레이드 시즌 44",
+      "description": "철갑 코드 보스, 약점은 풍압인 솔로 레이드 시즌 44 진행",
+      "start": "2026-12-10T03:00:00.000Z",
+      "end": "2026-12-16T19:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[니케] 12월 3일 업데이트 — 11~18시 점검, 겨울 이벤트·브래디 12월 24일까지·키리 12월 10일부터",
+          "url": "https://raoncommu.com/board/nikke/852"
+        }
+      ],
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "cf40890ddd46",
+      "game": "limbus",
+      "server": "kr",
+      "type": "banner",
+      "title": "특정 추출 – 파우스트 (픽업)",
+      "description": "특정 추출 배너에서 파우스트 캐릭터를 추출할 수 있는 기간",
+      "start": "2026-12-10T03:00:00.000Z",
+      "end": "2026-12-24T01:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/limbus/"
+        }
+      ],
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "f02022b25739",
+      "game": "limbus",
+      "server": "kr",
+      "type": "banner",
+      "title": "특정 추출 – 홍루 (픽업)",
+      "description": "특정 추출 배너에서 홍루 캐릭터를 추출할 수 있는 기간",
+      "start": "2026-12-10T03:00:00.000Z",
+      "end": "2026-12-24T01:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/limbus/"
+        }
+      ],
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "7756a76759f7",
       "game": "arknights",
       "server": "kr",
       "type": "event",
       "title": "위기 협약 시즌 #5 [적묵 작전]",
-      "description": "위기 협약 시즌 #5 [적묵 작전] 이벤트 및 관련 상시 개방 콘텐츠가 시작됩니다.",
+      "description": "위기 협약 시즌 #5 [적묵 작전] 이벤트 및 연합작전 이벤트 헤드헌팅 등이 개방됩니다.",
       "start": "2026-12-10T07:00:00.000Z",
       "end": null,
       "allDay": false,
@@ -10852,8 +11010,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10972,7 +11130,7 @@
       "server": "kr",
       "type": "event",
       "title": "페로로지라 총력전",
-      "description": "실내 신비 특수장갑 루나틱 난이도 페로로지라 총력전 진행.",
+      "description": "실내 신비 특수장갑 페로로지라 총력전 개최.",
       "start": "2026-12-14T15:00:00.000Z",
       "end": "2026-12-21T15:00:00.000Z",
       "allDay": true,
@@ -10988,8 +11146,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -11022,8 +11180,8 @@
         }
       ],
       "firstSeen": "2026-12-05T18:02:09.572Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 4,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11062,8 +11220,8 @@
         }
       ],
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 3,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11206,8 +11364,8 @@
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 46,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 47,
       "history": []
     },
     {
@@ -11315,16 +11473,42 @@
       "history": []
     },
     {
+      "id": "82e088e36301",
+      "game": "nikke",
+      "server": "kr",
+      "type": "event",
+      "title": "협동작전 - 크라켄",
+      "description": "크라켄 상대로 진행되는 협동작전",
+      "start": "2026-12-18T03:00:00.000Z",
+      "end": "2026-12-20T14:59:59.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[니케] 12월 3일 업데이트 — 11~18시 점검, 겨울 이벤트·브래디 12월 24일까지·키리 12월 10일부터",
+          "url": "https://raoncommu.com/board/nikke/852"
+        }
+      ],
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "f9a3f886c8ef",
       "game": "bluearchive",
       "server": "kr",
       "type": "event",
       "title": "여름 하늘의 프로미스 복각 이벤트",
-      "description": "카스미 수영복, 이치카 수영복 등이 등장하는 여름 하늘의 프로미스 복각 이벤트",
+      "description": "여름 하늘의 프로미스 복각 이벤트 및 관련 학생 픽업 진행.",
       "start": "2026-12-21T15:00:00.000Z",
       "end": "2027-01-05T15:00:00.000Z",
       "allDay": true,
-      "confidence": 0.85,
+      "confidence": 0.9,
       "status": "predicted",
       "basis": "futuresight",
       "major": false,
@@ -11336,8 +11520,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 18,
       "history": []
     },
     {
@@ -11345,54 +11529,12 @@
       "game": "bluearchive",
       "server": "kr",
       "type": "banner",
-      "title": "이치카(수영복) 픽업 모집",
-      "description": "신규 한정 학생 이치카(수영복)의 픽업 모집이 진행될 예정입니다.",
+      "title": "이치카 (수영복) 픽업 모집",
+      "description": "이치카(수영복) 한정 복각 픽업.",
       "start": "2026-12-21T15:00:00.000Z",
       "end": "2027-01-05T15:00:00.000Z",
       "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 10,
-        "authors": 9,
-        "recommended": 2,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 10,
-            "authors": 9
-          }
-        },
-        "at": "2026-12-08T07:07:17.793Z"
-      },
-      "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 4,
-      "history": []
-    },
-    {
-      "id": "df099bb7ea57",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "세이아(수영복) 픽업 모집",
-      "description": "한정 학생 세이아(수영복)의 복각 픽업 모집이 진행될 예정입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
+      "confidence": 0.9,
       "status": "predicted",
       "basis": "futuresight",
       "major": false,
@@ -11404,8 +11546,50 @@
         }
       ],
       "community": {
-        "posts": 13,
-        "authors": 13,
+        "posts": 7,
+        "authors": 7,
+        "recommended": 1,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 7,
+            "authors": 7
+          }
+        },
+        "at": "2026-12-08T21:24:17.146Z"
+      },
+      "firstSeen": "2026-12-04T10:39:44.731Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 5,
+      "history": []
+    },
+    {
+      "id": "df099bb7ea57",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "banner",
+      "title": "세이아 (수영복) 픽업 모집",
+      "description": "세이아(수영복) 한정 복각 픽업.",
+      "start": "2026-12-21T15:00:00.000Z",
+      "end": "2027-01-05T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        }
+      ],
+      "community": {
+        "posts": 12,
+        "authors": 11,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11413,15 +11597,57 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 13
+            "posts": 12,
+            "authors": 11
           }
         },
-        "at": "2026-12-08T07:07:17.793Z"
+        "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 6,
+      "history": []
+    },
+    {
+      "id": "0533682ae3bb",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "banner",
+      "title": "카스미 (수영복) 픽업 모집",
+      "description": "여름 하늘의 프로미스 복각 이벤트와 함께 진행되는 카스미(수영복) 신규 픽업.",
+      "start": "2026-12-21T15:00:00.000Z",
+      "end": "2027-01-05T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "몰루로그",
+          "url": "https://mollulog.net/futures"
+        }
+      ],
+      "community": {
+        "posts": 17,
+        "authors": 11,
+        "recommended": 0,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 17,
+            "authors": 11
+          }
+        },
+        "at": "2026-12-08T21:24:17.146Z"
+      },
+      "firstSeen": "2026-12-08T21:24:17.146Z",
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -11686,8 +11912,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 25,
       "history": []
     },
     {
@@ -11728,8 +11954,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-08T21:24:17.146Z",
+      "seenCount": 17,
       "history": []
     },
     {
