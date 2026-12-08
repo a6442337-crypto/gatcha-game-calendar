@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:09:41.776Z",
+  "updatedAt": "2026-12-08T07:10:33.063Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -2635,10 +2635,10 @@
       "game": "genshin",
       "server": "kr",
       "type": "update",
-      "title": "원신 7.2 버전 업데이트",
-      "description": "원신 7.2 버전 '종말의 서막'이 업데이트되어 신규 마신 임무와 스네즈나야 동부 지역이 개방되었습니다.",
+      "title": "원신 7.2 버전",
+      "description": "원신 7.2 버전이 2026년 11월 4일에 공식 출시되었으며, 12월 15일까지 진행됩니다.",
       "start": "2026-11-03T16:00:00.000Z",
-      "end": null,
+      "end": "2026-12-15T16:00:00.000Z",
       "allDay": true,
       "confidence": 0.95,
       "status": "confirmed",
@@ -2677,14 +2677,9 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 40,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 41,
       "history": [
-        {
-          "at": "2026-11-01T16:04:04.104Z",
-          "start": "2026-11-03T16:00:00.000Z",
-          "end": null
-        },
         {
           "at": "2026-11-03T01:23:19.673Z",
           "start": "2026-11-03T16:00:00.000Z",
@@ -2729,6 +2724,11 @@
           "at": "2026-12-04T10:39:44.731Z",
           "start": "2026-11-03T16:00:00.000Z",
           "end": "2026-12-15T16:00:00.000Z"
+        },
+        {
+          "at": "2026-12-08T07:07:17.793Z",
+          "start": "2026-11-03T16:00:00.000Z",
+          "end": null
         }
       ],
       "basis": "official",
@@ -2815,8 +2815,8 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-04T10:39:44.731Z",
-      "seenCount": 115,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 116,
       "history": [
         {
           "at": "2026-11-20T02:20:02.010Z",
@@ -3735,6 +3735,58 @@
       "history": []
     },
     {
+      "id": "d6d3c41f6c71",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 3.8 버전 양양 픽업",
+      "description": "명조 3.8 버전 기간 내에 진행되는 양양 픽업 일정입니다.",
+      "start": "2026-11-06T16:00:00.000Z",
+      "end": "2026-12-21T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "명조 3.8 픽업 일정: 양양 · 현령 픽업 날짜·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "72d0aed6bf84",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 3.8 버전 현령 픽업",
+      "description": "명조 3.8 버전 기간 내에 진행되는 현령 픽업 일정입니다.",
+      "start": "2026-11-06T16:00:00.000Z",
+      "end": "2026-12-21T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "명조 3.8 픽업 일정: 양양 · 현령 픽업 날짜·남은 시간 | WuWa Wiki",
+          "url": "https://wuwawiki.com/ko/banners/"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "816b38ca4ca3",
       "game": "bluearchive",
       "server": "kr",
@@ -4478,8 +4530,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-01T09:56:41.428Z",
@@ -4591,8 +4643,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 169,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 172,
       "history": [
         {
           "at": "2026-11-30T02:43:14.224Z",
@@ -5071,8 +5123,8 @@
         }
       ],
       "firstSeen": "2026-11-07T15:41:18.208Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 104,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 105,
       "history": [
         {
           "at": "2026-11-10T17:04:46.203Z",
@@ -8142,8 +8194,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -8190,8 +8242,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8414,8 +8466,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 90,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 92,
       "history": []
     },
     {
@@ -8814,8 +8866,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 27,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 28,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -9056,8 +9108,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -9387,8 +9439,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 34,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9451,8 +9503,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 12,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 13,
       "history": []
     },
     {
@@ -9646,7 +9698,7 @@
       "title": "4.5주년 기념 이벤트",
       "description": "우마무스메 4.5주년을 기념하는 대형 이벤트가 시작되었습니다.",
       "start": "2026-12-02T15:00:00.000Z",
-      "end": null,
+      "end": "2027-01-19T15:00:00.000Z",
       "allDay": true,
       "confidence": 0.86,
       "status": "confirmed",
@@ -9661,11 +9713,15 @@
         {
           "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
           "url": "https://swallow91.tistory.com/502"
+        },
+        {
+          "title": "[게임스테이션] '우마무스메' 4.5주년·'손자국메달' 캠페인...",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905433"
         }
       ],
       "firstSeen": "2026-12-06T17:55:10.704Z",
-      "lastSeen": "2026-12-06T17:55:10.704Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10023,8 +10079,8 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-07T02:33:59.867Z",
@@ -10144,8 +10200,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 19,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 20,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10520,7 +10576,7 @@
       "server": "kr",
       "type": "event",
       "title": "DIVE into OCEAN! 이벤트",
-      "description": "신규 이벤트 DIVE into OCEAN!과 코코로, 코토네 모집이 시작됩니다.",
+      "description": "보물찾기 컨텐츠가 포함된 DIVE into OCEAN! 이벤트 진행.",
       "start": "2026-12-07T15:00:00.000Z",
       "end": "2026-12-22T15:00:00.000Z",
       "allDay": true,
@@ -10536,92 +10592,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 30,
-      "history": []
-    },
-    {
-      "id": "087b6a465aa2",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "코코로 픽업 모집",
-      "description": "신규 캐릭터 코코로 픽업 모집입니다.",
-      "start": "2026-12-07T15:00:00.000Z",
-      "end": "2026-12-22T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.9,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 18,
-        "authors": 18,
-        "recommended": 0,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 18,
-            "authors": 18
-          }
-        },
-        "at": "2026-12-07T22:55:42.067Z"
-      },
-      "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 22,
-      "history": []
-    },
-    {
-      "id": "5b12cdc8b1c0",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "코토네 픽업 모집",
-      "description": "신규 캐릭터 코토네 픽업 모집입니다.",
-      "start": "2026-12-07T15:00:00.000Z",
-      "end": "2026-12-22T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.9,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 16,
-        "authors": 13,
-        "recommended": 0,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 16,
-            "authors": 13
-          }
-        },
-        "at": "2026-12-07T22:55:42.067Z"
-      },
-      "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-07T02:33:59.867Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 31,
       "history": []
     },
     {
@@ -10630,7 +10602,7 @@
       "server": "kr",
       "type": "update",
       "title": "2부 Vol.2 오디세이아 편 제1장: 눈동자에 비친 수평선 (전편) 메인 스토리",
-      "description": "메인 스토리 제2부 Vol.2 오디세이아 편 제1장 전편이 공개됩니다.",
+      "description": "메인 스토리 2부 Vol.2 오디세이아 편 제1장 전편 공개.",
       "start": "2026-12-07T15:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -10646,8 +10618,164 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-06T02:21:14.553Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 18,
+      "history": []
+    },
+    {
+      "id": "087b6a465aa2",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "banner",
+      "title": "코코로 픽업 모집",
+      "description": "블루 아카이브 한국 서버 코코로 3성 픽업 모집.",
+      "start": "2026-12-08T07:00:00.000Z",
+      "end": "2026-12-22T01:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        },
+        {
+          "title": "블루 아카이브 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/bluearchive/"
+        }
+      ],
+      "community": {
+        "posts": 20,
+        "authors": 18,
+        "recommended": 0,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 20,
+            "authors": 18
+          }
+        },
+        "at": "2026-12-08T07:07:17.793Z"
+      },
+      "firstSeen": "2026-11-20T17:50:09.319Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 23,
+      "history": [
+        {
+          "at": "2026-12-08T07:07:17.793Z",
+          "start": "2026-12-07T15:00:00.000Z",
+          "end": "2026-12-22T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "5b12cdc8b1c0",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "banner",
+      "title": "코토네 픽업 모집",
+      "description": "블루 아카이브 한국 서버 코토네 3성 픽업 모집.",
+      "start": "2026-12-08T07:00:00.000Z",
+      "end": "2026-12-22T01:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        },
+        {
+          "title": "블루 아카이브 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/bluearchive/"
+        }
+      ],
+      "community": {
+        "posts": 20,
+        "authors": 16,
+        "recommended": 0,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 20,
+            "authors": 16
+          }
+        },
+        "at": "2026-12-08T07:07:17.793Z"
+      },
+      "firstSeen": "2026-11-20T17:50:09.319Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 23,
+      "history": [
+        {
+          "at": "2026-12-08T07:07:17.793Z",
+          "start": "2026-12-07T15:00:00.000Z",
+          "end": "2026-12-22T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d20ea10b1a44",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "event",
+      "title": "호크마 제약해제결전",
+      "description": "야외 신비 특수장갑 호크마 제약해제결전 진행.",
+      "start": "2026-12-08T15:00:00.000Z",
+      "end": "2027-01-04T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "a88f43d7bc91",
+      "game": "limbus",
+      "server": "kr",
+      "type": "banner",
+      "title": "3성 흑수 - 사 뫼르소, 3성 취수야객 싱클레어 및 E.G.O 오혈읍루 이스마엘 픽업",
+      "description": "12월 10일 업데이트로 신규 인격 및 E.G.O 특정 추출 절차탁춘 BokGak이 진행됩니다.",
+      "start": "2026-12-09T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.8,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "림버스 컴퍼니 12월 10일 신규 인격·E.G.O 프리뷰",
+          "url": "https://haleta.tistory.com/296"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -10692,8 +10820,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 13,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 14,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10701,6 +10829,32 @@
           "end": "2026-12-31T14:59:59.000Z"
         }
       ]
+    },
+    {
+      "id": "7756a76759f7",
+      "game": "arknights",
+      "server": "kr",
+      "type": "event",
+      "title": "위기 협약 시즌 #5 [적묵 작전]",
+      "description": "위기 협약 시즌 #5 [적묵 작전] 이벤트 및 관련 상시 개방 콘텐츠가 시작됩니다.",
+      "start": "2026-12-10T07:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "위기 협약 시즌 #5 [적묵 작전] / '연합작전' 이벤트 헤드헌팅 등 소식",
+          "url": "https://cafe.naver.com/arknightskor/1251079"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 1,
+      "history": []
     },
     {
       "id": "98a47347ead7",
@@ -10756,8 +10910,8 @@
         "at": "2026-12-07T22:55:42.067Z"
       },
       "firstSeen": "2026-11-18T18:06:42.836Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 37,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 38,
       "history": []
     },
     {
@@ -10813,12 +10967,38 @@
       "history": []
     },
     {
+      "id": "c5c32d2ac216",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "event",
+      "title": "페로로지라 총력전",
+      "description": "실내 신비 특수장갑 루나틱 난이도 페로로지라 총력전 진행.",
+      "start": "2026-12-14T15:00:00.000Z",
+      "end": "2026-12-21T15:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
+          "url": "https://mollulog.net/futures"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:07:17.793Z",
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "347ae3daa208",
       "game": "genshin",
       "server": "kr",
       "type": "update",
-      "title": "원신 7.3 버전 '그녀가 사랑한 세상' 업데이트",
-      "description": "원신 7.3 버전 '그녀가 사랑한 세상'이 2026년 12월 16일에 업데이트됩니다.",
+      "title": "원신 7.3 버전 '그녀가 사랑한 세상'",
+      "description": "원신 7.3 버전 '그녀가 사랑한 세상'이 오는 12월 16일에 업데이트될 예정입니다.",
       "start": "2026-12-15T16:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -10842,8 +11022,8 @@
         }
       ],
       "firstSeen": "2026-12-05T18:02:09.572Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 3,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11026,8 +11206,8 @@
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 44,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 46,
       "history": []
     },
     {
@@ -11182,20 +11362,20 @@
         }
       ],
       "community": {
-        "posts": 17,
-        "authors": 15,
-        "recommended": 3,
+        "posts": 10,
+        "authors": 9,
+        "recommended": 2,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 17,
-            "authors": 15
+            "posts": 10,
+            "authors": 9
           }
         },
-        "at": "2026-12-06T17:55:10.704Z"
+        "at": "2026-12-08T07:07:17.793Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
@@ -11224,8 +11404,8 @@
         }
       ],
       "community": {
-        "posts": 9,
-        "authors": 9,
+        "posts": 13,
+        "authors": 13,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11233,151 +11413,15 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 9,
-            "authors": 9
+            "posts": 13,
+            "authors": 13
           }
         },
-        "at": "2026-12-07T22:55:42.067Z"
+        "at": "2026-12-08T07:07:17.793Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-06T02:21:14.553Z",
       "seenCount": 5,
-      "history": []
-    },
-    {
-      "id": "0533682ae3bb",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "카스미(수영복) 픽업 모집",
-      "description": "신규 학생 카스미(수영복)의 픽업 모집이 진행될 예정입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 2,
-        "authors": 2,
-        "recommended": 1,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 2,
-            "authors": 2
-          }
-        },
-        "at": "2026-12-07T22:55:42.067Z"
-      },
-      "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 2,
-      "history": []
-    },
-    {
-      "id": "6a131352bfa6",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "하스미(수영복) 픽업 모집",
-      "description": "하스미(수영복)의 복각 픽업 모집이 진행될 예정입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": true,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "community": {
-        "posts": 11,
-        "authors": 10,
-        "recommended": 5,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 11,
-            "authors": 10
-          }
-        },
-        "at": "2026-12-07T22:55:42.067Z"
-      },
-      "firstSeen": "2026-12-05T02:55:06.176Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "19dae622cf11",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "모에(수영복) 픽업 모집",
-      "description": "모에(수영복)의 복각 픽업 모집이 진행될 예정입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": true,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "firstSeen": "2026-12-05T02:55:06.176Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "11568da0a4da",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "후부키(수영복) 픽업 모집",
-      "description": "후부키(수영복)의 복각 픽업 모집이 진행될 예정입니다.",
-      "start": "2026-12-21T15:00:00.000Z",
-      "end": "2027-01-05T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": true,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "firstSeen": "2026-12-05T02:55:06.176Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 1,
       "history": []
     },
     {
@@ -11642,8 +11686,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 24,
       "history": []
     },
     {
@@ -11684,86 +11728,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 15,
-      "history": []
-    },
-    {
-      "id": "a2b89f646bfe",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "event",
-      "title": "It's our Engine! ~183호를 탈출하라!~ 이벤트",
-      "description": "'It's our Engine! ~183호를 탈출하라!~' 이벤트가 진행될 예정입니다.",
-      "start": "2027-01-04T15:00:00.000Z",
-      "end": "2027-01-19T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "firstSeen": "2026-12-05T02:55:06.176Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "43b6964115fb",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "안나 픽업 모집",
-      "description": "신규 학생 안나의 픽업 모집이 진행될 예정입니다.",
-      "start": "2027-01-04T15:00:00.000Z",
-      "end": "2027-01-19T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "firstSeen": "2026-12-05T02:55:06.176Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "ac130875625d",
-      "game": "bluearchive",
-      "server": "kr",
-      "type": "banner",
-      "title": "에리나 픽업 모집",
-      "description": "신규 학생 에리나의 픽업 모집이 진행될 예정입니다.",
-      "start": "2027-01-04T15:00:00.000Z",
-      "end": "2027-01-19T15:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
-          "url": "https://mollulog.net/futures"
-        }
-      ],
-      "firstSeen": "2026-12-05T02:55:06.176Z",
-      "lastSeen": "2026-12-05T02:55:06.176Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-08T07:07:17.793Z",
+      "seenCount": 16,
       "history": []
     },
     {
