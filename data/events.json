@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:55:36.597Z",
+  "updatedAt": "2026-12-10T00:10:47.928Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -3839,6 +3839,32 @@
       "history": []
     },
     {
+      "id": "34bcbba3e50b",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 시그리카 복각 픽업",
+      "description": "시그리카 복각 픽업 진행.",
+      "start": "2026-11-08T16:00:00.000Z",
+      "end": "2026-11-23T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "명조 이벤트 일정 — 픽업 · 버전 이벤트 캘린더 | Wuwabase",
+          "url": "https://wuwabase.com/updates/events/"
+        }
+      ],
+      "firstSeen": "2026-12-10T00:07:51.211Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "6b2671163aed",
       "game": "bluearchive",
       "server": "kr",
@@ -4488,8 +4514,8 @@
         }
       ],
       "firstSeen": "2026-11-03T02:55:38.900Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 42,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 43,
       "history": []
     },
     {
@@ -5127,8 +5153,8 @@
         }
       ],
       "firstSeen": "2026-11-07T15:41:18.208Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 105,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 106,
       "history": [
         {
           "at": "2026-11-10T17:04:46.203Z",
@@ -8202,8 +8228,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 34,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 35,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -8250,8 +8276,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 34,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 35,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8474,8 +8500,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 102,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 104,
       "history": []
     },
     {
@@ -8830,8 +8856,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 17,
       "history": [
         {
           "at": "2026-12-03T21:00:01.818Z",
@@ -8874,8 +8900,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -9116,8 +9142,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 19,
       "history": []
     },
     {
@@ -9499,8 +9525,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 36,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 37,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9563,8 +9589,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -9780,8 +9806,8 @@
         }
       ],
       "firstSeen": "2026-12-06T17:55:10.704Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -10118,7 +10144,7 @@
       "end": "2026-12-21T03:59:00.000Z",
       "allDay": false,
       "confidence": 0.95,
-      "status": "unverified",
+      "status": "confirmed",
       "basis": "official",
       "major": false,
       "rerun": true,
@@ -10130,11 +10156,15 @@
         {
           "title": "명조 3.8 픽업 일정: 현재 픽업·남은 시간 | WuWa Wiki",
           "url": "https://wuwawiki.com/ko/banners/"
+        },
+        {
+          "title": "명조 이벤트 일정 — 픽업 · 버전 이벤트 캘린더 | Wuwabase",
+          "url": "https://wuwabase.com/updates/events/"
         }
       ],
       "firstSeen": "2026-12-02T16:48:46.631Z",
-      "lastSeen": "2026-12-03T11:39:26.224Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -10175,8 +10205,8 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 8,
       "history": [
         {
           "at": "2026-12-07T02:33:59.867Z",
@@ -10296,8 +10326,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10718,7 +10748,111 @@
         }
       ],
       "firstSeen": "2026-12-09T05:48:25.013Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "6549e2a1390e",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 카멜리아 픽업",
+      "description": "카멜리아 픽업 진행.",
+      "start": "2026-12-06T16:00:00.000Z",
+      "end": "2027-01-18T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "명조 이벤트 일정 — 픽업 · 버전 이벤트 캘린더 | Wuwabase",
+          "url": "https://wuwabase.com/updates/events/"
+        }
+      ],
+      "firstSeen": "2026-12-10T00:07:51.211Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "7da7ddc8904c",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 로코코 픽업",
+      "description": "로코코 픽업 진행.",
+      "start": "2026-12-06T16:00:00.000Z",
+      "end": "2027-01-18T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "명조 이벤트 일정 — 픽업 · 버전 이벤트 캘린더 | Wuwabase",
+          "url": "https://wuwabase.com/updates/events/"
+        }
+      ],
+      "firstSeen": "2026-12-10T00:07:51.211Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "43382ab92012",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 페비 픽업",
+      "description": "페비 픽업 진행.",
+      "start": "2026-12-06T16:00:00.000Z",
+      "end": "2027-01-18T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "명조 이벤트 일정 — 픽업 · 버전 이벤트 캘린더 | Wuwabase",
+          "url": "https://wuwabase.com/updates/events/"
+        }
+      ],
+      "firstSeen": "2026-12-10T00:07:51.211Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "6de2fb25a04b",
+      "game": "wuwa",
+      "server": "kr",
+      "type": "banner",
+      "title": "명조 브렌트 픽업",
+      "description": "브렌트 픽업 진행.",
+      "start": "2026-12-06T16:00:00.000Z",
+      "end": "2027-01-18T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "명조 이벤트 일정 — 픽업 · 버전 이벤트 캘린더 | Wuwabase",
+          "url": "https://wuwabase.com/updates/events/"
+        }
+      ],
+      "firstSeen": "2026-12-10T00:07:51.211Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
       "seenCount": 1,
       "history": []
     },
@@ -10744,8 +10878,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 34,
       "history": []
     },
     {
@@ -10774,8 +10908,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 20,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 21,
       "history": []
     },
     {
@@ -10784,8 +10918,8 @@
       "server": "kr",
       "type": "banner",
       "title": "코코로 픽업 모집",
-      "description": "3성 코코로 픽업 모집이 진행 중입니다.",
-      "start": "2026-12-07T15:00:00.000Z",
+      "description": "블루 아카이브 한국 서버 코코로 3성 픽업 모집이 진행됩니다.",
+      "start": "2026-12-08T07:00:00.000Z",
       "end": "2026-12-22T01:59:00.000Z",
       "allDay": false,
       "confidence": 0.95,
@@ -10805,6 +10939,10 @@
         {
           "title": "블루 아카이브 픽업 · 이벤트 · 업데이트 일정 · RE:CAL",
           "url": "https://recal.kr/ko/e/game/bluearchive"
+        },
+        {
+          "title": "블루 아카이브 2부 ‘오디세이아 편’ 개막…신규 학생 코코로·코토네 22일까지 픽업",
+          "url": "https://www.wikitree.co.kr/articles/1181837"
         }
       ],
       "community": {
@@ -10824,8 +10962,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 25,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 26,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10836,6 +10974,11 @@
           "at": "2026-12-09T05:48:25.013Z",
           "start": "2026-12-08T07:00:00.000Z",
           "end": "2026-12-22T01:59:00.000Z"
+        },
+        {
+          "at": "2026-12-10T00:07:51.211Z",
+          "start": "2026-12-07T15:00:00.000Z",
+          "end": "2026-12-22T01:59:00.000Z"
         }
       ]
     },
@@ -10845,8 +10988,8 @@
       "server": "kr",
       "type": "banner",
       "title": "코토네 픽업 모집",
-      "description": "3성 코토네 픽업 모집이 진행 중입니다.",
-      "start": "2026-12-07T15:00:00.000Z",
+      "description": "블루 아카이브 한국 서버 코토네 3성 픽업 모집이 진행됩니다.",
+      "start": "2026-12-08T07:00:00.000Z",
       "end": "2026-12-22T01:59:00.000Z",
       "allDay": false,
       "confidence": 0.95,
@@ -10866,6 +11009,10 @@
         {
           "title": "블루 아카이브 픽업 · 이벤트 · 업데이트 일정 · RE:CAL",
           "url": "https://recal.kr/ko/e/game/bluearchive"
+        },
+        {
+          "title": "블루 아카이브 2부 ‘오디세이아 편’ 개막…신규 학생 코코로·코토네 22일까지 픽업",
+          "url": "https://www.wikitree.co.kr/articles/1181837"
         }
       ],
       "community": {
@@ -10885,8 +11032,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 25,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 26,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10896,6 +11043,11 @@
         {
           "at": "2026-12-09T05:48:25.013Z",
           "start": "2026-12-08T07:00:00.000Z",
+          "end": "2026-12-22T01:59:00.000Z"
+        },
+        {
+          "at": "2026-12-10T00:07:51.211Z",
+          "start": "2026-12-07T15:00:00.000Z",
           "end": "2026-12-22T01:59:00.000Z"
         }
       ]
@@ -10922,8 +11074,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 4,
       "history": []
     },
     {
@@ -10998,8 +11150,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 17,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -11014,7 +11166,7 @@
       "server": "kr",
       "type": "banner",
       "title": "3성 흑수 - 사 뫼르소, 3성 취수야객 싱클레어 및 E.G.O 오혈읍루 이스마엘 픽업",
-      "description": "오혈읍루 이스마엘 신규 픽업이 진행됩니다.",
+      "description": "흑수 - 사 필두 뫼르소 및 오혈읍루 이스마엘 신규 인격/E.G.O 추출 배너가 진행됩니다.",
       "start": "2026-12-10T03:00:00.000Z",
       "end": "2026-12-24T01:00:00.000Z",
       "allDay": false,
@@ -11034,8 +11186,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 6,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -11127,8 +11279,8 @@
       "game": "arknights",
       "server": "kr",
       "type": "event",
-      "title": "위기 협약 시즌 #5 [적묵 작전]",
-      "description": "위기 협약 시즌 #5 [적묵 작전] 이벤트가 12월 10일 16:00부터 개방됩니다.",
+      "title": "위기 협약 시즌 #5 '적묵 작전'",
+      "description": "위기 협약 시즌 #5 '적묵 작전'이 12월 10일 오후 4시에 개방됩니다.",
       "start": "2026-12-10T07:00:00.000Z",
       "end": null,
       "allDay": false,
@@ -11141,11 +11293,41 @@
         {
           "title": "위기 협약 시즌 #5 [적묵 작전] / '연합작전' 이벤트 헤드헌팅 등 소식",
           "url": "https://cafe.naver.com/arknightskor/1251079"
+        },
+        {
+          "title": "[위기 협약 시즌 #5] '적묵 작전' 메인 트레일러(PV)",
+          "url": "https://cafe.naver.com/arknightskor/1251103"
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 4,
+      "history": []
+    },
+    {
+      "id": "2c76602259c9",
+      "game": "arknights",
+      "server": "kr",
+      "type": "banner",
+      "title": "특선 헤드헌팅 '연합 작전' (르무엔, 불피스폴리아, 내스티, 님프 등)",
+      "description": "특선 헤드헌팅 '연합 작전'이 개방되며 르무엔, 불피스폴리아, 내스티, 님프 등의 채용 확률이 상승합니다.",
+      "start": "2026-12-10T07:00:00.000Z",
+      "end": "2026-12-23T18:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "특선 헤드헌팅 [연합 작전] 개방 안내",
+          "url": "https://cafe.naver.com/arknightskor/1251100"
+        }
+      ],
+      "firstSeen": "2026-12-10T00:07:51.211Z",
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -11196,8 +11378,8 @@
         }
       ],
       "firstSeen": "2026-12-09T05:48:25.013Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -11358,8 +11540,8 @@
         }
       ],
       "firstSeen": "2026-12-09T05:48:25.013Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -11384,8 +11566,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 4,
       "history": []
     },
     {
@@ -11418,8 +11600,8 @@
         }
       ],
       "firstSeen": "2026-12-05T18:02:09.572Z",
-      "lastSeen": "2026-12-08T21:24:17.146Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 5,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11662,8 +11844,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 19,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 20,
       "history": []
     },
     {
@@ -11688,20 +11870,20 @@
         }
       ],
       "community": {
-        "posts": 6,
-        "authors": 5,
-        "recommended": 1,
+        "posts": 12,
+        "authors": 10,
+        "recommended": 2,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 6,
-            "authors": 5
+            "posts": 12,
+            "authors": 10
           }
         },
-        "at": "2026-12-09T05:48:25.013Z"
+        "at": "2026-12-10T00:07:51.211Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-08T21:24:17.146Z",
@@ -11730,20 +11912,20 @@
         }
       ],
       "community": {
-        "posts": 14,
-        "authors": 14,
-        "recommended": 0,
+        "posts": 10,
+        "authors": 10,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 14,
-            "authors": 14
+            "posts": 10,
+            "authors": 10
           }
         },
-        "at": "2026-12-09T05:48:25.013Z"
+        "at": "2026-12-10T00:07:51.211Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-08T21:24:17.146Z",
@@ -11772,8 +11954,8 @@
         }
       ],
       "community": {
-        "posts": 16,
-        "authors": 10,
+        "posts": 11,
+        "authors": 9,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11781,11 +11963,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 16,
-            "authors": 10
+            "posts": 11,
+            "authors": 9
           }
         },
-        "at": "2026-12-09T05:48:25.013Z"
+        "at": "2026-12-10T00:07:51.211Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-08T21:24:17.146Z",
@@ -11950,8 +12132,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 27,
       "history": []
     },
     {
@@ -11992,8 +12174,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-10T00:07:51.211Z",
+      "seenCount": 19,
       "history": []
     },
     {

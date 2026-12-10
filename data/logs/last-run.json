@@ -1,81 +1,73 @@
 {
-  "startedAt": "2026-12-09T05:48:25.013Z",
+  "startedAt": "2026-12-10T00:07:51.211Z",
   "model": "gemini:gemini-3.5-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 1,
+      "accepted": 1,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 16,
+            "results": 17,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 10,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "원신 픽업 기원 일정: fetch failed",
-              "원신 업데이트 이벤트 일정: fetch failed"
-            ]
+            "ok": 2,
+            "results": 20,
+            "errors": []
           }
         },
         "pagesFetched": 1,
         "pageErrors": 5,
-        "irrelevant": 7,
+        "irrelevant": 27,
         "newsResolved": 6,
         "official": 0,
-        "results": 22,
+        "results": 25,
         "pages": 1
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 8,
-      "accepted": 5,
+      "found": 2,
+      "accepted": 1,
       "rejected": [
-        "아스트라 야오 픽업: 미래시 대상 게임 아님",
-        "엘렌 픽업: 미래시 대상 게임 아님",
-        "4.8 버전 「필름에서 온 여행객」 업데이트: 미래시 대상 게임 아님"
+        "붕괴: 스타레일 4.7 버전 업데이트: 이미 지난 일정"
       ],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 12,
+            "results": 13,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 9,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "스타레일 워프 픽업 일정: fetch failed",
-              "붕괴 스타레일 업데이트 이벤트 일정: fetch failed"
-            ]
+            "ok": 2,
+            "results": 19,
+            "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 20,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 19,
         "newsResolved": 6,
         "official": 0,
-        "results": 18,
-        "pages": 3
+        "results": 25,
+        "pages": 4
       }
     },
     {
@@ -88,30 +80,27 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 16,
+            "results": 18,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 10,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "젠레스 존 제로 픽업 일정: fetch failed",
-              "젠레스 존 제로 업데이트 이벤트 일정: fetch failed"
-            ]
+            "ok": 2,
+            "results": 20,
+            "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
-        "irrelevant": 11,
-        "newsResolved": 0,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 29,
+        "newsResolved": 6,
         "official": 0,
-        "results": 22,
-        "pages": 6
+        "results": 25,
+        "pages": 5
       }
     },
     {
@@ -124,44 +113,40 @@
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 20,
+            "results": 21,
             "errors": []
           },
           "bing": {
             "ok": 3,
-            "results": 8,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "블루아카이브 픽업 모집 일정: fetch failed",
-              "블루아카이브 미래시 픽업: fetch failed",
-              "블루아카이브 이벤트 업데이트 일정: fetch failed"
-            ]
+            "ok": 3,
+            "results": 24,
+            "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 8,
-        "newsResolved": 0,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 42,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 4
       }
     },
     {
       "game": "nikke",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 21,
+            "results": 20,
             "errors": []
           },
           "bing": {
@@ -170,58 +155,51 @@
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "니케 픽업 모집 일정: fetch failed",
-              "승리의 여신 니케 업데이트 이벤트: fetch failed"
-            ]
+            "ok": 2,
+            "results": 20,
+            "errors": []
           }
         },
-        "pagesFetched": 0,
-        "pageErrors": 0,
-        "irrelevant": 15,
-        "newsResolved": 0,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 27,
+        "newsResolved": 6,
         "official": 0,
-        "results": 21,
-        "pages": 0
+        "results": 25,
+        "pages": 4
       }
     },
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 1,
-      "accepted": 1,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 5,
+            "results": 4,
             "errors": []
           },
           "bing": {
             "ok": 3,
-            "results": 8,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "우마무스메 한섭 픽업 가챠 일정: fetch failed",
-              "우마무스메 한섭 미래시 픽업: fetch failed",
-              "우마무스메 이벤트 업데이트 일정: fetch failed"
-            ]
+            "ok": 3,
+            "results": 26,
+            "errors": []
           }
         },
-        "pagesFetched": 2,
-        "pageErrors": 4,
-        "irrelevant": 20,
-        "newsResolved": 0,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 43,
+        "newsResolved": 4,
         "official": 0,
-        "results": 13,
-        "pages": 2
+        "results": 25,
+        "pages": 5
       }
     },
     {
@@ -243,22 +221,18 @@
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "명일방주 헤드헌팅 픽업 일정 -엔드필드: fetch failed",
-              "명일방주 한섭 미래시 헤드헌팅: fetch failed",
-              "명일방주 이벤트 업데이트 일정 -엔드필드: fetch failed"
-            ]
+            "ok": 3,
+            "results": 30,
+            "errors": []
           }
         },
-        "pagesFetched": 1,
-        "pageErrors": 0,
-        "irrelevant": 12,
-        "newsResolved": 0,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 21,
+        "newsResolved": 1,
         "official": 15,
-        "results": 1,
-        "pages": 16
+        "results": 21,
+        "pages": 19
       }
     },
     {
@@ -271,7 +245,7 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 14,
+            "results": 13,
             "errors": []
           },
           "bing": {
@@ -280,64 +254,58 @@
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "엔드필드 픽업 일정: fetch failed",
-              "명일방주 엔드필드 업데이트 이벤트: fetch failed"
-            ]
+            "ok": 2,
+            "results": 18,
+            "errors": []
           }
         },
-        "pagesFetched": 1,
-        "pageErrors": 0,
-        "irrelevant": 20,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 33,
         "newsResolved": 0,
         "official": 0,
-        "results": 12,
-        "pages": 1
+        "results": 25,
+        "pages": 4
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 7,
+      "accepted": 7,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 19,
+            "results": 17,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 10,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "명조 픽업 공명자 일정: fetch failed",
-              "명조 워더링 웨이브 업데이트 이벤트: fetch failed"
-            ]
+            "ok": 2,
+            "results": 20,
+            "errors": []
           }
         },
-        "pagesFetched": 2,
-        "pageErrors": 4,
-        "irrelevant": 5,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 24,
         "newsResolved": 0,
         "official": 0,
-        "results": 24,
-        "pages": 2
+        "results": 25,
+        "pages": 3
       }
     },
     {
       "game": "limbus",
       "server": "kr",
-      "found": 8,
-      "accepted": 8,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -348,26 +316,22 @@
           },
           "bing": {
             "ok": 3,
-            "results": 10,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
-            "ok": 0,
-            "results": 0,
-            "errors": [
-              "림버스 컴퍼니 신규 인격 추출 일정: fetch failed",
-              "림버스 컴퍼니 발푸르기스의 밤 일정: fetch failed",
-              "림버스 컴퍼니 업데이트 예정: fetch failed"
-            ]
+            "ok": 3,
+            "results": 29,
+            "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 19,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 41,
         "newsResolved": 0,
         "official": 0,
-        "results": 13,
-        "pages": 5
+        "results": 25,
+        "pages": 4
       }
     }
   ],
@@ -380,7 +344,7 @@
         "세이아",
         "카스미"
       ],
-      "posts": 109,
+      "posts": 113,
       "attached": 3,
       "errors": []
     },
@@ -388,7 +352,7 @@
       "game": "umamusume",
       "gallery": "umamusu",
       "searched": [],
-      "posts": 61,
+      "posts": 62,
       "attached": 0,
       "errors": []
     },
@@ -407,9 +371,9 @@
   ],
   "quotaStop": null,
   "stats": {
-    "added": 10,
-    "updated": 12,
-    "unchanged": 28
+    "added": 6,
+    "updated": 4,
+    "unchanged": 27
   },
-  "finishedAt": "2026-12-09T05:55:36.597Z"
+  "finishedAt": "2026-12-10T00:10:47.928Z"
 }
