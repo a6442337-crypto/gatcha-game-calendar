@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:10:47.928Z",
+  "updatedAt": "2026-12-10T09:49:43.078Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -4560,8 +4560,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 9,
       "history": [
         {
           "at": "2026-12-01T09:56:41.428Z",
@@ -4673,8 +4673,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 175,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 176,
       "history": [
         {
           "at": "2026-11-30T02:43:14.224Z",
@@ -4927,8 +4927,8 @@
         }
       ],
       "firstSeen": "2026-11-28T03:19:21.707Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 3,
       "history": [
         {
           "at": "2026-12-05T18:02:09.572Z",
@@ -6041,7 +6041,7 @@
       "server": "kr",
       "type": "banner",
       "title": "사토노 크라운 픽업 (맑은 섬에 핀 아름다운 꽃)",
-      "description": "3성 맑은 섬에 핀 아름다운 꽃 사토노 크라운 육성 우마무스메 픽업 이벤트가 진행됩니다.",
+      "description": "바캉스 콘셉트의 3성 [맑은 섬에 핀 아름다운 꽃] 사토노 크라운 육성 우마무스메 픽업 이벤트.",
       "start": "2026-11-18T15:00:00.000Z",
       "end": "2026-12-03T02:59:00.000Z",
       "allDay": false,
@@ -6070,6 +6070,10 @@
         {
           "title": "[우마무스메] 11월 스케줄+레이스 이벤트 안내 - 모바일 게임 정보 ...",
           "url": "https://m.ruliweb.com/news/board/320108/read/2296372"
+        },
+        {
+          "title": "우마무스메, 서머 데이즈 You 그라피티 19일 개최 | 우마무스메:프리티 더비 인벤",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323633&site=uma"
         }
       ],
       "community": {
@@ -6089,8 +6093,8 @@
         "at": "2026-11-25T05:55:42.720Z"
       },
       "firstSeen": "2026-11-10T17:04:46.203Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 47,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 48,
       "history": [
         {
           "at": "2026-11-18T18:06:42.836Z",
@@ -6164,7 +6168,7 @@
       "server": "kr",
       "type": "banner",
       "title": "슈발 그랑 픽업 (잔잔한 여름의 네이비 드롭)",
-      "description": "3성 잔잔한 여름의 네이비 드롭 슈발 그랑 육성 우마무스메 픽업 이벤트가 진행됩니다.",
+      "description": "바캉스 콘셉트의 3성 [잔잔한 여름의 네이비 드롭] 슈발 그랑 육성 우마무스메 픽업 이벤트.",
       "start": "2026-11-18T15:00:00.000Z",
       "end": "2026-12-03T02:59:00.000Z",
       "allDay": false,
@@ -6185,11 +6189,15 @@
         {
           "title": "[우마무스메] 11월 스케줄+레이스 이벤트 안내 - 모바일 게임 정보 ...",
           "url": "https://m.ruliweb.com/news/board/320108/read/2296372"
+        },
+        {
+          "title": "우마무스메, 서머 데이즈 You 그라피티 19일 개최 | 우마무스메:프리티 더비 인벤",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323633&site=uma"
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-05T18:02:09.572Z",
-      "seenCount": 11,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 12,
       "history": []
     },
     {
@@ -6198,7 +6206,7 @@
       "server": "kr",
       "type": "banner",
       "title": "윈 바리아시옹 서포트 카드 픽업 (수면의 프린시펄)",
-      "description": "SSR Tranquillo 두라멘테 서포트 카드 픽업이 진행됩니다.",
+      "description": "SSR [Tranquillo] 두라멘테 서포트 카드 픽업 이벤트.",
       "start": "2026-11-18T15:00:00.000Z",
       "end": "2026-12-03T02:59:00.000Z",
       "allDay": false,
@@ -6223,11 +6231,15 @@
         {
           "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
           "url": "https://swallow91.tistory.com/502"
+        },
+        {
+          "title": "우마무스메, 서머 데이즈 You 그라피티 19일 개최 | 우마무스메:프리티 더비 인벤",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323633&site=uma"
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 24,
       "history": []
     },
     {
@@ -8228,8 +8240,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 35,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 36,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -8276,8 +8288,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 35,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 36,
       "history": [
         {
           "at": "2026-11-24T05:20:07.320Z",
@@ -8500,8 +8512,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 104,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 106,
       "history": []
     },
     {
@@ -8856,8 +8868,8 @@
         }
       ],
       "firstSeen": "2026-11-27T03:38:38.435Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 18,
       "history": [
         {
           "at": "2026-12-03T21:00:01.818Z",
@@ -8900,8 +8912,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 34,
       "history": [
         {
           "at": "2026-11-29T17:54:05.192Z",
@@ -9142,8 +9154,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 19,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 20,
       "history": []
     },
     {
@@ -9274,8 +9286,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9525,8 +9537,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 37,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 38,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -9589,8 +9601,8 @@
         }
       ],
       "firstSeen": "2026-11-30T02:43:14.224Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 17,
       "history": []
     },
     {
@@ -9656,8 +9668,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 113,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 114,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9871,32 +9883,6 @@
           "end": "2026-12-31T15:00:00.000Z"
         }
       ]
-    },
-    {
-      "id": "5e42626655f8",
-      "game": "umamusume",
-      "server": "kr",
-      "type": "event",
-      "title": "4.5주년 기념 캠페인 및 손자국 메달 캠페인",
-      "description": "한국 서버 서비스 4.5주년을 기념하여 손자국 메달 캠페인 등 다양한 보상 이벤트가 진행됩니다.",
-      "start": "2026-12-02T15:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.9,
-      "status": "unverified",
-      "basis": "official",
-      "major": true,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[게임스테이션] '우마무스메' 4.5주년·'손자국메달' 캠페인·'엘소드' 신규 캐릭터·희망스튜디오 '기부 이벤트'·'낙원' 더 게임 어워드 출품·'낚시의 신'-'로아' 업뎃·'리니지' 일본서 프리오픈·스게-업서드 벤처스 '퍼블리싱'·'애니팡2'-'보노보노' 제휴 - 뉴스웍스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzU0dJTm1lUWhZangwSDN3MXVrVDh1UVpxWGFrb2o2ZXg5NmY0TWxQYWZtTm16bUoyM2hsbXM4T0owakNJRFlnTjFKNnc4el9RVzIxUmdiUWFHcWNiWkdURjg1eVVPU1YwUzBFX2RoVdIBc0FVX3lxTFBPdlFzZzQ3WkptQUdNNzJRVExscENfcDRnaGUwQnp2Rm5lMnVsNVNPcVNucjlQeVRNVzZ2eHJlajZjMHhObXVvZTM1VW1hdFRHTDRRNk5melhpVWdOOS1zbVZqaGlSMzkyN1BURktHYnJldkU?oc=5"
-        }
-      ],
-      "firstSeen": "2026-12-07T22:55:42.067Z",
-      "lastSeen": "2026-12-07T22:55:42.067Z",
-      "seenCount": 1,
-      "history": []
     },
     {
       "id": "1c7470917869",
@@ -10205,8 +10191,8 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 9,
       "history": [
         {
           "at": "2026-12-07T02:33:59.867Z",
@@ -10261,8 +10247,8 @@
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-05T02:55:06.176Z",
@@ -10326,8 +10312,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10862,7 +10848,7 @@
       "server": "kr",
       "type": "event",
       "title": "DIVE into OCEAN! 이벤트",
-      "description": "DIVE into OCEAN! 이벤트가 진행 중입니다.",
+      "description": "오디세이아 해양학원 배경의 DIVE into OCEAN! 신규 이벤트가 진행됩니다.",
       "start": "2026-12-07T15:00:00.000Z",
       "end": "2026-12-22T15:00:00.000Z",
       "allDay": true,
@@ -10875,11 +10861,15 @@
         {
           "title": "블루 아카이브 이벤트, 픽업 미래시 | 몰루로그",
           "url": "https://mollulog.net/futures"
+        },
+        {
+          "title": "블루 아카이브 2부 ‘오디세이아 편’ 개막…신규 학생 코코로·코토네 22일까지 픽업",
+          "url": "https://www.wikitree.co.kr/articles/1181837"
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 34,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 35,
       "history": []
     },
     {
@@ -10887,8 +10877,8 @@
       "game": "bluearchive",
       "server": "kr",
       "type": "update",
-      "title": "메인 스토리 2부 Vol.2 오디세이아 편 제1장: 눈동자에 비친 수평선 (전편)",
-      "description": "메인 스토리 2부 Vol.2 오디세이아 편 제1장 전편이 공개되었습니다.",
+      "title": "제2부 Vol.2 오디세이아 편 제1장: 눈동자에 비친 수평선 (전편)",
+      "description": "메인 스토리 제2부 오디세이아 편 제1장 전편이 공개되었습니다.",
       "start": "2026-12-07T15:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -10905,11 +10895,15 @@
         {
           "title": "넥슨, ‘블루 아카이브’ 메인 스토리 2부 ‘오디세이아’ 업데이트",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12dVN3MUc4UllySVRsSXI5TGF4UTRFNnpGS05iMFQ4cjRiOW43dWduazBEOURtUjRCR2R1UVNvcGFCWHRPM1Uwc19ONDlKdmRCaUkwdGREWXVfQzFCbXNUbFY2aEtLWS1IaUJn?oc=5"
+        },
+        {
+          "title": "블루 아카이브 2부 ‘오디세이아 편’ 개막…신규 학생 코코로·코토네 22일까지 픽업",
+          "url": "https://www.wikitree.co.kr/articles/1181837"
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 21,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 22,
       "history": []
     },
     {
@@ -10918,7 +10912,7 @@
       "server": "kr",
       "type": "banner",
       "title": "코코로 픽업 모집",
-      "description": "블루 아카이브 한국 서버 코코로 3성 픽업 모집이 진행됩니다.",
+      "description": "신규 학생 오디세이아 해양학원 다이빙부 코코로의 픽업 모집이 진행됩니다.",
       "start": "2026-12-08T07:00:00.000Z",
       "end": "2026-12-22T01:59:00.000Z",
       "allDay": false,
@@ -10962,8 +10956,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 27,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10988,7 +10982,7 @@
       "server": "kr",
       "type": "banner",
       "title": "코토네 픽업 모집",
-      "description": "블루 아카이브 한국 서버 코토네 3성 픽업 모집이 진행됩니다.",
+      "description": "신규 학생 오디세이아 해양학원 다이빙부 코토네의 픽업 모집이 진행됩니다.",
       "start": "2026-12-08T07:00:00.000Z",
       "end": "2026-12-22T01:59:00.000Z",
       "allDay": false,
@@ -11032,8 +11026,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 27,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -11074,8 +11068,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -11150,8 +11144,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 18,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -11166,11 +11160,11 @@
       "server": "kr",
       "type": "banner",
       "title": "3성 흑수 - 사 뫼르소, 3성 취수야객 싱클레어 및 E.G.O 오혈읍루 이스마엘 픽업",
-      "description": "흑수 - 사 필두 뫼르소 및 오혈읍루 이스마엘 신규 인격/E.G.O 추출 배너가 진행됩니다.",
+      "description": "흑수 - 사 필두 뫼르소와 오혈읍루 이스마엘 신규 인격 및 E.G.O 픽업 추출이 진행됩니다.",
       "start": "2026-12-10T03:00:00.000Z",
       "end": "2026-12-24T01:00:00.000Z",
       "allDay": false,
-      "confidence": 0.9,
+      "confidence": 0.95,
       "status": "unverified",
       "basis": "official",
       "major": false,
@@ -11186,8 +11180,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -11280,7 +11274,7 @@
       "server": "kr",
       "type": "event",
       "title": "위기 협약 시즌 #5 '적묵 작전'",
-      "description": "위기 협약 시즌 #5 '적묵 작전'이 12월 10일 오후 4시에 개방됩니다.",
+      "description": "위기 협약 시즌 #5 '적묵 작전'이 개방됩니다.",
       "start": "2026-12-10T07:00:00.000Z",
       "end": null,
       "allDay": false,
@@ -11297,12 +11291,27 @@
         {
           "title": "[위기 협약 시즌 #5] '적묵 작전' 메인 트레일러(PV)",
           "url": "https://cafe.naver.com/arknightskor/1251103"
+        },
+        {
+          "title": "[공식 공지 · 작성 2026-12-10 17:15 KST] [위기 협약 시즌 #5] '적묵 작전' 훈장 획득 인증 이벤트(~12/24)",
+          "url": "https://cafe.naver.com/arknightskor/1251132"
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 4,
-      "history": []
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 6,
+      "history": [
+        {
+          "at": "2026-12-10T09:40:23.265Z",
+          "start": "2026-12-10T07:00:00.000Z",
+          "end": null
+        },
+        {
+          "at": "2026-12-10T09:40:23.265Z",
+          "start": "2026-12-09T15:00:00.000Z",
+          "end": "2026-12-24T14:59:00.000Z"
+        }
+      ]
     },
     {
       "id": "2c76602259c9",
@@ -11310,7 +11319,7 @@
       "server": "kr",
       "type": "banner",
       "title": "특선 헤드헌팅 '연합 작전' (르무엔, 불피스폴리아, 내스티, 님프 등)",
-      "description": "특선 헤드헌팅 '연합 작전'이 개방되며 르무엔, 불피스폴리아, 내스티, 님프 등의 채용 확률이 상승합니다.",
+      "description": "특선 헤드헌팅 '연합 작전'이 개방되며 지정된 6성 및 5성 오퍼레이터만 채용할 수 있습니다.",
       "start": "2026-12-10T07:00:00.000Z",
       "end": "2026-12-23T18:59:00.000Z",
       "allDay": false,
@@ -11326,8 +11335,8 @@
         }
       ],
       "firstSeen": "2026-12-10T00:07:51.211Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -11566,8 +11575,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -11575,8 +11584,8 @@
       "game": "genshin",
       "server": "kr",
       "type": "update",
-      "title": "원신 7.3 버전 '그녀가 사랑한 세상'",
-      "description": "원신 7.3 버전 '그녀가 사랑한 세상'이 오는 12월 16일에 업데이트될 예정입니다.",
+      "title": "원신 7.3 버전 '그녀가 사랑한 세상' 업데이트",
+      "description": "원신 7.3 버전 '그녀가 사랑한 세상' 업데이트가 12월 16일에 진행되며 5성 아나스타샤와 다니카가 합류합니다.",
       "start": "2026-12-15T16:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -11597,11 +11606,15 @@
         {
           "title": "호요버스, ‘원신’, 7.3 버전 ‘그녀가 사랑한 세상’ 오는 16일 업데이트 - 게임어바웃",
           "url": "http://www.gameabout.com/news/articleView.html?idxno=101527"
+        },
+        {
+          "title": "원신 7.3 버전, 16일 티바트 최종 결전",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324281"
         }
       ],
       "firstSeen": "2026-12-05T18:02:09.572Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 6,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11740,8 +11753,8 @@
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-09T05:48:25.013Z",
-      "seenCount": 49,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 51,
       "history": []
     },
     {
@@ -11827,8 +11840,8 @@
       "game": "bluearchive",
       "server": "kr",
       "type": "event",
-      "title": "여름 하늘의 프로미스 복각 이벤트",
-      "description": "여름 하늘의 프로미스 복각 이벤트가 예정되어 있습니다.",
+      "title": "여름 하늘의 프로미스 복각 이벤트 및 픽업",
+      "description": "여름 하늘의 프로미스 복각 이벤트와 수영복 카스미, 수영복 이치카, 수영복 세이아, 수영복 하스미, 수영복 모에, 수영복 후부키 등 복각/신규 픽업이 예정되어 있습니다.",
       "start": "2026-12-21T15:00:00.000Z",
       "end": "2027-01-05T15:00:00.000Z",
       "allDay": true,
@@ -11844,8 +11857,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 20,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 21,
       "history": []
     },
     {
@@ -11870,20 +11883,20 @@
         }
       ],
       "community": {
-        "posts": 12,
-        "authors": 10,
-        "recommended": 2,
+        "posts": 15,
+        "authors": 12,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 12,
-            "authors": 10
+            "posts": 15,
+            "authors": 12
           }
         },
-        "at": "2026-12-10T00:07:51.211Z"
+        "at": "2026-12-10T09:40:23.265Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-08T21:24:17.146Z",
@@ -11912,20 +11925,20 @@
         }
       ],
       "community": {
-        "posts": 10,
-        "authors": 10,
-        "recommended": 1,
+        "posts": 8,
+        "authors": 7,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 10,
-            "authors": 10
+            "posts": 8,
+            "authors": 7
           }
         },
-        "at": "2026-12-10T00:07:51.211Z"
+        "at": "2026-12-10T09:40:23.265Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-08T21:24:17.146Z",
@@ -11954,8 +11967,8 @@
         }
       ],
       "community": {
-        "posts": 11,
-        "authors": 9,
+        "posts": 7,
+        "authors": 6,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11963,11 +11976,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 11,
-            "authors": 9
+            "posts": 7,
+            "authors": 6
           }
         },
-        "at": "2026-12-10T00:07:51.211Z"
+        "at": "2026-12-10T09:40:23.265Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-08T21:24:17.146Z",
@@ -12132,8 +12145,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 27,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 28,
       "history": []
     },
     {
@@ -12174,8 +12187,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-10T00:07:51.211Z",
-      "seenCount": 19,
+      "lastSeen": "2026-12-10T09:40:23.265Z",
+      "seenCount": 20,
       "history": []
     },
     {
