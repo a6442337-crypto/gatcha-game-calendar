@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-12-11T02:40:19.053Z",
-  "model": "gemini:gemini-3.6-flash+gemini:gemini-3.7-flash",
+  "startedAt": "2026-12-11T10:54:54.381Z",
+  "model": "groq:openai/gpt-oss-120b+gemini:gemini-3.5-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 1,
+      "accepted": 1,
       "rejected": [],
       "search": {
         "providers": {
@@ -28,7 +28,7 @@
         },
         "pagesFetched": 2,
         "pageErrors": 4,
-        "irrelevant": 8,
+        "irrelevant": 19,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -38,8 +38,8 @@
     {
       "game": "starrail",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
@@ -55,30 +55,30 @@
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 19,
+            "results": 20,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 28,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 17,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     },
     {
       "game": "zzz",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 16,
+            "results": 17,
             "errors": []
           },
           "bing": {
@@ -94,8 +94,8 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 12,
-        "newsResolved": 6,
+        "irrelevant": 32,
+        "newsResolved": 0,
         "official": 0,
         "results": 25,
         "pages": 4
@@ -121,31 +121,33 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 24,
+            "results": 25,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
+        "pagesFetched": 3,
+        "pageErrors": 3,
         "irrelevant": 22,
-        "newsResolved": 6,
+        "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 3
       }
     },
     {
       "game": "nikke",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 2,
-            "results": 19,
-            "errors": []
+            "ok": 1,
+            "results": 14,
+            "errors": [
+              "니케 픽업 모집 일정: HTTP 429"
+            ]
           },
           "bing": {
             "ok": 2,
@@ -160,7 +162,7 @@
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 4,
+        "irrelevant": 11,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -170,15 +172,17 @@
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 3,
-            "results": 6,
-            "errors": []
+            "ok": 2,
+            "results": 7,
+            "errors": [
+              "우마무스메 한섭 픽업 가챠 일정: HTTP 429"
+            ]
           },
           "bing": {
             "ok": 3,
@@ -187,13 +191,13 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 27,
             "errors": []
           }
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 34,
+        "irrelevant": 28,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -203,8 +207,8 @@
     {
       "game": "arknights",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
@@ -224,53 +228,53 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 1,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 22,
         "newsResolved": 0,
         "official": 15,
-        "results": 20,
-        "pages": 18
+        "results": 21,
+        "pages": 19
       }
     },
     {
       "game": "endfield",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 18,
+            "results": 19,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 3,
             "errors": []
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 20,
+            "results": 19,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 19,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 29,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 0,
+      "accepted": 0,
       "rejected": [],
       "search": {
         "providers": {
@@ -290,13 +294,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 23,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 14,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 2
       }
     },
     {
@@ -325,7 +329,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 12,
+        "irrelevant": 41,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -344,8 +348,8 @@
         "안나",
         "에리나"
       ],
-      "posts": 122,
-      "attached": 7,
+      "posts": 110,
+      "attached": 5,
       "errors": []
     },
     {
@@ -353,14 +357,14 @@
       "gallery": "umamusu",
       "searched": [
         "빌리브",
+        "히시",
+        "아케보노",
         "스틸",
         "러브",
-        "케이에스",
-        "미라클",
         "가을"
       ],
-      "posts": 132,
-      "attached": 4,
+      "posts": 117,
+      "attached": 6,
       "errors": []
     },
     {
@@ -372,17 +376,27 @@
       "errors": []
     }
   ],
-  "apiCalls": 14,
+  "apiCalls": 30,
   "modelNotes": [
-    "후보 모델: gemini-3.6-flash, gemini-3.8-flash, gemini-3.7-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-    "gemini-3.6-flash: 하루 한도 소진 — GenerateRequestsPerDayPerProjectPerModel-FreeTier 한도=20 — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
-    "gemini-3.8-flash: 응답 지연 60초 초과"
+    "후보 모델: gemini-3.7-flash, gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+    "gemini-3.7-flash: 503 반복 → 다른 모델 우선",
+    "gemini-3.8-flash: 503 반복 → 다른 모델 우선",
+    "gemini-3.6-flash: 503 반복 → 다른 모델 우선",
+    "gemini-3.5-flash: 503 반복 → 다른 모델 우선",
+    "gemini-3-flash-preview: 응답 지연 60초 초과",
+    "gemini-3-flash-preview: 503 반복 → 다른 모델 우선",
+    "gemini-2.5-flash: 모델 사용 불가(404)",
+    "gemini-flash-latest: 503 반복 → 다른 모델 우선",
+    "gemini-omni-1.1-flash: 무료 한도 0(이 모델/기능은 무료 미지원) — GenerateRequestsPerDayPerProjectPerModel-FreeTier, GenerateRequestsPerMinutePerProjectPerModel-FreeTier, GenerateContentInputTokensPerModelPerMinute-FreeTier — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
+    "gemini-omni-1.2-flash: 무료 한도 0(이 모델/기능은 무료 미지원) — GenerateContentInputTokensPerModelPerMinute-FreeTier, GenerateRequestsPerMinutePerProjectPerModel-FreeTier, GenerateRequestsPerDayPerProjectPerModel-FreeTier — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
+    "gemini-omni-flash-preview: 무료 한도 0(이 모델/기능은 무료 미지원) — GenerateRequestsPerDayPerProjectPerModel-FreeTier, GenerateRequestsPerMinutePerProjectPerModel-FreeTier, GenerateContentInputTokensPerModelPerMinute-FreeTier — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
+    "groq 후보: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b, allam-2-7b"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 3,
-    "updated": 4,
-    "unchanged": 37
+    "added": 1,
+    "updated": 11,
+    "unchanged": 20
   },
-  "finishedAt": "2026-12-11T02:48:10.088Z"
+  "finishedAt": "2026-12-11T11:03:57.331Z"
 }
