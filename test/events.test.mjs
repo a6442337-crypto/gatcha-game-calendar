@@ -225,3 +225,19 @@ test('normalize: 픽업의 캐릭터 이름(characters) 보존', () => {
   assert.deepEqual(r.event.characters, ['푸리나']);
   assert.equal(normalize({ title: '7.2 업데이트', type: 'update', start: '2026-11-04', characters: ['푸리나'], confidence: 0.9, sources: [] }, game, server, now).event.characters, undefined);
 });
+
+test('캐릭터 사전: 한 칸에 여럿 적힌 이름과 AI가 일부만 적은 이름', async () => {
+  const { consolidate, buildDict } = await import('../scripts/lib/events.mjs');
+  const aliases = { starrail: { characters: { 아케론: [], '단항·음월': ['단항 음월'], 경원: [] } }, wuwa: { characters: { 양양: [], 현령: [] } } };
+  const base = { type: 'banner', status: 'confirmed', start: '2026-12-02T12:00:00+09:00', end: '2026-12-22T14:59:00+09:00' };
+  const evs = [
+    { ...base, id: 'a', game: 'starrail', title: '아케론, 단항·음월, 경원 복각 픽업 (결집된 명심)', characters: ['아케론'] },
+    { ...base, id: 'b', game: 'starrail', title: '단항•음월 복각 픽업 워프 (결집된 명심)', characters: ['단항•음월'] },
+    { ...base, id: 'c', game: 'starrail', title: '경원 복각 픽업 워프 (결집된 명심)', characters: ['경원'] },
+    { ...base, id: 'd', game: 'wuwa', title: '양양·현령 복각 기원 (깃털에 실은 만물의 소리)', characters: ['양양·현령'] },
+    { ...base, id: 'e', game: 'wuwa', status: 'unverified', start: '2026-11-06T00:00:00+09:00', title: '명조 3.8 버전 양양 픽업' },
+  ];
+  const out = consolidate(evs, buildDict(evs, aliases));
+  assert.equal(out.filter((e) => e.game === 'starrail').length, 1);
+  assert.equal(out.filter((e) => e.game === 'wuwa').length, 1);
+});

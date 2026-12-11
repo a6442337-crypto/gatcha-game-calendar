@@ -430,7 +430,15 @@ export function bannerProfile(e, dict) {
   let chars = [];
   let known = false;
   if (Array.isArray(e.characters) && e.characters.length) {
-    chars = e.characters.map((c) => resolveName(d, c) || charKey(c)).filter(Boolean);
+    // '양양·현령'처럼 한 칸에 여럿을 적은 경우는 나눠서 사전 이름으로 바꿈
+    chars = e.characters.flatMap((c) => {
+      const r = resolveName(d, c);
+      if (r) return [r];
+      const parts = String(c).split(SPLIT).map((x) => resolveName(d, x)).filter(Boolean);
+      return parts.length > 1 ? parts : [charKey(c)];
+    }).filter(Boolean);
+    // AI가 일부만 적은 경우를 대비해 제목에 나온 사전 이름도 더함
+    if (d) for (const n of namesIn(e.title, d)) if (!chars.includes(n)) chars.push(n);
     known = true;
   }
   if (!chars.length && d) {
