@@ -5,7 +5,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { Gemini, resolveRedirect, extractJson, QuotaExhausted, TimeBudgetExceeded } from './lib/gemini.mjs';
 import { FallbackClient, fallbackProviders } from './lib/llm.mjs';
-import { normalize, mergeEvents, prune, consolidate, TYPES } from './lib/events.mjs';
+import { normalize, mergeEvents, prune, consolidate, buildDict, TYPES } from './lib/events.mjs';
 import { research as freeResearch } from './lib/search.mjs';
 import { fetchDcPosts, fetchDcNameMentions, extractClaims, attachCommunity } from './lib/community.mjs';
 import { nameTokens } from './lib/events.mjs';
@@ -32,6 +32,11 @@ const SCHEMA = {
           basis: { type: 'STRING', enum: ['official', 'community', 'futuresight'], description: 'official=공식 발표, community=기사·위키 정리, futuresight=타 서버 선행 일정 기반 한국 서버 예상(미래시)' },
           isRerun: { type: 'BOOLEAN', description: '픽업이 복각(이전에 나왔던 캐릭터의 재픽업)이면 true, 신규 캐릭터면 false' },
           isMajor: { type: 'BOOLEAN', description: '주년·반주년·페스·대형 콜라보 등 큰 이벤트면 true' },
+          characters: {
+            type: 'ARRAY',
+            items: { type: 'STRING' },
+            description: "픽업(banner)일 때 픽업 대상 캐릭터의 한국 서버 공식 이름 목록. 영어·일본어·중국어 이름이나 애칭, 배너 이름이 아니라 한국어 정식 이름으로(예: 'Furina' → '푸리나'). 의상 버전은 '이름(의상)'. 픽업이 아니면 빈 배열",
+          },
           sources: {
             type: 'ARRAY',
             items: { type: 'OBJECT', properties: { title: { type: 'STRING' }, url: { type: 'STRING' } }, required: ['url'] },
@@ -93,6 +98,7 @@ function extractPrompt(game, server, today, found) {
 ${game.futuresight ? `  · 단, 다른 서버(${game.futuresight})의 선행 일정으로 한국 서버 일정을 예상하는 자료(미래시)는 넣되 basis="futuresight", 날짜는 한국 서버 기준 예상 날짜로.\n` : ''}  · **테스트 서버·베타·데이터마이닝 유출, 출처 불분명한 찌라시·루머는 절대 넣지 마세요.**
   · 공식 발표는 basis="official", 기사·위키 정리는 "community". [공식 공지]로 표시된 자료는 공식 발표입니다.
 - 픽업은 **캐릭터 배너 단위**로 나누세요. 같은 기간에 서로 다른 캐릭터 배너가 여러 개 열리면 각각 별도 항목으로 (예: "미탸 기원", "푸리나 기원"). 제목에는 픽업 캐릭터 이름을 반드시 포함하고, 복각이면 isRerun=true.
+- 픽업의 characters에는 대상 캐릭터의 **한국 서버 공식 이름**만 넣으세요. 자료가 영어·일본어이거나 애칭(예: 클디젤)이어도 한국어 정식 이름으로 바꾸고, 배너 이름(「…」)은 넣지 마세요. 제목도 한국어로 쓰세요.
 - **픽업(가챠 배너) 일정이 가장 중요합니다.** 픽업 대상 캐릭터 이름과 기간을 최대한 정확히 적으세요.
 - 주년·반주년·페스·대형 콜라보 같은 큰 이벤트는 isMajor=true.
 - 연도가 생략된 날짜(예: 11월 5일)는 오늘 날짜와 기사 날짜를 기준으로 가장 가까운 연도로 해석하세요.
@@ -155,6 +161,7 @@ async function main() {
   const now = new Date();
   const today = new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10);
   const existing = (await readJson('data/events.json', { events: [] })).events || [];
+  const aliases = await readJson('config/aliases.json', {});
   const state = await readJson('data/state.json', { lastCollected: {} });
   const incoming = [];
   const debug = {};
@@ -265,8 +272,10 @@ async function main() {
     }
   }
 
-  const { events, stats } = mergeEvents(existing, incoming, now.toISOString());
-  const final = consolidate(prune(events, now, state.lastCollected)).sort((a, b) => a.start.localeCompare(b.start));
+  // 캐릭터 사전(config/aliases.json + AI가 뽑은 캐릭터 이름)으로 영어·별칭·애칭 표기가 다른 같은 픽업을 하나로
+  const { events, stats } = mergeEvents(existing, incoming, now.toISOString(), buildDict([...existing, ...incoming], aliases));
+  const pruned = prune(events, now, state.lastCollected);
+  const final = consolidate(pruned, buildDict(pruned, aliases)).sort((a, b) => a.start.localeCompare(b.start));
   log.model = client.model;
   log.apiCalls = client.calls;
   log.modelNotes = client.notes;

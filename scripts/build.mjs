@@ -1,6 +1,6 @@
 // 정적 사이트 빌드: site/ + 데이터(수동 수정 반영) + .ics 피드 → _site/
 import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
-import { applyOverrides, certainty, nameTokens, consolidate, sameName } from './lib/events.mjs';
+import { applyOverrides, certainty, consolidate, sameName, buildDict, bannerProfile } from './lib/events.mjs';
 import { buildIcs } from './lib/ics.mjs';
 
 const root = new URL('..', import.meta.url);
@@ -10,9 +10,12 @@ const readJson = async (p, fb) => { try { return JSON.parse(await readFile(path(
 const { games } = await readJson('config/games.json', { games: [] });
 const data = await readJson('data/events.json', { events: [] });
 const overrides = await readJson('data/overrides.json', {});
+const aliases = await readJson('config/aliases.json', {});
 const lastRun = await readJson('data/logs/last-run.json', null);
 const { trustedDomains = [] } = await readJson('config/games.json', {});
-const scored = consolidate(applyOverrides(data.events || [], overrides)).map((e) => {
+const withOverrides = applyOverrides(data.events || [], overrides);
+const dict = buildDict(withOverrides, aliases); // 캐릭터 사전 (별칭 + AI가 뽑은 캐릭터 이름)
+const scored = consolidate(withOverrides, dict).map((e) => {
   const g = games.find((x) => x.id === e.game) || {};
   return { ...e, ...certainty(e, { officialDomains: g.officialDomains, trustedDomains }) };
 });
@@ -22,17 +25,17 @@ const DAY = 86400000;
 const span = (e) => [new Date(e.start).getTime(), e.end ? new Date(e.end).getTime() : new Date(e.start).getTime() + 21 * DAY];
 const events = scored.filter((e) => !['datamine', 'rumor'].includes(e.basis) && e.tier !== 'rumor').filter((b) => { // 유출·찌라시·낮은 확실성 정보는 공개하지 않음
   if (b.type !== 'banner' || b.manual) return true;
-  const names = [...nameTokens(b.title)];
+  const names = [...bannerProfile(b, dict).chars];
   if (names.length < 2) return true;
   const [bs, be] = span(b);
   const peers = scored.filter((x) => {
     if (x === b || x.type !== 'banner' || x.game !== b.game) return false;
-    const n = nameTokens(x.title).size;
+    const n = bannerProfile(x, dict).chars.size;
     if (!n || n >= names.length) return false;
     const [xs, xe] = span(x);
     return xs < be && xe > bs && xs >= bs - 1.5 * DAY; // 묶음 기간 안에서 열리는 픽업
   });
-  const covered = names.filter((n) => peers.some((x) => [...nameTokens(x.title)].some((m) => sameName(m, n)))).length;
+  const covered = names.filter((n) => peers.some((x) => [...bannerProfile(x, dict).chars].some((m) => sameName(m, n)))).length;
   return names.length === 2 ? covered < 2 : covered / names.length <= 0.5;
 });
 

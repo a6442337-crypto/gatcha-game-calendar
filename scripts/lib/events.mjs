@@ -111,6 +111,9 @@ export function normalize(raw, game, server, now = new Date()) {
       major,
       rerun: type === 'banner' && (Boolean(raw.isRerun) || /복각|재픽업|rerun/i.test(title)),
       sources,
+      ...(type === 'banner' && Array.isArray(raw.characters) && raw.characters.length
+        ? { characters: [...new Set(raw.characters.map((c) => String(c || '').trim().slice(0, 40)).filter(Boolean))].slice(0, 12) }
+        : {}),
       ...(raw.community ? { community: raw.community } : {}),
     },
   };
@@ -197,26 +200,64 @@ function countShared(A, B) {
   for (const b of B) if ([...A].some((a) => sameName(a, b))) n++;
   return n;
 }
+const spanOf = (e) => { const s = new Date(e.start).getTime(); return [s, e.end ? new Date(e.end).getTime() : s + 21 * DAY]; };
+const isLatin = (t) => (String(t).match(/[a-z]/gi) || []).length > (String(t).match(/[가-힣]/g) || []).length;
 
-export function isSame(a, b) {
+/** 같은 픽업인지: 사전으로 찾은 캐릭터 이름 + 기간 겹침 + 배너 이름 */
+const WEAPON_RE = /(무기|광추|w-?엔진|음동|신청)/i;
+function sameBanner(a, b, dict, dt) {
+  // 무기(광추·W-엔진) 배너와 캐릭터 배너는 같은 캐릭터 이름이 들어 있어도 별개
+  if (WEAPON_RE.test(a.title) !== WEAPON_RE.test(b.title)) return false;
+  const pa = bannerProfile(a, dict), pb = bannerProfile(b, dict);
+  const A = pa.chars, B = pb.chars;
+  const shared = countShared(A, B);
+  const small = Math.min(A.size, B.size), big = Math.max(A.size, B.size);
+  const subset = small > 0 && shared === small;
+  const equal = subset && A.size === B.size;
+  const [as, ae] = spanOf(a), [bs, be] = spanOf(b);
+  const overlap = Math.min(ae, be) - Math.max(as, bs);
+  const overlapRatio = overlap / Math.max(DAY, Math.min(ae - as, be - bs));
+  const unv = (x) => x.status === 'unverified';
+  const pred = a.status === 'predicted' || b.status === 'predicted';
+  const loose = (x) => !x.end || unv(x);
+  // 작은 쪽(캐릭터가 적은 쪽)
+  const [sm, bg] = A.size < B.size || (A.size === B.size && loose(a) && !loose(b)) ? [a, b] : [b, a];
+
+  if (shared >= 2 && dt <= 14 * DAY && (pa.known || pb.known ? subset || shared >= 3 : true)) return true;
+  // 같은 캐릭터 구성이 기간 대부분 겹치면 같은 픽업 (시작일 표기만 다른 경우)
+  if (equal && (dt <= 1.5 * DAY || (overlapRatio >= 0.5 && dt <= 7 * DAY))) return true;
+  // 한쪽 캐릭터 구성이 다른 쪽에 포함되고 시작이 같으면 같은 픽업 (예: '미탸 기원' ⊂ '미탸·푸리나 기원')
+  //  단, 버전 요약처럼 훨씬 큰 묶음은 흡수하지 않음 (캐릭터별 픽업을 살리고 요약은 사이트에서 숨김)
+  if (subset && dt <= 1.5 * DAY && big <= Math.max(2, small * 2)) return true;
+  if (subset && pred && dt <= 14 * DAY && big <= Math.max(2, small * 2)) return true;
+  // 종료일이 없거나 미확인인 같은 캐릭터 픽업이 기간이 겹치거나 3주 남짓 안에 또 있으면 같은 픽업 (AI가 날짜를 잘못 잡은 경우)
+  //  (종료일이 없으면 3주로 보고 기간 겹침 판단)
+  if (subset && loose(sm) && !loose(bg) && overlap > 0) return true;
+  if (equal && (loose(a) || loose(b)) && overlap > 0) return true;
+  // 종료일 없는 미확인 픽업이 같은 캐릭터 확정 픽업보다 5주 안에서 먼저 잡혀 있으면 같은 픽업 (업데이트 날짜를 픽업 시작으로 잡은 경우)
+  if (subset && unv(sm) && !sm.end && !unv(bg) && sm.start <= bg.start && dt <= 35 * DAY) return true;
+  // 확정 일정과 시작이 같고 캐릭터가 하나라도 겹치는 미확인 픽업은 같은 픽업의 잘못된 표기로 봄
+  if (shared >= 1 && dt <= 1.5 * DAY && unv(a) !== unv(b)) return true;
+  // 같은 배너 이름(「모루, 배낭, 그리고 벌꿀」, '연합 작전', 다른 언어 배너 이름)
+  const phraseHit = [...pa.phrases].some((p) => pb.phrases.has(p) || compact(b.title).includes(p))
+    || [...pb.phrases].some((p) => compact(a.title).includes(p));
+  if (phraseHit && (dt <= 1.5 * DAY || overlapRatio >= 0.5) && !(pa.known && pb.known && shared === 0)) return true;
+  // 애칭으로 적힌 미확인 픽업 (클디젤 → 디젤 : 윈터 스위츠)
+  if (unv(a) !== unv(b) && dt <= 3 * DAY) {
+    const [u, c] = unv(a) ? [pa, pb] : [pb, pa];
+    if (!u.known && c.known && nickMatch(u.words, c.chars)) return true;
+  }
+  if (A.size && B.size) return false; // 이름이 다르면 별개 픽업 (같은 날 열리는 서로 다른 배너)
+  return null;
+}
+
+export function isSame(a, b, dict) {
   if (a.game !== b.game || a.server !== b.server) return false;
   const dt = Math.abs(new Date(a.start) - new Date(b.start));
   const sim = similarity(a.title, b.title);
-  // 픽업: 같은 캐릭터 이름 2개 이상 겹치고 2주 이내면 같은 픽업 (표기가 달라도)
-  // 픽업: 캐릭터 이름(표기 차이 허용)으로 판단
   if (a.type === 'banner' && b.type === 'banner') {
-    const A = nameTokens(a.title); const B = nameTokens(b.title);
-    const shared = countShared(A, B);
-    if (shared >= 2 && dt <= 14 * DAY) return true;
-    // 한쪽 캐릭터 구성이 다른 쪽에 포함되고 시작이 비슷하면 같은 픽업 (예: '미탸 기원' ⊂ '미탸·푸리나 기원')
-    if (A.size && B.size && shared === Math.min(A.size, B.size) && dt <= 1.5 * DAY) return true;
-    if (A.size && B.size && shared === Math.min(A.size, B.size) && (a.status === 'predicted' || b.status === 'predicted') && dt <= 14 * DAY) return true;
-    // 종료일이 없거나 미확인인 같은 캐릭터 픽업이 3주 남짓 안에 또 있으면 같은 픽업 (AI가 시작일을 잘못 잡은 경우)
-    const loose = !a.end || !b.end || a.status === 'unverified' || b.status === 'unverified';
-    if (A.size && B.size && shared === Math.min(A.size, B.size) && loose && dt <= 24 * DAY) return true;
-    // 확정 일정과 시작이 같고 캐릭터가 하나라도 겹치는 미확인 픽업은 같은 픽업의 잘못된 표기로 봄
-    if (shared >= 1 && dt <= 1.5 * DAY && (a.status === 'unverified') !== (b.status === 'unverified')) return true;
-    if (A.size && B.size) return false; // 이름이 다르면 별개 픽업 (같은 날 열리는 서로 다른 배너)
+    const r = sameBanner(a, b, dict, dt);
+    if (r !== null) return r;
   }
   // 예상(미래시·테섭) 일정은 날짜가 어긋나기 쉬우므로 2주 이내 + 제목 유사하면 같은 픽업으로 봄
   if ((a.status === 'predicted' || b.status === 'predicted') && a.type === b.type && dt <= 14 * DAY && sim >= 0.45) return true;
@@ -225,14 +266,206 @@ export function isSame(a, b) {
   return false;
 }
 
+/** 합칠 때 남길 제목: 캐릭터 이름이 더 많은 쪽, 같으면 한국어 제목 */
+function pickTitle(keep, other, dict) {
+  if (keep.type !== 'banner') return keep.title;
+  const pk = bannerProfile(keep, dict), po = bannerProfile(other, dict);
+  const k = pk.chars.size, o = po.chars.size;
+  if (isLatin(other.title) && !isLatin(keep.title)) return keep.title;
+  // 사전으로 찾은 이름끼리만 개수를 비교 (사전에 없는 낱말은 배너 이름·수식어일 수 있음)
+  if (o > k && other.status !== 'unverified' && (po.known || !pk.known)) return other.title;
+  if (isLatin(keep.title) && !isLatin(other.title) && o >= k) return other.title;
+  return keep.title;
+}
+/** 합쳐진 일정의 다른 표기 제목 (최대 6개) */
+function mergeAka(win, lose) {
+  const all = [...(win.aka || []), lose.title, ...(lose.aka || [])].filter((t) => t && t !== win.title);
+  const aka = [...new Set(all)].slice(-6);
+  if (aka.length) win.aka = aka; else delete win.aka;
+}
+function mergeChars(a, b) {
+  if (Array.isArray(a) && a.length) return a;
+  return Array.isArray(b) && b.length ? b : a;
+}
+
+// ---- 캐릭터 사전: 같은 캐릭터의 다른 표기(영어·일본어·애칭·의상 표기)를 한 이름으로 ----
+//  사전 = config/aliases.json(사람이 적는 별칭) + 수집 때 AI가 돌려준 characters(자동으로 늘어남)
+//  픽업끼리 같은지 판단할 때 제목의 낱말 대신 '사전에 있는 캐릭터 이름'으로 비교해,
+//  배너 이름·수식어가 섞인 제목이나 영어 제목도 같은 픽업으로 묶음 (추가 API 호출 없음)
+const SPLIT = /[\s·•・,，、/&+|~'"‘’“”!?★☆♪♡–—]+/;
+const PARTICLE = /(의|과|와|및|이|가|을|를|은|는|에게|에서|에)$/;
+/** 캐릭터 이름 비교용 키: 소문자·공백 제거, '이부키(수영복)'·'이부키 : 수영복' → '이부키:수영복' */
+export function charKey(name) {
+  return String(name || '')
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/\s*[(]\s*([^()]+?)\s*[)]/g, ':$1')
+    .replace(/\s*:\s*/g, ':')
+    .replace(/[\s·•・\-_.'"‘’“”!?★☆♪♡]/g, '')
+    .replace(/:+$/, '');
+}
+const compact = (s) => charKey(String(s || '').replace(/[()（）:：]/g, ' '));
+const baseOf = (k) => k.split(':')[0];
+
+function dictFor(dict, game) {
+  return (dict[game] ||= { keys: new Map(), canon: new Map(), banners: new Map() });
+}
+function addName(d, canonical, alts = []) {
+  const ck = charKey(canonical);
+  if (!ck || ck.length < 1) return null;
+  if (!d.canon.has(ck)) d.canon.set(ck, canonical);
+  for (const a of [canonical, ...alts]) {
+    const k = charKey(a);
+    if (k && !d.keys.has(k)) d.keys.set(k, ck);
+  }
+  return ck;
+}
+/** 이름 하나를 사전의 대표 키로 (정확히 일치 → 표기 차이 허용 순) */
+export function resolveName(d, name, { create = false } = {}) {
+  const k = charKey(name);
+  if (!k) return null;
+  if (d?.keys.has(k)) return d.keys.get(k);
+  if (d) {
+    for (const [alt, ck] of d.keys) {
+      if (alt.includes(':') !== k.includes(':')) continue;
+      if (sameName(alt, k)) return ck;
+    }
+  }
+  if (create && d) return addName(d, name);
+  return d ? null : k;
+}
+
+/** events 의 AI 추출 캐릭터 이름 + config/aliases.json → 게임별 캐릭터 사전 */
+export function buildDict(events = [], aliases = {}) {
+  const dict = {};
+  for (const [game, conf] of Object.entries(aliases || {})) {
+    if (game.startsWith('_') || !conf) continue;
+    const d = dictFor(dict, game);
+    for (const [canonical, alts] of Object.entries(conf.characters || {})) addName(d, canonical, alts || []);
+    for (const [canonical, alts] of Object.entries(conf.banners || {})) {
+      for (const a of [canonical, ...(alts || [])]) d.banners.set(compact(a), compact(canonical));
+    }
+  }
+  const ordered = [...events].sort((a, b) => (RANK[b.status] ?? 1) - (RANK[a.status] ?? 1));
+  for (const e of ordered) {
+    if (e.type !== 'banner' || !Array.isArray(e.characters)) continue;
+    const d = dictFor(dict, e.game);
+    for (const c of e.characters) resolveName(d, c, { create: true });
+  }
+  return dict;
+}
+
+/** 글에서 사전에 있는 캐릭터 이름 찾기 */
+export function namesIn(text, d) {
+  if (!d || !d.keys.size || !text) return [];
+  const raw = String(text).normalize('NFKC')
+    .replace(/[「」『』【】\[\]<>《》〈〉]/g, ' ')
+    .replace(/(\S)\s*\(([^()\s,，、·/]{1,10})\)/g, '$1:$2 ') // 이부키(수영복) → 이부키:수영복
+    .replace(/\s*[:：]\s*/g, ':')
+    .replace(/[()（）]/g, ' ');
+  const words = raw.split(SPLIT).filter(Boolean);
+  const cands = [];
+  for (let i = 0; i < words.length; i++) {
+    for (let n = 3; n >= 1; n--) {
+      if (i + n > words.length) continue;
+      const w = words.slice(i, i + n).join('');
+      cands.push(w);
+      if (n === 1 && PARTICLE.test(w) && w.length > 2) cands.push(w.replace(PARTICLE, ''));
+    }
+  }
+  const found = new Set();
+  const full = compact(text);
+  for (const w of cands) {
+    const k = charKey(w);
+    if (!k) continue;
+    if (d.keys.has(k)) { found.add(d.keys.get(k)); continue; }
+    if (k.includes(':')) {
+      // '디젤:윈터' 처럼 의상 이름이 잘린 경우: 기본 이름이 같고 의상 이름이 이어지는 사전 항목
+      const [b, suf] = k.split(':');
+      const hit = [...d.keys].find(([alt]) => alt.includes(':') && sameName(baseOf(alt), b) && alt.split(':')[1].startsWith(suf));
+      if (hit) { found.add(hit[1]); continue; }
+      const plain = d.keys.get(b);
+      if (plain) found.add(plain);
+      continue;
+    }
+    // 표기 차이(미탸/미티아)는 한 낱말 이름만
+    if (k.length >= 2 && /[가-힣]/.test(k)) {
+      const hit = [...d.keys].find(([alt]) => !alt.includes(':') && alt.length >= 2 && sameName(alt, k));
+      if (hit) found.add(hit[1]);
+    }
+  }
+  // 여러 낱말 이름(사토노 크라운 등)은 붙여 쓴 글 안에서 찾음
+  for (const [alt, ck] of d.keys) if (alt.length >= 4 && !alt.includes(':') && full.includes(alt)) found.add(ck);
+  // '세나'와 '세나:사복'이 함께 잡히면 의상 쪽만
+  for (const k of [...found]) if (!k.includes(':') && [...found].some((x) => x.includes(':') && baseOf(x) === k)) found.delete(k);
+  return [...found];
+}
+
+const STOP_PHRASE = new Set(['복각', '예상', '재합류', '신규', '한정', '픽업', '상시', '무기', '무기배너', '확률up', '전반', '후반', '전반부', '후반부', '1차', '2차', '제1기', '제2기', '별빛계시']);
+/** 제목의 「배너 이름」·'배너 이름'·(배너 이름) */
+function phrasesOf(title, d) {
+  const out = new Set();
+  const re = /「([^」]+)」|『([^』]+)』|【([^】]+)】|'([^']+)'|‘([^’]+)’|"([^"]+)"|“([^”]+)”|\(([^()]+)\)/g;
+  for (const m of String(title || '').matchAll(re)) {
+    const p = m.slice(1).find(Boolean);
+    let k = compact(p);
+    if (d?.banners.has(k)) k = d.banners.get(k);
+    if (k.length < 3 || STOP_PHRASE.has(k) || /^[\d.]+$/.test(k) || d?.keys.has(charKey(p))) continue;
+    const toks = p.split(SPLIT).filter(Boolean);
+    if (toks.every((t) => GENERIC.has(t))) continue;
+    out.add(k);
+  }
+  // 제목 전체가 다른 언어 배너 이름인 경우
+  const whole = compact(title);
+  for (const [alt, canon] of d?.banners || []) if (alt.length >= 3 && whole.includes(alt)) out.add(canon);
+  return out;
+}
+
+const profiles = new WeakMap();
+/** 픽업 하나의 비교용 정보: 캐릭터(사전 키), 배너 이름, 사전에서 찾은 이름인지 */
+export function bannerProfile(e, dict) {
+  const d = dict?.[e.game];
+  const cached = profiles.get(e);
+  if (cached && cached.d === d && cached.title === e.title && cached.aka === (e.aka || []).length) return cached;
+  let chars = [];
+  let known = false;
+  if (Array.isArray(e.characters) && e.characters.length) {
+    chars = e.characters.map((c) => resolveName(d, c) || charKey(c)).filter(Boolean);
+    known = true;
+  }
+  if (!chars.length && d) {
+    chars = namesIn(e.title, d);
+    // 제목에 이름이 없으면(배너 이름·영어 제목) 설명에서 사전 이름을 찾음 (무기 배너는 설명에 캐릭터가 언급돼도 제외)
+    if (!chars.length && !WEAPON_RE.test(e.title)) chars = namesIn(e.description, d);
+    known = chars.length > 0;
+  }
+  if (!chars.length) chars = [...nameTokens(e.title)];
+  // 합쳐진 다른 표기 제목(aka)의 배너 이름도 기억해 다음 수집 때 같은 배너로 알아봄
+  const phrases = new Set([e.title, ...(e.aka || [])].flatMap((t) => [...phrasesOf(t, d)]));
+  const p = { d, title: e.title, aka: (e.aka || []).length, chars: new Set(chars), known, phrases, words: [...nameTokens(e.title)] };
+  profiles.set(e, p);
+  return p;
+}
+
+/** 애칭(클디젤=크리스마스 디젤, 클리드=…브리드): 앞에 한두 글자를 붙이거나 바꾼 3음절 이하 별칭 */
+function nickMatch(words, chars) {
+  return words.some((w) => /^[가-힣]{3,4}$/.test(w) && [...chars].some((c) => {
+    const b = baseOf(c);
+    if (!/^[가-힣]{2,4}$/.test(b) || w === b) return false;
+    const tail = b.length >= 3 ? b.slice(-2) : b;
+    return w.endsWith(tail) && w.length <= b.length + 1;
+  }));
+}
+
 const STATUS_RANK = { rumor: 0, predicted: 0, unverified: 1, confirmed: 2 };
 
 /** 기존 일정 목록에 새로 수집된 일정을 병합. 이력(firstSeen/lastSeen/history) 유지 */
-export function mergeEvents(existing, incoming, nowIso = new Date().toISOString()) {
+export function mergeEvents(existing, incoming, nowIso = new Date().toISOString(), dict) {
   const list = existing.map((e) => ({ ...e }));
+  dict ||= buildDict([...existing, ...incoming]);
   const stats = { added: 0, updated: 0, unchanged: 0 };
   for (const ev of incoming) {
-    const found = list.find((x) => isSame(x, ev));
+    const found = list.find((x) => isSame(x, ev, dict));
     if (!found) {
       list.push({ id: makeId(ev), ...ev, firstSeen: nowIso, lastSeen: nowIso, seenCount: 1, history: [] });
       stats.added++;
@@ -252,13 +485,18 @@ export function mergeEvents(existing, incoming, nowIso = new Date().toISOString(
       if (changed) {
         found.history = [...(found.history || []), { at: nowIso, start: found.start, end: found.end }].slice(-10);
       }
-      const keepTitle = found.type === 'banner' && nameTokens(found.title).size > nameTokens(ev.title).size ? found.title : ev.title;
+      const keepTitle = pickTitle(ev, found, dict);
+      const chars = mergeChars(ev.characters, found.characters);
       for (const k of ['type', 'title', 'start', 'end', 'allDay', 'confidence', 'basis', 'rerun']) found[k] = ev[k];
-      found.title = keepTitle; // 캐릭터 이름이 더 많은 제목 유지
+      found.title = keepTitle; // 캐릭터 이름이 더 많은 제목, 같으면 한국어 제목 유지
+      if (found.type === 'banner' && ev.title !== found.title) mergeAka(found, ev);
+      if (chars) found.characters = chars;
       if (ev.description) found.description = ev.description;
       stats.updated++;
     } else {
-      if (found.type === 'banner' && nameTokens(ev.title).size > nameTokens(found.title).size) found.title = ev.title;
+      found.title = pickTitle(found, ev, dict);
+      if (found.type === 'banner' && ev.title !== found.title) mergeAka(found, ev);
+      if (!found.characters?.length && ev.characters?.length) found.characters = ev.characters;
       // 종료일 정보가 없던 일정에 종료일이 새로 들어오면 보강
       if (!found.end && ev.end) { found.end = ev.end; stats.updated++; } else stats.unchanged++;
     }
@@ -335,19 +573,23 @@ export function certainty(e, { officialDomains = [], trustedDomains = [] } = {})
 
 const RANK = { rumor: 0, predicted: 0, unverified: 1, confirmed: 2 };
 /** 저장된 일정 중 같은 일정끼리 하나로 합침 (확실한 쪽을 대표로, 출처는 합치고, 이름이 많은 제목 유지) */
-export function consolidate(events) {
+export function consolidate(events, dict) {
+  dict ||= buildDict(events);
   const kept = [];
   // 확실한 일정부터 기준으로 삼아야 애매한 일정이 엉뚱한 묶음에 붙지 않음
   const ordered = [...events].sort((a, b) => (RANK[b.status] ?? 1) - (RANK[a.status] ?? 1) || (b.confidence || 0) - (a.confidence || 0));
   for (const e of ordered) {
-    const k = kept.find((x) => isSame(x, e));
+    const k = kept.find((x) => isSame(x, e, dict));
     if (!k) { kept.push({ ...e }); continue; }
     const better = (RANK[e.status] ?? 1) > (RANK[k.status] ?? 1) || ((RANK[e.status] ?? 1) === (RANK[k.status] ?? 1) && (e.confidence || 0) > (k.confidence || 0));
     const win = better ? { ...e } : k;
     const lose = better ? k : e;
     const urls = new Set((win.sources || []).map((s) => s.url));
     win.sources = [...(win.sources || []), ...(lose.sources || []).filter((s) => !urls.has(s.url))].slice(0, 10);
-    if (win.type === 'banner' && lose.status !== 'unverified' && nameTokens(lose.title).size > nameTokens(win.title).size) win.title = lose.title;
+    win.title = pickTitle(win, lose, dict);
+    win.characters = mergeChars(win.characters, lose.characters);
+    if (win.type === 'banner') mergeAka(win, lose);
+    if (!win.characters) delete win.characters;
     if (!win.end && lose.end) win.end = lose.end;
     win.firstSeen = [win.firstSeen, lose.firstSeen].filter(Boolean).sort()[0];
     win.lastSeen = [win.lastSeen, lose.lastSeen].filter(Boolean).sort().pop();

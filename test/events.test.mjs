@@ -163,3 +163,65 @@ test('중복 픽업: 표기 차이·부분 집합·배너 별칭을 하나로 �
   assert.ok(sameName('미탸', '미티아'));
   assert.ok(!sameName('히나', '하나'));
 });
+
+test('캐릭터 사전: 영어·별칭·애칭·배너 이름이 다른 같은 픽업을 하나로', async () => {
+  const { consolidate, buildDict, charKey, namesIn } = await import('../scripts/lib/events.mjs');
+  const aliases = {
+    genshin: { characters: { 푸리나: ['Furina'], 바레사: [], 차스카: [], 키니치: [], 자백: [], 린네아: [] }, banners: { '불타는 영광': ['Names Forged Beneath Blazing Skies'] } },
+    starrail: { characters: { 아하: ['에이언즈★아하', 'Aha'], 경원: [], 아케론: [], 스파키: [], 효광: [], 블레이드: [] } },
+    nikke: { characters: { '디젤 : 윈터 스위츠': [], '브리드 : 사일런트 트랙': [] } },
+    bluearchive: { characters: { '이부키(수영복)': ['수영복 이부키'], 이부키: [] } },
+  };
+  const s = (o) => ({ server: 'kr', type: 'banner', sources: [], confidence: 0.9, status: 'confirmed', ...o });
+  const g = (o) => s({ game: 'genshin', start: '2026-11-24T02:00:00Z', end: '2026-12-14T23:00:00Z', ...o });
+  const evs = [
+    g({ id: 'a', title: '바레사·차스카·키니치 묶음 기원' }),
+    g({ id: 'b', title: '7.2 버전 묶음 기원 (불타는 영광)', description: '바레사, 차스카, 키니치가 등장하는 묶음 기원입니다.' }),
+    g({ id: 'c', title: '묶음기원 · Names Forged Beneath Blazing Skies' }),
+    g({ id: 'd', title: '자백·린네아 기원' }),
+    g({ id: 'e', title: 'Furina banner', characters: ['푸리나'] }),
+    g({ id: 'f', title: '푸리나 기원 (고요히 샘솟는 빛)' }),
+    g({ id: 'w', title: '자백 전용 무기 기원', description: '자백의 전용 무기' }), // 무기 배너는 별개
+    s({ game: 'starrail', id: 'h', title: '에이언즈★아하 캐릭터 워프 「뭇별을 향한 희롱」', start: '2026-11-11T03:00:00Z', end: '2026-12-02T07:00:00Z' }),
+    s({ game: 'starrail', id: 'i', title: '뭇별을 향한 희롱 아하 픽업', start: '2026-11-11T03:00:00Z', end: '2026-12-02T07:00:00Z' }),
+    s({ game: 'starrail', id: 'j', title: 'Aha (4.7)', status: 'unverified', start: '2026-11-10T16:00:00Z', end: null }),
+    // 버전 요약(7명)은 캐릭터별 픽업을 흡수하지 않음
+    s({ game: 'starrail', id: 'k', title: '4.7 버전 아하·스파키·효광·아케론·경원 픽업', start: '2026-11-11T03:00:00Z', end: '2026-12-22T07:00:00Z' }),
+    s({ game: 'nikke', id: 'l', title: '픽업 모집 (재합류) - 디젤 : 윈터 스위츠', start: '2026-12-03T00:00:00Z', end: '2026-12-23T10:59:00Z' }),
+    s({ game: 'nikke', id: 'm', title: '니케 크리스마스 픽업 클디젤', status: 'unverified', start: '2026-12-01T15:00:00Z', end: null }),
+    s({ game: 'nikke', id: 'n', title: '브리드 : 사일런트 트랙 픽업 복각', start: '2026-12-03T00:00:00Z', end: '2026-12-23T10:59:00Z' }),
+  ];
+  const dict = buildDict(evs, aliases);
+  const out = consolidate(evs, dict);
+  const ids = (game) => out.filter((e) => e.game === game).map((e) => e.id).sort();
+  assert.deepEqual(ids('genshin').length, 4); // 묶음 1 + 자백·린네아 1 + 푸리나 1 + 무기 1
+  assert.ok(out.some((e) => e.id === 'w'));
+  assert.equal(out.filter((e) => e.game === 'genshin' && /묶음/.test(e.title)).length, 1);
+  assert.ok(!out.some((e) => /Names Forged/.test(e.title))); // 한국어 제목 유지
+  assert.equal(out.filter((e) => e.game === 'starrail').length, 2); // 아하 1 + 버전 요약 1 (요약은 사이트에서 숨김)
+  assert.equal(out.filter((e) => e.game === 'nikke').length, 2); // 클디젤 → 디젤 : 윈터 스위츠
+  assert.equal(charKey('이부키 (수영복)'), '이부키:수영복');
+  assert.deepEqual(namesIn('수영복 이부키 픽업 모집', dict.bluearchive), [charKey('이부키(수영복)')]);
+  assert.deepEqual(namesIn('이부키(수영복) 픽업', dict.bluearchive), [charKey('이부키(수영복)')]);
+});
+
+test('캐릭터 사전: 미확인 픽업의 날짜 오류와 같은 캐릭터의 다른 시기 픽업', async () => {
+  const { isSame, buildDict } = await import('../scripts/lib/events.mjs');
+  const dict = buildDict([], { zzz: { characters: { 카프카: [] } }, wuwa: { characters: { 카멜리아: [], 로코코: [], 양양: [], 현령: [] } } });
+  const z = { game: 'zzz', server: 'kr', type: 'banner', sources: [] };
+  const conf = { ...z, status: 'confirmed', title: '종막을 향한 야상곡 - 카프카', start: '2027-01-01T04:00:00Z', end: '2027-01-21T06:59:00Z' };
+  // 업데이트 날짜를 픽업 시작으로 잡은 미확인 픽업(종료일 없음) → 같은 픽업
+  assert.ok(isSame({ ...z, status: 'unverified', title: '독점 채널 - 카프카', start: '2026-12-01T16:00:00Z', end: null }, conf, dict));
+  // 기간이 겹치지 않는 확정 픽업끼리는 같은 캐릭터라도 별개 (복각)
+  assert.ok(!isSame({ ...z, status: 'confirmed', title: '카프카 복각 기원', start: '2027-03-01T04:00:00Z', end: '2027-03-21T06:59:00Z' }, conf, dict));
+  const w = { game: 'wuwa', server: 'kr', type: 'banner', sources: [] };
+  const tuning = { ...w, status: 'confirmed', title: '3.8 버전 캐릭터 튜닝 - 카멜리아, 로코코', start: '2026-11-12T02:00:00Z', end: '2026-12-21T03:59:00Z' };
+  assert.ok(isSame({ ...w, status: 'unverified', title: '명조 카멜리아 픽업', start: '2026-12-06T16:00:00Z', end: '2027-01-18T16:00:00Z' }, tuning, dict));
+  assert.ok(!isSame({ ...w, status: 'unverified', title: '명조 양양 픽업', start: '2026-12-06T16:00:00Z', end: '2027-01-18T16:00:00Z' }, tuning, dict));
+});
+
+test('normalize: 픽업의 캐릭터 이름(characters) 보존', () => {
+  const r = normalize({ title: '푸리나 기원', type: 'banner', start: '2026-11-04', characters: ['푸리나', ' 푸리나 ', ''], confidence: 0.9, sources: [] }, game, server, now);
+  assert.deepEqual(r.event.characters, ['푸리나']);
+  assert.equal(normalize({ title: '7.2 업데이트', type: 'update', start: '2026-11-04', characters: ['푸리나'], confidence: 0.9, sources: [] }, game, server, now).event.characters, undefined);
+});
