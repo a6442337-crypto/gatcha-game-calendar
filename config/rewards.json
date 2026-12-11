@@ -7,7 +7,7 @@
       "rules": [
         { "id": "abyss", "name": "나선 비경", "match": ["나선비경", "나선 비경"], "amount": 800, "cycle": { "monthlyDay": 16, "resetTime": "04:00" }, "source": "https://bittopup.com/ko/article/Spiral-Abyss-vs-Theater-Which-Gives-800-Primogems-Easier" },
         { "id": "theater", "name": "환상극", "match": ["환상극", "환상 극", "상상극장", "환상극장"], "amount": 800, "amountNote": "가장 어려운 난이도까지 하면 더 받을 수 있음", "cycle": { "monthlyDay": 1, "resetTime": "04:00" }, "source": "https://bittopup.com/ko/article/Spiral-Abyss-vs-Theater-Which-Gives-800-Primogems-Easier" },
-        { "id": "stygian", "name": "유경위전", "match": ["유경위전", "연월"], "amount": null }
+        { "id": "stygian", "name": "유경위전", "match": ["유경위전"], "amount": null }
       ]
     },
     "starrail": {
