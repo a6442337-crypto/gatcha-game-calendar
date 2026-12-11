@@ -1,0 +1,392 @@
+{
+ "arknights": {
+  "님프": {
+   "file": "arknights/char_4146_nymph.png",
+   "name": "님프",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "레우스s느와르코르네": {
+   "file": "arknights/char_1030_noirc2.png",
+   "name": "레우스S 느와르 코르네",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "레이즈": {
+   "file": "arknights/char_306_leizi.png",
+   "name": "레이즈",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "로고스": {
+   "file": "arknights/char_4133_logos.png",
+   "name": "로고스",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "르무엔": {
+   "file": "arknights/char_4193_lemuen.png",
+   "name": "르무엔",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "미즈키": {
+   "file": "arknights/char_437_mizuki.png",
+   "name": "미즈키",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "불피스폴리아": {
+   "file": "arknights/char_4026_vulpis.png",
+   "name": "불피스폴리아",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "브로카": {
+   "file": "arknights/char_356_broca.png",
+   "name": "브로카",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "비비아나": {
+   "file": "arknights/char_4098_vvana.png",
+   "name": "비비아나",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "사일라흐": {
+   "file": "arknights/char_479_sleach.png",
+   "name": "사일라흐",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "스테인리스": {
+   "file": "arknights/char_4072_ironmn.png",
+   "name": "스테인리스",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "쏜즈": {
+   "file": "arknights/char_293_thorns.png",
+   "name": "쏜즈",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "아르모니": {
+   "file": "arknights/char_297_hamoni.png",
+   "name": "아르모니",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "안젤리나": {
+   "file": "arknights/char_291_aglina.png",
+   "name": "안젤리나",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "애쉬락": {
+   "file": "arknights/char_431_ashlok.png",
+   "name": "애쉬락",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "에이야퍄들라": {
+   "file": "arknights/char_180_amgoat.png",
+   "name": "에이야퍄들라",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "위디": {
+   "file": "arknights/char_400_weedy.png",
+   "name": "위디",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "위스퍼레인": {
+   "file": "arknights/char_436_whispr.png",
+   "name": "위스퍼레인",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "유넥티스": {
+   "file": "arknights/char_416_zumama.png",
+   "name": "유넥티스",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "치우바이": {
+   "file": "arknights/char_4082_qiubai.png",
+   "name": "치우바이",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "키린r야토": {
+   "file": "arknights/char_1029_yato2.png",
+   "name": "키린R 야토",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "티폰": {
+   "file": "arknights/char_2012_typhon.png",
+   "name": "티폰",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "파이어휘슬": {
+   "file": "arknights/char_493_firwhl.png",
+   "name": "파이어휘슬",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "파죰카": {
+   "file": "arknights/char_4055_bgsnow.png",
+   "name": "파죰카",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "팬텀": {
+   "file": "arknights/char_250_phatom.png",
+   "name": "팬텀",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "팽더파이어샤픈드": {
+   "file": "arknights/char_1036_fang2.png",
+   "name": "팽 더 파이어 샤픈드",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "페넌스": {
+   "file": "arknights/char_4065_judge.png",
+   "name": "페넌스",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "프라마닉스": {
+   "file": "arknights/char_174_slbell.png",
+   "name": "프라마닉스",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "프란카": {
+   "file": "arknights/char_106_franka.png",
+   "name": "프란카",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "플래티넘": {
+   "file": "arknights/char_204_platnm.png",
+   "name": "플래티넘",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "플린트": {
+   "file": "arknights/char_415_flint.png",
+   "name": "플린트",
+   "source": "ArknightsGameData (한국 서버)"
+  }
+ },
+ "bluearchive": {
+  "나구사": {
+   "file": "bluearchive/20024.webp",
+   "name": "나기사",
+   "source": "SchaleDB"
+  },
+  "네루:교복": {
+   "file": "bluearchive/10008.webp",
+   "name": "네루",
+   "source": "SchaleDB"
+  },
+  "마코토": {
+   "file": "bluearchive/20033.webp",
+   "name": "마코토",
+   "source": "SchaleDB"
+  },
+  "미사키": {
+   "file": "bluearchive/10041.webp",
+   "name": "미사키",
+   "source": "SchaleDB"
+  },
+  "사오리": {
+   "file": "bluearchive/10048.webp",
+   "name": "사오리",
+   "source": "SchaleDB"
+  },
+  "세나:사복": {
+   "file": "bluearchive/20012.webp",
+   "name": "세나",
+   "source": "SchaleDB"
+  },
+  "슌": {
+   "file": "bluearchive/10011.webp",
+   "name": "슌",
+   "source": "SchaleDB"
+  },
+  "아코": {
+   "file": "bluearchive/20008.webp",
+   "name": "아코",
+   "source": "SchaleDB"
+  },
+  "이로하:수영복": {
+   "file": "bluearchive/20016.webp",
+   "name": "이로하",
+   "source": "SchaleDB"
+  },
+  "이부키:수영복": {
+   "file": "bluearchive/16014.webp",
+   "name": "이부키",
+   "source": "SchaleDB"
+  },
+  "이치카:수영복": {
+   "file": "bluearchive/10077.webp",
+   "name": "이치카",
+   "source": "SchaleDB"
+  },
+  "주리:아르바이트": {
+   "file": "bluearchive/26002.webp",
+   "name": "주리",
+   "source": "SchaleDB"
+  },
+  "카스미:수영복": {
+   "file": "bluearchive/10078.webp",
+   "name": "카스미",
+   "source": "SchaleDB"
+  },
+  "칸나": {
+   "file": "bluearchive/20023.webp",
+   "name": "칸나",
+   "source": "SchaleDB"
+  },
+  "히요리": {
+   "file": "bluearchive/20017.webp",
+   "name": "히요리",
+   "source": "SchaleDB"
+  }
+ },
+ "genshin": {
+  "니콜": {
+   "file": "genshin/10000131.png",
+   "name": "니콜",
+   "source": "Enka.Network 데이터"
+  },
+  "린네아": {
+   "file": "genshin/10000130.png",
+   "name": "린네아",
+   "source": "Enka.Network 데이터"
+  },
+  "말라니": {
+   "file": "genshin/10000102.png",
+   "name": "말라니",
+   "source": "Enka.Network 데이터"
+  },
+  "미탸": {
+   "file": "genshin/10000136.png",
+   "name": "미탸",
+   "source": "Enka.Network 데이터"
+  },
+  "바레사": {
+   "file": "genshin/10000111.png",
+   "name": "바레사",
+   "source": "Enka.Network 데이터"
+  },
+  "바르카": {
+   "file": "genshin/10000128.png",
+   "name": "바르카",
+   "source": "Enka.Network 데이터"
+  },
+  "발레리": {
+   "file": "genshin/10000137.png",
+   "name": "발레리",
+   "source": "Enka.Network 데이터"
+  },
+  "스커크": {
+   "file": "genshin/10000114.png",
+   "name": "스커크",
+   "source": "Enka.Network 데이터"
+  },
+  "실로닌": {
+   "file": "genshin/10000103.png",
+   "name": "실로닌",
+   "source": "Enka.Network 데이터"
+  },
+  "에스코피에": {
+   "file": "genshin/10000112.png",
+   "name": "에스코피에",
+   "source": "Enka.Network 데이터"
+  },
+  "자백": {
+   "file": "genshin/10000126.png",
+   "name": "자백",
+   "source": "Enka.Network 데이터"
+  },
+  "차스카": {
+   "file": "genshin/10000104.png",
+   "name": "차스카",
+   "source": "Enka.Network 데이터"
+  },
+  "키니치": {
+   "file": "genshin/10000101.png",
+   "name": "키니치",
+   "source": "Enka.Network 데이터"
+  },
+  "푸리나": {
+   "file": "genshin/10000089.png",
+   "name": "푸리나",
+   "source": "Enka.Network 데이터"
+  }
+ },
+ "starrail": {
+  "경원": {
+   "file": "starrail/1204.png",
+   "name": "경원",
+   "source": "StarRailRes"
+  },
+  "단항음월": {
+   "file": "starrail/1213.png",
+   "name": "단항•음월",
+   "source": "StarRailRes"
+  },
+  "블레이드": {
+   "file": "starrail/1205.png",
+   "name": "블레이드",
+   "source": "StarRailRes"
+  },
+  "스파키": {
+   "file": "starrail/1501.png",
+   "name": "스파키",
+   "source": "StarRailRes"
+  },
+  "아케론": {
+   "file": "starrail/1308.png",
+   "name": "아케론",
+   "source": "StarRailRes"
+  },
+  "아하": {
+   "file": "starrail/1511.png",
+   "name": "에이언즈★아하",
+   "source": "StarRailRes"
+  },
+  "은랑lv999": {
+   "file": "starrail/1506.png",
+   "name": "은랑 LV.999",
+   "source": "StarRailRes"
+  },
+  "효광": {
+   "file": "starrail/1502.png",
+   "name": "효광",
+   "source": "StarRailRes"
+  }
+ },
+ "zzz": {
+  "노르마": {
+   "file": "zzz/1571.png",
+   "name": "노르마",
+   "source": "Enka.Network 데이터"
+  },
+  "로빈": {
+   "file": "zzz/1661.png",
+   "name": "로빈",
+   "source": "Enka.Network 데이터"
+  },
+  "벨리나": {
+   "file": "zzz/1561.png",
+   "name": "벨리나",
+   "source": "Enka.Network 데이터"
+  },
+  "선브링어": {
+   "file": "zzz/1601.png",
+   "name": "태양을 가져온 자",
+   "source": "Enka.Network 데이터"
+  },
+  "세베리안": {
+   "file": "zzz/1631.png",
+   "name": "세베리안",
+   "source": "Enka.Network 데이터"
+  },
+  "앨리스": {
+   "file": "zzz/1401.png",
+   "name": "앨리스",
+   "source": "Enka.Network 데이터"
+  },
+  "카프카": {
+   "file": "zzz/1651.png",
+   "name": "카프카",
+   "source": "Enka.Network 데이터"
+  },
+  "피닉스": {
+   "file": "zzz/1641.png",
+   "name": "피닉스",
+   "source": "Enka.Network 데이터"
+  }
+ }
+}
