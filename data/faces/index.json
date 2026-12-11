@@ -233,6 +233,28 @@
    "source": "SchaleDB"
   }
  },
+ "endfield": {
+  "로시": {
+   "file": "endfield/chr_0028_wulfa.png",
+   "name": "로시",
+   "source": "Enka.Network 데이터"
+  },
+  "명하": {
+   "file": "endfield/chr_0037_minghe.png",
+   "name": "명하",
+   "source": "Enka.Network 데이터"
+  },
+  "질베르타": {
+   "file": "endfield/chr_0013_aglina.png",
+   "name": "질베르타",
+   "source": "Enka.Network 데이터"
+  },
+  "케르": {
+   "file": "endfield/chr_0040_sweetpie.png",
+   "name": "케르",
+   "source": "Enka.Network 데이터"
+  }
+ },
  "genshin": {
   "니콜": {
    "file": "genshin/10000131.png",
@@ -305,6 +327,88 @@
    "source": "Enka.Network 데이터"
   }
  },
+ "nikke": {
+  "그레이브": {
+   "file": "nikke/c514.png",
+   "name": "그레이브",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "나유타": {
+   "file": "nikke/c223.png",
+   "name": "나유타",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "디젤": {
+   "file": "nikke/c072.png",
+   "name": "디젤",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "디젤:윈터스위츠": {
+   "file": "nikke/c075.png",
+   "name": "디젤 : 윈터 스위츠",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "라푼젤:생츄어리": {
+   "file": "nikke/c221.png",
+   "name": "라푼젤",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "마리안": {
+   "file": "nikke/c013.png",
+   "name": "마리안",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "마리안:퀸": {
+   "file": "nikke/c013.png",
+   "name": "마리안",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "브래디": {
+   "file": "nikke/c520.png",
+   "name": "브래디",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "브래디:산타슈톨렌": {
+   "file": "nikke/c520.png",
+   "name": "브래디",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "브리드": {
+   "file": "nikke/c070.png",
+   "name": "브리드",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "브리드:사일런트트랙": {
+   "file": "nikke/c073.png",
+   "name": "브리드 : 사일런트 트랙",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "스카이": {
+   "file": "nikke/c530.png",
+   "name": "스카이",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "신데렐라": {
+   "file": "nikke/c511.png",
+   "name": "신데렐라",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "키리": {
+   "file": "nikke/c033.png",
+   "name": "키리",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "키리:블라인드루돌프": {
+   "file": "nikke/c033.png",
+   "name": "키리",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  },
+  "홍련:신살": {
+   "file": "nikke/c222.png",
+   "name": "홍련",
+   "source": "nikke-opt·nikke-story (Jgaram)"
+  }
+ },
  "starrail": {
   "경원": {
    "file": "starrail/1204.png",
@@ -347,6 +451,155 @@
    "source": "StarRailRes"
   }
  },
+ "umamusume": {
+  "골드시티": {
+   "file": "umamusume/1040.png",
+   "name": "골드 시티",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "라인크라프트": {
+   "file": "umamusume/1109.png",
+   "name": "라인 크라프트",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "로즈킹덤": {
+   "file": "umamusume/1144.png",
+   "name": "로즈 킹덤",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "메지로라이언": {
+   "file": "umamusume/1027.png",
+   "name": "메지로 라이언",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "비블로스": {
+   "file": "umamusume/1091.png",
+   "name": "비블로스",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "빌리브": {
+   "file": "umamusume/1095.png",
+   "name": "빌리브",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "사토노크라운": {
+   "file": "umamusume/1088.png",
+   "name": "사토노 크라운",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "슈발그랑": {
+   "file": "umamusume/1089.png",
+   "name": "슈발 그랑",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "스테이골드": {
+   "file": "umamusume/1135.png",
+   "name": "스테이 골드",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "스틸인러브": {
+   "file": "umamusume/1097.png",
+   "name": "스틸 인 러브",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "어드마이어그루브": {
+   "file": "umamusume/1118.png",
+   "name": "어드마이어 그루브",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "에스푸아르시티": {
+   "file": "umamusume/1081.png",
+   "name": "에스푸아르 시티",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "윈바리아시옹": {
+   "file": "umamusume/1117.png",
+   "name": "윈 바리아시옹",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "카와카미프린세스": {
+   "file": "umamusume/1039.png",
+   "name": "카와카미 프린세스",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "케이에스미라클": {
+   "file": "umamusume/1093.png",
+   "name": "케이에스 미라클",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "타마모크로스": {
+   "file": "umamusume/1021.png",
+   "name": "타마모 크로스",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "후사이치판도라": {
+   "file": "umamusume/1113.png",
+   "name": "후사이치 판도라",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  }
+ },
+ "wuwa": {
+  "로코코": {
+   "file": "wuwa/1606.webp",
+   "name": "로코코",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "루실라": {
+   "file": "wuwa/1109.webp",
+   "name": "루실라",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "린네": {
+   "file": "wuwa/1509.webp",
+   "name": "린네",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "릴리": {
+   "file": "wuwa/1512.webp",
+   "name": "릴리",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "브렌트": {
+   "file": "wuwa/1206.webp",
+   "name": "브렌트",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "수수": {
+   "file": "wuwa/1110.webp",
+   "name": "수수",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "시그리카": {
+   "file": "wuwa/1412.webp",
+   "name": "시그리카",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "양양": {
+   "file": "wuwa/1402.webp",
+   "name": "양양",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "양양현령": {
+   "file": "wuwa/1610.webp",
+   "name": "양양 · 현령",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "카멜리아": {
+   "file": "wuwa/1603.webp",
+   "name": "카멜리아",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "페비": {
+   "file": "wuwa/1506.webp",
+   "name": "페비",
+   "source": "WutheringWaves_Data·Hakush"
+  },
+  "히유키": {
+   "file": "wuwa/1108.webp",
+   "name": "히유키",
+   "source": "WutheringWaves_Data·Hakush"
+  }
+ },
  "zzz": {
   "노르마": {
    "file": "zzz/1571.png",
@@ -387,6 +640,47 @@
    "file": "zzz/1641.png",
    "name": "피닉스",
    "source": "Enka.Network 데이터"
+  }
+ },
+ "_missing": {
+  "bluearchive": {
+   "키사키": "2026-12-11T00:58:43.538Z",
+   "히카리": "2026-12-11T00:58:43.539Z",
+   "노조미": "2026-12-11T00:58:43.539Z",
+   "사츠키": "2026-12-11T00:58:43.539Z",
+   "치아키": "2026-12-11T00:58:43.539Z",
+   "리오": "2026-12-11T00:58:43.539Z",
+   "니야": "2026-12-11T00:58:43.539Z",
+   "코코로": "2026-12-11T00:58:43.539Z",
+   "코토네": "2026-12-11T00:58:43.539Z",
+   "세이아:수영복": "2026-12-11T00:58:43.539Z",
+   "안나": "2026-12-11T00:58:43.539Z",
+   "에리나": "2026-12-11T00:58:43.539Z"
+  },
+  "umamusume": {
+   "터커브라인": "2026-12-11T00:58:44.358Z"
+  },
+  "wuwa": {
+   "현령": "2026-12-11T00:58:50.485Z"
+  },
+  "arknights": {
+   "썬더브링어": "2026-12-11T00:58:56.571Z",
+   "프레리타": "2026-12-11T00:58:56.571Z",
+   "로드스타": "2026-12-11T00:58:56.571Z",
+   "내스티": "2026-12-11T00:58:56.571Z",
+   "베토치키": "2026-12-11T00:58:56.571Z",
+   "리프레사": "2026-12-11T00:58:56.571Z",
+   "키치세이": "2026-12-11T00:58:56.571Z"
+  },
+  "limbus": {
+   "홍루": "2026-12-11T00:58:56.571Z",
+   "뫼르소": "2026-12-11T00:58:56.571Z",
+   "이스마엘": "2026-12-11T00:58:56.571Z",
+   "파우스트": "2026-12-11T00:58:56.571Z"
+  },
+  "genshin": {
+   "다니카": "2026-12-11T00:58:57.063Z",
+   "아나스타샤": "2026-12-11T00:58:57.063Z"
   }
  }
 }
