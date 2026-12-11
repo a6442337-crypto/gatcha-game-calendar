@@ -40,6 +40,55 @@ export const SOURCES = {
       .filter(([id, c]) => id.startsWith('char_') && !['TOKEN', 'TRAP'].includes(c.profession))
       .map(([id, c]) => ({ id, name: c.name, url: `${GH}/yuanyan3060/ArknightsGameResource/main/avatar/${id}.png` })),
   },
+  nikke: {
+    label: 'nikke-opt·nikke-story (Jgaram)',
+    files: [`${GH}/Jgaram/nikke-opt/HEAD/web/icons/icons.json`, `${GH}/Jgaram/nikke-story/HEAD/site/img/people/index.json`],
+    parse: ([icons, people]) => {
+      const img = (cid) => `${GH}/Jgaram/nikke-story/HEAD/site/img/people/${cid}.png`;
+      const units = Object.entries(icons.units || {}).map(([name, u]) => ({ id: `c${u.id}`, name, url: img(`c${u.id}`) }));
+      const persons = Object.entries(people || {})
+        .filter(([k, v]) => k.startsWith('person:') && /^c\d+$/.test(v))
+        .map(([k, v]) => ({ id: v, name: k.slice(7).replace(/_/g, ' '), url: img(v) }));
+      return [...units, ...persons];
+    },
+  },
+  umamusume: {
+    label: 'GameTora·pretty-derby (이름: umamusumedb)',
+    files: [`${GH}/shiyuzi-ship-it/umamusumedb/HEAD/public/holo/pool.json`],
+    parse: ([pool]) => (pool.cards || []).map((c) => {
+      const chara = Math.floor(Number(c.card_id) / 100);
+      return {
+        id: String(chara),
+        name: c.i18n?.ko?.name,
+        urls: [
+          `https://gametora.com/images/umamusume/characters/icons/chr_icon_${chara}.png`,
+          `${GH}/wrrwrr111/pretty-derby/master/public/img/chara_card/chr_icon_${chara}_${c.card_id}_01.png`,
+        ],
+      };
+    }),
+  },
+  wuwa: {
+    label: 'WutheringWaves_Data·Hakush',
+    files: [`${GH}/Arikatsu/WutheringWaves_Data/HEAD/BinData/role/roleinfo.json`, `${GH}/Arikatsu/WutheringWaves_Data/HEAD/Textmaps/ko/multi_text/MultiText.json`],
+    parse: ([roles, text]) => {
+      const ko = new Map((Array.isArray(text) ? text : Object.entries(text).map(([Id, Content]) => ({ Id, Content }))).filter((t) => /^RoleInfo_\d+_Name$/.test(t.Id)).map((t) => [t.Id, t.Content]));
+      return roles.filter((r) => r.RoleType === 1 && !r.IsTrial && r.RoleHeadIconLarge).map((r) => {
+        const p = r.RoleHeadIconLarge.replace(/^\/Game\/Aki\//, '').replace(/\.[^/.]+$/, '');
+        return {
+          id: String(r.Id),
+          name: ko.get(`RoleInfo_${r.Id}_Name`),
+          urls: [`https://api.hakush.in/ww/${p}.webp`, `https://api.encore.moe/resource/Data/Game/Aki/${p}.webp`, `https://api.encore.moe/resource/Data/Game/Aki/${p}.png`],
+        };
+      });
+    },
+  },
+  endfield: {
+    label: 'Enka.Network 데이터',
+    files: [`${GH}/EnkaNetwork/API-docs/master/store/ef/avatars.json`, `${GH}/EnkaNetwork/API-docs/master/store/ef/locs.json`],
+    parse: ([avatars, locs]) => Object.values(avatars.Avatars || avatars).map((a) => ({
+      id: a.StrId, name: locs.ko?.[a.NameHash], url: a.StrId && `${ENKA}/ui/ef/charremoteicon/icon_${a.StrId}.png`,
+    })),
+  },
 };
 
 const BAD_NAME = /[{}]/; // {NICKNAME} 같은 자리표시
@@ -50,7 +99,7 @@ const BAD_NAME = /[{}]/; // {NICKNAME} 같은 자리표시
  */
 export function matchFaces(keys, catalog, d) {
   const byKey = new Map();
-  const ok = catalog.filter((c) => c?.name && c.url && !BAD_NAME.test(c.name));
+  const ok = catalog.filter((c) => c?.name && (c.url || c.urls?.length) && !BAD_NAME.test(c.name));
   // 1차: 이름이 정확히 같은 것 (사전의 별칭 포함) — '은랑'과 '은랑 LV.999'처럼 비슷한 이름이 섞이지 않게
   for (const c of ok) { const k = charKey(c.name); if (!byKey.has(k)) byKey.set(k, c); }
   for (const c of ok) { const k = d?.keys.get(charKey(c.name)); if (k && !byKey.has(k)) byKey.set(k, c); }
@@ -68,7 +117,7 @@ export function matchFaces(keys, catalog, d) {
 }
 
 /** 파일 이름: 출처의 캐릭터 id (영문·숫자만) + 확장자 */
-export function faceFile(game, entry) {
-  const ext = (entry.url.match(/\.(png|webp|jpe?g)(?:$|\?)/i)?.[1] || 'png').toLowerCase();
+export function faceFile(game, entry, url = entry.url || entry.urls[0]) {
+  const ext = (url.match(/\.(png|webp|jpe?g)(?:$|\?)/i)?.[1] || 'png').toLowerCase();
   return `${game}/${String(entry.id).replace(/[^\w-]/g, '_')}.${ext}`;
 }

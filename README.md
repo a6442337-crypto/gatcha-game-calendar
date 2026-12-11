@@ -81,7 +81,8 @@ GitHub Models는 2026년 7월 종료되어 사용할 수 없습니다.
   - 그래도 따로 뜨면 `config/aliases.json`에 `"게임id": { "characters": { "공식 이름": ["English name", "애칭"] } }` 꼴로 별칭을 넣습니다. 배너 이름 별칭은 `banners`에 넣습니다.
   - 무기 배너는 캐릭터 픽업과 합치지 않고, 기간이 겹치지 않는 같은 캐릭터의 복각은 따로 둡니다.
 - **캐릭터 얼굴 아이콘**: 수집할 때 새로 픽업에 나온 캐릭터의 얼굴 아이콘만 받아 `data/faces/`에 저장하고, 달력·카드·상세창에 보여 줍니다.
-  - 자동 출처: 원신·젠레스 존 제로(Enka.Network 데이터), 붕괴: 스타레일(StarRailRes), 블루 아카이브(SchaleDB), 명일방주(ArknightsGameData 한국 서버)
+  - 자동 출처: 원신·젠레스 존 제로·엔드필드(Enka.Network 데이터), 붕괴: 스타레일(StarRailRes), 블루 아카이브(SchaleDB), 명일방주(ArknightsGameData 한국 서버), 니케(Jgaram/nikke-story), 우마무스메(GameTora, 이름은 umamusumedb), 명조(WutheringWaves_Data 이름 + Hakush 아이콘). 림버스 컴퍼니는 자동 출처가 없습니다.
+  - 못 찾은 캐릭터는 3일 뒤(받기 실패는 하루 뒤) 다시 찾습니다(`data/faces/index.json`의 `_missing`).
   - 자동으로 못 찾은 캐릭터는 `config/faces.json`에 `{ "게임id": { "한국어 이름": "https://아이콘 주소" } }`로 지정합니다.
   - 수집 없이 아이콘만 받으려면 커밋 메시지에 `[faces]`를 넣습니다.
 - **모델 변경**: Settings → Variables에 `GEMINI_MODEL`을 지정합니다(예: `gemini-2.5-flash`). 지정한 모델이 지원 종료되면 사용 가능한 최신 flash 모델로 자동 전환됩니다.
