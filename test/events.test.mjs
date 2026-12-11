@@ -241,3 +241,27 @@ test('캐릭터 사전: 한 칸에 여럿 적힌 이름과 AI가 일부만 적�
   assert.equal(out.filter((e) => e.game === 'starrail').length, 1);
   assert.equal(out.filter((e) => e.game === 'wuwa').length, 1);
 });
+
+test('이벤트 중복: 게임 이름·표기만 다른 같은 이벤트는 하나로, 다른 이벤트는 그대로', async () => {
+  const { consolidate } = await import('../scripts/lib/events.mjs');
+  const ev = (id, game, type, title, start, end) => ({ id, game, server: 'kr', type, status: 'confirmed', title, start, end });
+  const out = consolidate([
+    ev('a', 'bluearchive', 'event', '메이플스토리 x 블루 아카이브 컬래버 이벤트', '2026-11-18T11:00:00+09:00', '2026-12-16T10:59:00+09:00'),
+    ev('b', 'bluearchive', 'event', '메이플스토리 콜라보 이벤트', '2026-11-19', '2026-12-16'),
+    ev('c', 'bluearchive', 'other', '메이플스토리 x 블루 아카이브 컬래버 아이템 판매', '2026-11-18T11:00:00+09:00', '2027-01-20T10:59:00+09:00'),
+    ev('d', 'arknights', 'other', '명일방주 x AGF 2026 참가', '2026-12-03', '2026-12-06'),
+    ev('e', 'arknights', 'event', '명일방주 × AGF 2026 부스 이벤트', '2026-12-03', '2026-12-06'),
+    ev('f', 'arknights', 'event', 'AGF 2026 로도스 아일랜드 특별 임무', '2026-12-03', '2026-12-06'),
+    ev('g', 'arknights', 'event', 'AGF 2026 아미야 인형탈 공유 이벤트', '2026-12-03', '2026-12-06'),
+    ev('h', 'nikke', 'event', '크라운 - 네이키드 킹 코스튬 복각', '2026-11-18', '2026-12-03'),
+    ev('i', 'nikke', 'other', "크라운 한정 코스튬 '네이키드 킹' 재판매", '2026-11-18', '2026-12-02'),
+    ev('j', 'nikke', 'other', "모더니아 한정 코스튬 '세컨드 어펙션' 재판매", '2026-11-18', '2026-12-02'),
+    ev('k', 'genshin', 'update', "원신 7.3 버전 '그녀가 사랑한 세상' 업데이트", '2026-12-15', '2027-01-27'),
+    ev('l', 'genshin', 'update', '7.3 버전 업데이트: 티바트vs파네스', '2026-12-15', '2027-01-26'),
+  ]);
+  const count = (g) => out.filter((e) => e.game === g).length;
+  assert.equal(count('bluearchive'), 2); // 콜라보 이벤트 하나 + 아이템 판매(기간이 다름)
+  assert.equal(count('arknights'), 3); // 'AGF 참가'만 부스 이벤트에 합쳐짐
+  assert.equal(count('nikke'), 2);
+  assert.equal(count('genshin'), 1);
+});

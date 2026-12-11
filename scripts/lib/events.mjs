@@ -259,6 +259,7 @@ export function isSame(a, b, dict) {
     const r = sameBanner(a, b, dict, dt);
     if (r !== null) return r;
   }
+  if (a.type !== 'banner' && b.type !== 'banner' && sameEvent(a, b, dt)) return true;
   // 예상(미래시·테섭) 일정은 날짜가 어긋나기 쉬우므로 2주 이내 + 제목 유사하면 같은 픽업으로 봄
   if ((a.status === 'predicted' || b.status === 'predicted') && a.type === b.type && dt <= 14 * DAY && sim >= 0.45) return true;
   if (a.type === b.type && dt <= 1.5 * DAY && sim >= 0.35) return true;
@@ -266,9 +267,48 @@ export function isSame(a, b, dict) {
   return false;
 }
 
+// ---- 픽업이 아닌 일정(이벤트·업데이트 등)의 같은 일정 판단 ----
+//  '메이플스토리 x 블루 아카이브 컬래버 이벤트' / '메이플스토리 콜라보 이벤트'처럼 게임 이름·흔한 낱말·표기만 다른 경우
+const EV_GAME_WORDS = new Set(['원신', '붕괴', '스타레일', '붕괴스타레일', '젠레스', '존', '제로', '젠존제', '블루', '아카이브', '블루아카이브', '블아', '승리의', '여신', '니케', '우마무스메', '프리티', '더비', '명조', '워더링', '웨이브', '명일방주', '엔드필드', '림버스', '컴퍼니', '림버스컴퍼니']);
+const EV_STOP = new Set(['이벤트', '업데이트', '버전', '참가', '기념', '판매', '재판매', '복각', '신규', '한정', '및', '캠페인', '대규모', '맞이', '오픈', '개최', '진행', '안내', '공지', '특별', '특별한', 'x', '×', 'the', 'ver', '정식', '오픈일', '시작', '예정', '내용']);
+const EV_SYN = [[/^(컬래버|콜라보|콜라보레이션|collab|collaboration|컬래버레이션)$/, '콜라보'], [/^(페스티벌|fes|페스|festival)$/, '페스티벌'], [/^(배포|지급|증정|획득)$/, '지급'], [/^(스킨|코스튬)$/, '코스튬']];
+export function eventTokens(title) {
+  const words = String(title || '').normalize('NFKC').toLowerCase()
+    .replace(/[「」『』【】\[\]()'"‘’“”:：]/g, ' ')
+    .split(/[\s·•,、/&+|~!?–—-]+/)
+    .filter(Boolean);
+  const out = new Set();
+  for (let w of words) {
+    if (EV_GAME_WORDS.has(w) || EV_STOP.has(w)) continue;
+    if (/^\d{4}$/.test(w) || /^\d+$/.test(w)) continue; // 연도·단순 숫자
+    for (const [re, to] of EV_SYN) if (re.test(w)) w = to;
+    if (EV_STOP.has(w)) continue;
+    out.add(w);
+  }
+  return out;
+}
+function sameEvent(a, b, dt) {
+  if (dt > 1.5 * DAY) return false;
+  const ea = a.end && new Date(a.end).getTime(), eb = b.end && new Date(b.end).getTime();
+  if (ea && eb && Math.abs(ea - eb) > 1.5 * DAY) return false;
+  // 같은 날 시작하는 업데이트는 하나 (버전 업데이트 제목만 다르게 잡힌 경우)
+  if (a.type === 'update' && b.type === 'update' && dt <= DAY) return true;
+  const ta = eventTokens(a.title), tb = eventTokens(b.title);
+  if (!ta.size || !tb.size) return false;
+  const [sm, bg] = ta.size <= tb.size ? [ta, tb] : [tb, ta];
+  const shared = [...sm].filter((t) => bg.has(t)).length;
+  // 한쪽 낱말이 다른 쪽에 모두 들어 있음 (낱말 하나짜리 제목은 상대도 짧을 때만: 'AGF 참가'가 AGF 관련 일정을 다 삼키지 않게)
+  if (shared === sm.size && (sm.size >= 2 || bg.size <= 2)) return true;
+  return shared >= 2 && shared / (ta.size + tb.size - shared) >= 0.5;
+}
+
 /** 합칠 때 남길 제목: 캐릭터 이름이 더 많은 쪽, 같으면 한국어 제목 */
 function pickTitle(keep, other, dict) {
-  if (keep.type !== 'banner') return keep.title;
+  if (keep.type !== 'banner') {
+    // 이벤트는 내용 낱말이 더 많은(더 구체적인) 제목을 남김
+    if (other.type !== 'banner' && other.status !== 'unverified' && eventTokens(other.title).size > eventTokens(keep.title).size) return other.title;
+    return keep.title;
+  }
   const pk = bannerProfile(keep, dict), po = bannerProfile(other, dict);
   const k = pk.chars.size, o = po.chars.size;
   if (isLatin(other.title) && !isLatin(keep.title)) return keep.title;
