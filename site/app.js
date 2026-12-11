@@ -1,7 +1,17 @@
 (async function () {
   const TYPE_LABEL = { banner: '픽업', event: '이벤트', update: '업데이트', maintenance: '점검', livestream: '방송', other: '기타' };
   const TIER_LABEL = { confirmed: '확정', likely: '예상' };
-  const BASIS_LABEL = { official: '공식 발표', community: '기사·위키 정리', futuresight: '미래시(타 서버 선행 일정)' };
+  const BASIS_LABEL = { official: '공식 발표', community: '기사·위키 정리', futuresight: '미래시(타 서버 선행 일정)', rule: '정기 콘텐츠 규칙표(매월 같은 날 초기화)' };
+  const num = (n) => Number(n).toLocaleString('ko-KR');
+  // 뽑기 재화 표시: 짧게(배지) / 길게(상세)
+  const rewardShort = (e) => (e.reward ? (e.reward.pulls ? `💎 ${e.reward.max ? '최대 ' : ''}${e.reward.pulls}뽑` : '💎 재화') : '');
+  const rewardLong = (e) => {
+    const r = e.reward;
+    if (!r) return '';
+    const head = r.kind === 'regular' ? `정기 콘텐츠(${r.name})` : '한정 이벤트';
+    const amt = r.amount ? `${r.currency} ${r.max ? '최대 ' : ''}${num(r.amount)}${r.pulls ? ` (약 ${r.pulls}뽑)` : ''}` : `${r.currency || '뽑기 재화'} 지급 (양은 아직 확인 못 함)`;
+    return `💎 ${head} · ${amt}${r.note ? ` · ${r.note}` : ''}${r.detail ? ` · 공지 기준: ${r.detail}` : ''}`;
+  };
   const DAY = 86400000;
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -74,6 +84,7 @@
     likely: store.get('likely', true),
     hideEnded: store.get('hideEnded', true),
     others: store.get('others', false),
+    rewards: store.get('rewards', true),
     tlOffset: 0,
   };
   for (const g of data.games) if (!known.includes(g.id)) state.games.add(g.id);
@@ -93,7 +104,7 @@
     };
     $('gameChips').append(b);
   }
-  for (const [id, key] of [['showLikely', 'likely'], ['hideEnded', 'hideEnded'], ['showOthers', 'others']]) {
+  for (const [id, key] of [['showLikely', 'likely'], ['hideEnded', 'hideEnded'], ['showOthers', 'others'], ['showRewards', 'rewards']]) {
     $(id).checked = state[key];
     $(id).onchange = (ev) => { state[key] = ev.target.checked; store.set(key, state[key]); render(); };
   }
@@ -105,7 +116,7 @@
   const tierOk = (e) => e.tier === 'confirmed' || (e.tier === 'likely' && state.likely);
   const base = () => data.events.filter((e) => state.games.has(e.game) && tierOk(e));
   const ended = (e) => endT(e) && endT(e) <= now;
-  const focus = (e) => e.type === 'banner' || e.major || state.others; // 타임라인·목록·달력에 올릴 일정
+  const focus = (e) => e.type === 'banner' || e.major || (state.rewards && e.reward) || state.others; // 타임라인·목록·달력에 올릴 일정
 
   // ---- 타임라인 ----
   function renderTimeline(list) {
@@ -177,7 +188,7 @@
       if (now > startDay && now < endDay) track.append(tline);
       for (const e of evs) {
         const s = startT(e), en = endT(e) || s + 5 * DAY;
-        const bar = el('button', `tl-bar tier-${e.tier}${e.major ? ' major' : ''}${!endT(e) ? ' open-end' : ''}${ended(e) ? ' is-ended' : ''}${e.type !== 'banner' && !e.major ? ' minor' : ''}`);
+        const bar = el('button', `tl-bar tier-${e.tier}${e.major ? ' major' : ''}${!endT(e) ? ' open-end' : ''}${ended(e) ? ' is-ended' : ''}${e.type !== 'banner' && !e.major ? ' minor' : ''}${e.reward ? ' reward' : ''}`);
         bar.type = 'button';
         bar.style.left = pct(s) + '%';
         const wPct = Math.max(1.2, pct(en) - pct(s));
@@ -194,9 +205,10 @@
         if (fr) bar.append(fr);
         if (wPct > 7) bar.append(k);
         bar.append(t);
+        if (e.reward && wPct > 5) bar.append(el('span', 'rchip', rewardShort(e)));
         if (e.tier !== 'confirmed' && wPct > 9) bar.append(el('span', `tierchip ${e.tier}`, TIER_LABEL[e.tier]));
         if ((dd.cls === 'urgent' || dd.cls === 'soon') && wPct > 14) bar.append(el('span', `dd ${dd.cls}`, dd.text));
-        bar.title = `${gameName(e)} · ${e.title}\n${when(e)}\n${TIER_LABEL[e.tier]} (${e.score ?? '-'}점)`;
+        bar.title = `${gameName(e)} · ${e.title}\n${when(e)}${e.reward ? `\n${rewardLong(e)}` : ''}\n${TIER_LABEL[e.tier]} (${e.score ?? '-'}점)`;
         bar.onclick = () => openEvent(e);
         track.append(bar);
       }
@@ -235,6 +247,7 @@
     c.style.setProperty('--c', games[e.game]?.color || '#888');
     const top = el('div', 'card-top');
     top.append(el('span', 'gname', gameName(e)), el('span', `kind ${e.rerun ? 'rerun' : e.type === 'banner' ? 'new' : 'etc'}`, kindLabel(e)));
+    if (e.reward) top.append(el('span', 'rchip', rewardShort(e)));
     if (e.tier !== 'confirmed') top.append(el('span', `tierchip ${e.tier}`, `${TIER_LABEL[e.tier]} ${e.score ?? ''}`));
     const dd = dday(e);
     top.append(el('span', `dd ${dd.cls}`, dd.text));
@@ -277,11 +290,11 @@
       const end = e.end || (e.allDay ? null : new Date(startT(e) + 3600000).toISOString());
       return {
         id: e.id,
-        title: `${e.rerun ? '[복각] ' : e.type === 'banner' ? '' : `[${kindLabel(e)}] `}${e.title}${e.tier !== 'confirmed' ? ` (${TIER_LABEL[e.tier]})` : ''}`,
+        title: `${e.reward ? '💎 ' : ''}${e.rerun ? '[복각] ' : e.type === 'banner' ? '' : `[${kindLabel(e)}] `}${e.title}${e.tier !== 'confirmed' ? ` (${TIER_LABEL[e.tier]})` : ''}`,
         start: e.allDay ? kstDate(e.start) : kstWall(e.start),
         end: end ? (e.allDay ? kstDate(end) : kstWall(end)) : null,
         allDay: e.allDay, backgroundColor: color, borderColor: color, textColor: '#fff',
-        classNames: [`tier-${e.tier}`, e.major ? 'major' : ''].filter(Boolean),
+        classNames: [`tier-${e.tier}`, e.major ? 'major' : '', e.reward ? 'reward' : ''].filter(Boolean),
         extendedProps: { raw: e, majorRank: e.major ? 1 : 0, typeRank: e.type === 'banner' ? 0 : 1 },
       };
     }));
@@ -298,6 +311,7 @@
       const t = el('span', 't');
       const top = el('div', '', `[${gameName(e)}] ${e.major ? '★ ' : ''}${e.title}`);
       if (e.rerun) top.prepend(el('span', 'kind rerun', '복각'));
+      if (e.reward) top.append(el('span', 'rchip', rewardShort(e)));
       if (e.tier !== 'confirmed') top.append(el('span', `tierchip ${e.tier}`, TIER_LABEL[e.tier]));
       t.append(top, el('div', 'd', sub(e)));
       li.append(bar, t);
@@ -312,7 +326,11 @@
     miniList($('endingSoon'), banners.filter((e) => live(e) && endT(e) - now <= 3 * DAY).sort((a, b) => endT(a) - endT(b)), (e) => `${dday(e).text} · ~${fmt.format(lastDay(e))}`);
     miniList($('startingSoon'), banners.filter((e) => upcoming(e, 14)).sort((a, b) => startT(a) - startT(b)), (e) => `${dday(e).text} · ${when(e)}`);
     miniList($('majorList'), list.filter((e) => e.major && !ended(e) && (live(e) || upcoming(e, 60) || (!e.end && now - startT(e) < 7 * DAY))).sort((a, b) => startT(a) - startT(b)), (e) => `${dday(e).text} · ${when(e)}`);
-    miniList($('others'), list.filter((e) => e.type !== 'banner' && !e.major && (live(e) || upcoming(e, 14) || (!e.end && startT(e) <= now && now - startT(e) < 2 * DAY))).sort((a, b) => startT(a) - startT(b)), (e) => `${kindLabel(e)} · ${when(e)}`);
+    miniList($('others'), list.filter((e) => e.type !== 'banner' && !e.major && !e.reward && (live(e) || upcoming(e, 14) || (!e.end && startT(e) <= now && now - startT(e) < 2 * DAY))).sort((a, b) => startT(a) - startT(b)), (e) => `${kindLabel(e)} · ${when(e)}`);
+    // 재화 주는 일정: 진행 중이거나 14일 안에 시작 (재화량 아는 것 먼저)
+    miniList($('rewardList'), list.filter((e) => e.reward && !ended(e) && (startT(e) <= now || upcoming(e, 14))).sort((a, b) => (b.reward.pulls || 0) - (a.reward.pulls || 0) || startT(a) - startT(b)), (e) => `${e.reward.amount ? `${e.reward.currency} ${e.reward.max ? '최대 ' : ''}${num(e.reward.amount)}` : '양 미확인'} · ${dday(e).text}`);
+    const sums = Object.entries(data.rewardTotals || {}).filter(([g]) => state.games.has(g)).sort(([a], [b]) => order[a] - order[b]);
+    $('rewardSum').textContent = sums.length ? `이번 달 확인된 양: ${sums.map(([g, s]) => `${games[g]?.name || g} ${s.currency} ${num(s.amount)}${s.pulls ? `(약 ${s.pulls}뽑)` : ''}`).join(', ')}` : '';
   }
 
   function render() {
@@ -345,6 +363,8 @@
       }
     }
     $('dWhen').textContent = `${when(e)} (한국 시간) · ${dday(e).text}`;
+    $('dReward').textContent = rewardLong(e);
+    $('dReward').hidden = !e.reward;
     $('dTier').textContent = TIER_LABEL[e.tier] || e.tier;
     $('dTier').className = `tier-name ${e.tier}`;
     $('dScore').textContent = e.manual ? '직접 입력' : `확실성 ${e.score ?? '-'}점`;

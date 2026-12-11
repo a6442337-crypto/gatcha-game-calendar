@@ -85,6 +85,10 @@ GitHub Models는 2026년 7월 종료되어 사용할 수 없습니다.
   - 못 찾은 캐릭터는 3일 뒤(받기 실패는 하루 뒤) 다시 찾습니다(`data/faces/index.json`의 `_missing`).
   - 자동으로 못 찾은 캐릭터는 `config/faces.json`에 `{ "게임id": { "한국어 이름": "https://아이콘 주소" } }`로 지정합니다.
   - 수집 없이 아이콘만 받으려면 커밋 메시지에 `[faces]`를 넣습니다.
+- **재화 주는 일정(💎)**: 뽑기 재화를 주는 정기 콘텐츠와 한정 이벤트를 골라 배지·필터·옆 목록으로 보여 줍니다. 규칙은 `config/rewards.json`에 있습니다.
+  - 정기 콘텐츠: 게임별 `rules`의 `match` 낱말이 제목에 있으면 그 콘텐츠로 보고, `amount`(한 회차 최대 재화량)를 붙입니다. 양은 확인한 출처(`source`)가 있을 때만 적고, 모르면 `null`로 두면 "양 미확인"으로 표시합니다.
+  - `cycle.monthlyDay`가 있는 콘텐츠(원신 나선 비경 16일, 환상극 1일)는 수집이 놓쳐도 서버 시간 `resetTime`에 맞춰 일정을 만들어 넣습니다. 잘못 만들어진 회차는 `data/overrides.json`의 `hide`에 `rule-게임id-규칙id-YYYY-MM`을 넣어 숨깁니다.
+  - 한정 이벤트: 수집할 때 AI가 공지에 적힌 재화 이름과 양(`rewards`)을 함께 적습니다(추가 API 호출 없음). `currencies`로 기본 재화로 바꿔 `perPull`로 나눈 뽑기 수가 `minPulls`(기본 1) 이상이면 표시합니다.
 - **모델 변경**: Settings → Variables에 `GEMINI_MODEL`을 지정합니다(예: `gemini-2.5-flash`). 지정한 모델이 지원 종료되면 사용 가능한 최신 flash 모델로 자동 전환됩니다.
 - **수집 로그**: `data/logs/last-run.json`
 - **로컬 실행**:

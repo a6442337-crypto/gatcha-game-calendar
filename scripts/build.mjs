@@ -2,6 +2,7 @@
 import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { applyOverrides, certainty, consolidate, sameName, buildDict, bannerProfile } from './lib/events.mjs';
 import { buildIcs } from './lib/ics.mjs';
+import { applyRewards, cycleEvents, monthlyTotals } from './lib/rewards.mjs';
 
 const root = new URL('..', import.meta.url);
 const path = (p) => new URL(p, root);
@@ -13,6 +14,7 @@ const overrides = await readJson('data/overrides.json', {});
 const aliases = await readJson('config/aliases.json', {});
 const lastRun = await readJson('data/logs/last-run.json', null);
 const faceIndex = await readJson('data/faces/index.json', {}); // 캐릭터 얼굴 아이콘 (scripts/faces.mjs)
+const rewardConf = await readJson('config/rewards.json', {}); // 뽑기 재화 주는 일정 규칙표
 const { trustedDomains = [] } = await readJson('config/games.json', {});
 const withOverrides = applyOverrides(data.events || [], overrides);
 const dict = buildDict(withOverrides, aliases); // 캐릭터 사전 (별칭 + AI가 뽑은 캐릭터 이름)
@@ -54,6 +56,13 @@ for (const e of events) {
   if (faces.length) e.faces = faces.slice(0, 4);
 }
 
+// 재화 주는 일정: 매월 초기화되는 정기 콘텐츠는 수집이 놓쳐도 넣고, 정기·한정 이벤트에 재화 정보 붙이기
+const hidden = new Set(overrides.hide || []); // 규칙표로 만든 일정도 data/overrides.json의 hide로 숨길 수 있음
+events.push(...cycleEvents(rewardConf, games, events).filter((e) => !hidden.has(e.id)).map((e) => ({ ...e, score: 85, tier: 'confirmed' })));
+events.sort((a, b) => a.start.localeCompare(b.start));
+applyRewards(events, rewardConf);
+const rewardTotals = monthlyTotals(events, rewardConf);
+
 const gameMap = Object.fromEntries(games.map((g) => [g.id, g]));
 const serverMap = {};
 for (const g of games) for (const s of g.servers) serverMap[`${g.id}:${s.id}`] = s.name;
@@ -70,6 +79,7 @@ await writeFile(
     updatedAt: data.updatedAt || null,
     lastRun: lastRun && { finishedAt: lastRun.finishedAt, model: lastRun.model, errors: lastRun.runs.filter((r) => r.error).map((r) => `${r.game}/${r.server}`) },
     games: publicGames,
+    rewardTotals,
     events,
   })
 );
@@ -81,4 +91,4 @@ for (const g of games) {
   const list = icsEvents.filter((e) => e.game === g.id);
   await writeFile(path(`_site/ics/${g.id}.ics`), buildIcs(list, { name: `${g.name} 일정`, games: gameMap, servers: serverMap }));
 }
-console.log(`빌드 완료: 일정 ${events.length}건, 피드 ${games.length + 1}개`);
+console.log(`빌드 완료: 일정 ${events.length}건(재화 ${events.filter((e) => e.reward).length}건), 피드 ${games.length + 1}개`);

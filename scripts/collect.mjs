@@ -37,6 +37,11 @@ const SCHEMA = {
             items: { type: 'STRING' },
             description: "픽업(banner)일 때 픽업 대상 캐릭터의 한국 서버 공식 이름 목록. 영어·일본어·중국어 이름이나 애칭, 배너 이름이 아니라 한국어 정식 이름으로(예: 'Furina' → '푸리나'). 의상 버전은 '이름(의상)'. 픽업이 아니면 빈 배열",
           },
+          rewards: {
+            type: 'ARRAY',
+            items: { type: 'OBJECT', properties: { currency: { type: 'STRING' }, amount: { type: 'NUMBER' } }, required: ['currency', 'amount'] },
+            description: '픽업이 아닌 일정(이벤트·콘텐츠)에서 받을 수 있는 뽑기 재화(예: 원석, 성옥, 폴리크롬, 청휘석, 쥬얼, 합성옥, 성음)와 그 총량. 자료에 숫자가 적혀 있을 때만, 적힌 그대로. 모르면 빈 배열',
+          },
           sources: {
             type: 'ARRAY',
             items: { type: 'OBJECT', properties: { title: { type: 'STRING' }, url: { type: 'STRING' } }, required: ['url'] },
@@ -76,6 +81,7 @@ function structPrompt(game, server, research, sources) {
 - 하나의 픽업 기간에 여러 캐릭터가 동시에 있으면 캐릭터별이 아니라 "기간 단위"로 묶어 제목에 이름을 나열하세요 (예: "푸리나·라이덴 쇼군 기원").
 - 시각이 있으면 오프셋 포함 ISO 8601, 날짜만 있으면 YYYY-MM-DD. 시간대 표기가 없으면 UTC${server.utcOffset} 로 간주.
 - 조사 결과에 없는 내용은 추가하지 마세요. 시작일을 모르는 항목은 제외하세요.
+- 이벤트가 주는 뽑기 재화의 양이 조사 결과에 적혀 있으면 rewards에 재화 이름과 총량을 적으세요(없으면 빈 배열).
 - sources에는 해당 일정의 근거 URL을 넣으세요. 아래 참고 출처 목록의 URL을 사용해도 됩니다.
 
 [조사 결과]
@@ -101,6 +107,7 @@ ${game.futuresight ? `  · 단, 다른 서버(${game.futuresight})의 선행 일
 - 픽업의 characters에는 대상 캐릭터의 **한국 서버 공식 이름**만 넣으세요. 자료가 영어·일본어이거나 애칭(예: 클디젤)이어도 한국어 정식 이름으로 바꾸고, 배너 이름(「…」)은 넣지 마세요. 제목도 한국어로 쓰세요.
 - **픽업(가챠 배너) 일정이 가장 중요합니다.** 픽업 대상 캐릭터 이름과 기간을 최대한 정확히 적으세요.
 - 주년·반주년·페스·대형 콜라보 같은 큰 이벤트는 isMajor=true.
+- 이벤트·정기 콘텐츠가 뽑기 재화(원석·성옥·폴리크롬·청휘석·쥬얼·합성옥·성음 등)를 주고 자료에 그 양이 적혀 있으면 rewards에 재화 이름과 총량을 적으세요. 자료에 없는 숫자는 지어내지 말고 빈 배열로 두세요.
 - 연도가 생략된 날짜(예: 11월 5일)는 오늘 날짜와 기사 날짜를 기준으로 가장 가까운 연도로 해석하세요.
 - 30일 이상 지난 일정은 제외하세요.
 - type: banner=픽업/가챠, event=게임 내 이벤트, update=버전 업데이트, maintenance=점검, livestream=방송, other

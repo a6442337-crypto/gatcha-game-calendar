@@ -29,6 +29,7 @@
       <label class="toggle" title="일본·중국 서버 선행 일정으로 예상한 한국 서버 일정"><input type="checkbox" id="showLikely"> 미래시·예상 일정</label>
       <label class="toggle"><input type="checkbox" id="hideEnded"> 종료 숨김</label>
       <label class="toggle"><input type="checkbox" id="showOthers"> 픽업 외 일정</label>
+      <label class="toggle" title="원석·성옥·청휘석 같은 뽑기 재화를 주는 정기 콘텐츠와 이벤트"><input type="checkbox" id="showRewards"> 💎 재화 이벤트</label>
     </div>
   </section>
   <section class="chips-row" aria-label="게임 선택"><div class="chips" id="gameChips"></div></section>
@@ -43,6 +44,7 @@
       <section class="panel"><h2>🔥 곧 종료되는 픽업 <small>3일 이내</small></h2><ul id="endingSoon" class="mini"></ul></section>
       <section class="panel"><h2>⏳ 곧 시작하는 픽업 <small>14일 이내</small></h2><ul id="startingSoon" class="mini"></ul></section>
       <section class="panel major-box"><h2>🎉 큰 이벤트 <small>주년·페스·콜라보</small></h2><ul id="majorList" class="mini"></ul></section>
+      <section class="panel reward-box"><h2>💎 재화 주는 일정 <small>진행 중·14일 이내</small></h2><p id="rewardSum" class="meta"></p><ul id="rewardList" class="mini"></ul></section>
       <section class="panel"><h2>📢 업데이트·이벤트 <small>14일 이내</small></h2><ul id="others" class="mini"></ul></section>
     </aside>
   </main>
@@ -63,6 +65,7 @@
       <div id="dFaces"></div>
       <h3 id="dTitle"></h3>
       <p id="dWhen" class="when"></p>
+      <p id="dReward" class="reward-line" hidden></p>
       <div class="cert">
         <div class="cert-top"><b id="dTier"></b><span id="dScore"></span></div>
         <div class="cert-bar"><i id="dBar"></i></div>

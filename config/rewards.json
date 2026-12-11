@@ -1,0 +1,75 @@
+{
+  "_comment": "뽑기 재화를 주는 일정 고르기. perPull: 뽑기 1회 값(기본 재화 기준). currencies: 재화 이름 → 기본 재화로 친 값(뽑기권은 perPull과 같게). minPulls: 한정 이벤트는 AI가 읽은 재화가 이 뽑기 수 이상일 때만 표시. rules: 정기 콘텐츠. match = 일정 제목에 들어 있으면 이 콘텐츠로 봄(띄어쓰기 무시). amount = 한 회차 최대 재화량(확인한 출처가 있을 때만, 모르면 null). cycle.monthlyDay = 매월 그날 초기화되는 콘텐츠는 수집이 놓쳐도 일정을 만들어 넣음(resetTime은 서버 시간). source = 재화량·주기를 확인한 출처.",
+  "games": {
+    "genshin": {
+      "currency": "원석", "perPull": 160,
+      "currencies": { "원석": 1, "뒤얽힌 인연": 160, "만남의 인연": 160 },
+      "rules": [
+        { "id": "abyss", "name": "나선 비경", "match": ["나선비경", "나선 비경"], "amount": 800, "cycle": { "monthlyDay": 16, "resetTime": "04:00" }, "source": "https://bittopup.com/ko/article/Spiral-Abyss-vs-Theater-Which-Gives-800-Primogems-Easier" },
+        { "id": "theater", "name": "환상극", "match": ["환상극", "환상 극", "상상극장", "환상극장"], "amount": 800, "amountNote": "가장 어려운 난이도까지 하면 더 받을 수 있음", "cycle": { "monthlyDay": 1, "resetTime": "04:00" }, "source": "https://bittopup.com/ko/article/Spiral-Abyss-vs-Theater-Which-Gives-800-Primogems-Easier" },
+        { "id": "stygian", "name": "유경위전", "match": ["유경위전", "연월"], "amount": null }
+      ]
+    },
+    "starrail": {
+      "currency": "성옥", "perPull": 160,
+      "currencies": { "성옥": 1 },
+      "rules": [
+        { "id": "moc", "name": "혼돈의 기억", "match": ["혼돈의기억"], "amount": 800, "source": "https://www.icy-veins.com/honkai-star-rail/memory-of-chaos" },
+        { "id": "pf", "name": "허구 이야기", "match": ["허구이야기"], "amount": null },
+        { "id": "as", "name": "종말의 환영", "match": ["종말의환영"], "amount": null },
+        { "id": "aa", "name": "이상 중재", "match": ["이상중재"], "amount": null }
+      ]
+    },
+    "zzz": {
+      "currency": "폴리크롬", "perPull": 160,
+      "currencies": { "폴리크롬": 1 },
+      "rules": [
+        { "id": "shiyu", "name": "시유 방위전", "match": ["시유방위전"], "amount": null }
+      ]
+    },
+    "bluearchive": {
+      "currency": "청휘석", "perPull": 120,
+      "currencies": { "청휘석": 1 },
+      "rules": [
+        { "id": "raid", "name": "총력전", "match": ["총력전"], "amount": null, "amountNote": "순위에 따라 다름" },
+        { "id": "eraid", "name": "대결전", "match": ["대결전"], "amount": null, "amountNote": "순위에 따라 다름" },
+        { "id": "mraid", "name": "제약해제결전", "match": ["제약해제결전"], "amount": null }
+      ]
+    },
+    "nikke": {
+      "currency": "쥬얼", "perPull": 300,
+      "currencies": { "쥬얼": 1 },
+      "rules": [
+        { "id": "solo", "name": "솔로 레이드", "match": ["솔로레이드"], "amount": null },
+        { "id": "union", "name": "유니온 레이드", "match": ["유니온레이드"], "amount": null }
+      ]
+    },
+    "umamusume": {
+      "currency": "쥬얼", "perPull": 150,
+      "currencies": { "쥬얼": 1 },
+      "rules": [
+        { "id": "cm", "name": "챔피언스 미팅", "match": ["챔피언스미팅"], "amount": null },
+        { "id": "loh", "name": "리그 오브 히어로즈", "match": ["리그오브히어로즈"], "amount": null }
+      ]
+    },
+    "wuwa": {
+      "currency": "성음", "perPull": 160,
+      "currencies": { "성음": 1 },
+      "rules": [
+        { "id": "toa", "name": "역경의 탑", "match": ["역경의탑"], "amount": null }
+      ]
+    },
+    "arknights": {
+      "currency": "합성옥", "perPull": 600,
+      "currencies": { "합성옥": 1, "오리지늄": 180, "헤드헌팅 허가증": 600 },
+      "rules": [
+        { "id": "cc", "name": "위기협약", "match": ["위기협약"], "amount": null }
+      ]
+    },
+    "limbus": {
+      "currency": "광기", "perPull": 130,
+      "currencies": { "광기": 1 },
+      "rules": []
+    }
+  }
+}

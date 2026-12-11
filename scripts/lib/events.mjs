@@ -114,9 +114,19 @@ export function normalize(raw, game, server, now = new Date()) {
       ...(type === 'banner' && Array.isArray(raw.characters) && raw.characters.length
         ? { characters: [...new Set(raw.characters.map((c) => String(c || '').trim().slice(0, 40)).filter(Boolean))].slice(0, 12) }
         : {}),
+      ...(type !== 'banner' && cleanRewards(raw.rewards).length ? { rewards: cleanRewards(raw.rewards) } : {}),
       ...(raw.community ? { community: raw.community } : {}),
     },
   };
+}
+
+/** AI가 적은 이벤트 보상 재화 정리: [{currency, amount}] (숫자가 있는 것만, 최대 6개) */
+export function cleanRewards(list) {
+  if (!Array.isArray(list)) return [];
+  return list
+    .map((r) => ({ currency: String(r?.currency || '').trim().slice(0, 30), amount: Math.round(Number(String(r?.amount ?? '').replace(/[,\s]/g, ''))) }))
+    .filter((r) => r.currency && Number.isFinite(r.amount) && r.amount > 0 && r.amount < 1e6)
+    .slice(0, 6);
 }
 
 export function makeId(ev) {
@@ -553,6 +563,7 @@ export function mergeEvents(existing, incoming, nowIso = new Date().toISOString(
     if (STATUS_RANK[ev.status] > STATUS_RANK[found.status]) { found.status = ev.status; found.basis = ev.basis; }
     found.major = Boolean(found.major || ev.major);
     if (ev.community) found.community = ev.community;
+    if (ev.rewards?.length && (better || !found.rewards?.length)) found.rewards = ev.rewards;
   }
   return { events: list, stats };
 }
@@ -645,6 +656,7 @@ export function consolidate(events, dict) {
     win.major = Boolean(win.major || lose.major);
     win.rerun = Boolean(win.rerun); // 신규+복각 동시 픽업을 합칠 때 복각 표시가 신규 캐릭터로 번지지 않게 대표 쪽 값 유지
     if (win.community || lose.community) win.community = mergeCommunity(win.community, lose.community);
+    if (!win.rewards?.length && lose.rewards?.length) win.rewards = lose.rewards;
     kept[kept.indexOf(k)] = win;
   }
   return kept.sort((a, b) => a.start.localeCompare(b.start));
