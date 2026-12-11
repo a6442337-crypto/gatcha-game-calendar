@@ -5,6 +5,18 @@
   const DAY = 86400000;
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  // 캐릭터 얼굴 아이콘 (없거나 못 불러오면 그냥 숨김)
+  const faceRow = (e, cls = 'faces') => {
+    if (!e.faces?.length) return null;
+    const box = el('span', cls);
+    for (const f of e.faces) {
+      const img = el('img');
+      img.src = f.src; img.alt = f.name; img.title = f.name; img.loading = 'lazy'; img.decoding = 'async';
+      img.onerror = () => img.remove();
+      box.append(img);
+    }
+    return box;
+  };
   const kstWall = (iso) => new Date(new Date(iso).getTime() + 9 * 3600000).toISOString();
   const kstDate = (iso) => kstWall(iso).slice(0, 10);
   const kstMidnight = (t) => { const d = new Date(t + 9 * 3600000); d.setUTCHours(0, 0, 0, 0); return d.getTime() - 9 * 3600000; };
@@ -178,6 +190,8 @@
         const k = el('span', `kind ${e.rerun ? 'rerun' : e.type === 'banner' ? 'new' : 'etc'}`, kindLabel(e));
         const t = el('span', 'bt', `${e.major ? '★ ' : ''}${e.title}`);
         // 짧은 막대는 캐릭터 이름이 먼저 보이도록 부가 표시를 줄임
+        const fr = faceRow(e, 'faces sm');
+        if (fr) bar.append(fr);
         if (wPct > 7) bar.append(k);
         bar.append(t);
         if (e.tier !== 'confirmed' && wPct > 9) bar.append(el('span', `tierchip ${e.tier}`, TIER_LABEL[e.tier]));
@@ -224,7 +238,11 @@
     if (e.tier !== 'confirmed') top.append(el('span', `tierchip ${e.tier}`, `${TIER_LABEL[e.tier]} ${e.score ?? ''}`));
     const dd = dday(e);
     top.append(el('span', `dd ${dd.cls}`, dd.text));
-    c.append(top, el('div', 'card-title', `${e.major ? '★ ' : ''}${e.title}`), el('div', 'card-when', when(e)));
+    const head = el('div', 'card-head');
+    const fr = faceRow(e, 'faces md');
+    if (fr) head.append(fr);
+    head.append(el('div', 'card-title', `${e.major ? '★ ' : ''}${e.title}`));
+    c.append(top, head, el('div', 'card-when', when(e)));
     c.onclick = () => openEvent(e);
     return c;
   }
@@ -241,6 +259,14 @@
         height: 'auto', dayMaxEvents: isMobile ? 3 : 7, displayEventTime: false, eventDisplay: 'block',
         eventOrder: '-majorRank,typeRank,start,title',
         eventClick: (info) => { info.jsEvent.preventDefault(); openEvent(info.event.extendedProps.raw); },
+        eventContent: (arg) => {
+          const fr = faceRow(arg.event.extendedProps.raw, 'faces xs');
+          const t = el('span', 'fc-ttl', arg.event.title);
+          const box = el('div', 'fc-face-row');
+          if (fr) box.append(fr);
+          box.append(t);
+          return { domNodes: [box] };
+        },
         eventDidMount: (info) => { const e = info.event.extendedProps.raw; info.el.title = `${gameName(e)} · ${e.title}\n${when(e)}`; },
       });
       calendar.render();
@@ -307,6 +333,17 @@
     $('dGame').style.background = games[e.game]?.color || '#888';
     $('dType').textContent = `${e.major ? '★ ' : ''}${kindLabel(e)}`;
     $('dTitle').textContent = e.title;
+    const df = $('dFaces');
+    if (df) {
+      df.replaceChildren();
+      for (const f of e.faces || []) {
+        const fig = el('figure', 'face-fig');
+        const img = el('img'); img.src = f.src; img.alt = f.name; img.loading = 'lazy';
+        img.onerror = () => fig.remove();
+        fig.append(img, el('figcaption', '', f.name));
+        df.append(fig);
+      }
+    }
     $('dWhen').textContent = `${when(e)} (한국 시간) · ${dday(e).text}`;
     $('dTier').textContent = TIER_LABEL[e.tier] || e.tier;
     $('dTier').className = `tier-name ${e.tier}`;

@@ -12,6 +12,7 @@ const data = await readJson('data/events.json', { events: [] });
 const overrides = await readJson('data/overrides.json', {});
 const aliases = await readJson('config/aliases.json', {});
 const lastRun = await readJson('data/logs/last-run.json', null);
+const faceIndex = await readJson('data/faces/index.json', {}); // 캐릭터 얼굴 아이콘 (scripts/faces.mjs)
 const { trustedDomains = [] } = await readJson('config/games.json', {});
 const withOverrides = applyOverrides(data.events || [], overrides);
 const dict = buildDict(withOverrides, aliases); // 캐릭터 사전 (별칭 + AI가 뽑은 캐릭터 이름)
@@ -39,6 +40,20 @@ const events = scored.filter((e) => !['datamine', 'rumor'].includes(e.basis) && 
   return names.length === 2 ? covered < 2 : covered / names.length <= 0.5;
 });
 
+// 픽업에 캐릭터 얼굴 아이콘 붙이기 (캐릭터 사전 키로 찾고, 의상 키는 기본 이름 아이콘으로 대신)
+for (const e of events) {
+  if (e.type !== 'banner') continue;
+  const idx = faceIndex[e.game];
+  const p = bannerProfile(e, dict);
+  if (!idx || !p.known) continue;
+  const faces = [];
+  for (const k of p.chars) {
+    const f = idx[k] || idx[k.split(':')[0]];
+    if (f && !faces.some((x) => x.src === `faces/${f.file}`)) faces.push({ src: `faces/${f.file}`, name: f.name });
+  }
+  if (faces.length) e.faces = faces.slice(0, 4);
+}
+
 const gameMap = Object.fromEntries(games.map((g) => [g.id, g]));
 const serverMap = {};
 for (const g of games) for (const s of g.servers) serverMap[`${g.id}:${s.id}`] = s.name;
@@ -46,6 +61,7 @@ for (const g of games) for (const s of g.servers) serverMap[`${g.id}:${s.id}`] =
 await rm(path('_site/'), { recursive: true, force: true });
 await cp(path('site/'), path('_site/'), { recursive: true });
 await mkdir(path('_site/ics/'), { recursive: true });
+await cp(path('data/faces/'), path('_site/faces/'), { recursive: true, filter: (src) => !src.endsWith('index.json') }).catch(() => {});
 
 const publicGames = games.filter((g) => g.enabled !== false).map(({ id, name, color, servers }) => ({ id, name, color, servers: servers.map(({ id, name }) => ({ id, name })) }));
 await writeFile(

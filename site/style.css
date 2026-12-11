@@ -177,3 +177,21 @@ dialog::backdrop { background: rgba(0,0,0,.45); }
   .tabs button { flex: 1; padding: 7px 6px; }
   .cards { grid-template-columns: 1fr; }
 }
+
+/* 캐릭터 얼굴 아이콘 */
+.faces { display: inline-flex; flex: none; align-items: center; }
+.faces img { border-radius: 50%; object-fit: cover; background: var(--panel); border: 2px solid var(--panel); box-sizing: border-box; }
+.faces img + img { margin-left: -6px; }
+.faces.xs img { width: 16px; height: 16px; border-width: 1px; }
+.faces.xs img + img { margin-left: -4px; }
+.faces.sm img { width: 20px; height: 20px; border-width: 1px; }
+.faces.md img { width: 40px; height: 40px; }
+.faces.md img + img { margin-left: -10px; }
+#dFaces { display: flex; flex-wrap: wrap; gap: 8px 12px; margin: 8px 0 4px; }
+#dFaces:empty { display: none; }
+.face-fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; color: var(--muted); }
+.face-fig img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: var(--panel); border: 2px solid var(--line); }
+.tl-bar .faces { margin-right: 4px; }
+.card-head { display: flex; align-items: center; gap: 10px; }
+.fc-face-row { display: flex; align-items: center; gap: 3px; overflow: hidden; }
+.fc-face-row .fc-ttl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
