@@ -56,8 +56,10 @@ let events = scored.filter((e) => !['datamine', 'rumor'].includes(e.basis) && e.
     const peers = events.filter((b) => b !== e && b.type === 'banner' && b.game === e.game && near(e, b));
     if (e.type !== 'banner') { if (!e.major && peers.some((b) => covers(e, b))) drop.add(e); continue; } // 큰 이벤트는 그대로
     const p = bannerProfile(e, dict);
-    if (p.known) continue;
-    const known = peers.filter((b) => bannerProfile(b, dict).known);
+    // 사전에 없어도 얼굴 아이콘 목록에 같은 이름이 있으면 실제 캐릭터 (예: 명조 '구원')
+    const real = (x, q) => q.known || [...q.chars].some((k) => faceIndex[x.game]?.[k] || faceIndex[x.game]?.[k.split(':')[0]]);
+    if (real(e, p)) continue;
+    const known = peers.filter((b) => real(b, bannerProfile(b, dict)));
     const vague = p.chars.size === 0 || (p.chars.size <= 1 && /캐릭터/.test(e.title));
     if (known.some((b) => covers(e, b)) || (vague && known.length)) drop.add(e);
   }
