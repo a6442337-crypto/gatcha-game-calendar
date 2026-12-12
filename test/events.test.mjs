@@ -265,3 +265,10 @@ test('이벤트 중복: 게임 이름·표기만 다른 같은 이벤트는 하�
   assert.equal(count('nikke'), 2);
   assert.equal(count('genshin'), 1);
 });
+
+test('이벤트 낱말: 조사를 떼고 비교 (콜라보 이벤트 두 표기)', async () => {
+  const { eventTokens } = await import('../scripts/lib/events.mjs');
+  assert.deepEqual([...eventTokens('마법과 우정 콜라보레이션 이벤트')], ['마법', '우정', '콜라보']);
+  assert.ok(eventTokens('명일방주 X 마이 리틀 포니 콜라보 이벤트 우정은 마법').has('우정'));
+  assert.ok(eventTokens('아이 캐릭터').has('아이')); // 두 글자 낱말은 그대로
+});

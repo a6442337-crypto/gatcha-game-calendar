@@ -291,6 +291,7 @@ export function eventTokens(title) {
   for (let w of words) {
     if (EV_GAME_WORDS.has(w) || EV_STOP.has(w)) continue;
     if (/^\d{4}$/.test(w) || /^\d+$/.test(w)) continue; // 연도·단순 숫자
+    if (w.length >= 3 && /[은는을를의과와]$/.test(w) && /^[가-힣]+$/.test(w)) w = w.slice(0, -1); // 조사 떼기 (우정은 → 우정)
     for (const [re, to] of EV_SYN) if (re.test(w)) w = to;
     if (EV_STOP.has(w)) continue;
     out.add(w);

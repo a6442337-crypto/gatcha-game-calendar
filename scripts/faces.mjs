@@ -39,8 +39,8 @@ const need = {};
 for (const e of events) {
   if (e.type !== 'banner') continue;
   const p = bannerProfile(e, dict);
-  if (!p.known) continue;
-  for (const k of p.chars) if (!index[e.game]?.[k] && !recentlyMissed(e.game, k)) (need[e.game] ||= new Set()).add(k);
+  // 사전에 없는 이름(옛 일정 등)은 아이콘 목록에 이름이 정확히 같을 때만 받음
+  for (const k of p.chars) if (!index[e.game]?.[k] && !recentlyMissed(e.game, k)) (need[e.game] ||= new Map()).set(k, need[e.game]?.get(k) || p.known);
 }
 
 const log = { saved: 0, missing: {}, errors: [] };
@@ -65,8 +65,10 @@ for (const [game, keys] of Object.entries(need)) {
       log.errors.push(`${game} 목록: ${err.message}`);
     }
   }
-  const found = matchFaces([...keys], catalog, d);
-  for (const key of keys) {
+  const found = matchFaces([...keys.keys()].filter((k) => keys.get(k)), catalog, d);
+  const exact = new Map(catalog.filter((c) => c?.name).map((c) => [charKey(c.name), c]));
+  for (const [k, known] of keys) if (!known) { const c = exact.get(k) || exact.get(k.split(':')[0]); if (c && (c.url || c.urls?.length)) found[k] = c; }
+  for (const key of keys.keys()) {
     const hit = found[key];
     if (!hit) { (log.missing[game] ||= []).push(key); (missing[game] ||= {})[key] = new Date().toISOString(); continue; }
     if (budget <= 0) break;
