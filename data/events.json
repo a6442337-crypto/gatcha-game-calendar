@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:16:23.977Z",
+  "updatedAt": "2026-12-13T09:21:38.192Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -2515,8 +2515,8 @@
         }
       ],
       "firstSeen": "2026-10-31T13:31:58.842Z",
-      "lastSeen": "2026-12-08T07:07:17.793Z",
-      "seenCount": 41,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 42,
       "history": [
         {
           "at": "2026-11-03T01:23:19.673Z",
@@ -4055,15 +4055,16 @@
         }
       ],
       "firstSeen": "2026-11-03T02:55:38.900Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 59,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 60,
       "history": [],
       "aka": [
         "에이언즈★아하 캐릭터 워프 「뭇별을 향한 희롱」",
         "에이언즈★아하 픽업 워프 (「뭇별을 향한 희롱」)",
         "아하 픽업 - 「뭇별을 향한 희롱」",
         "붕괴: 스타레일 - 뭇별을 향한 희롱 에이언즈 아하 픽업",
-        "붕괴: 스타레일 뭇별을 향한 희롱 에이언즈 아하 픽업"
+        "붕괴: 스타레일 뭇별을 향한 희롱 에이언즈 아하 픽업",
+        "에이언즈★아하 워프"
       ],
       "characters": [
         "에이언즈★아하"
@@ -4119,8 +4120,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 180,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 183,
       "history": [
         {
           "at": "2026-11-30T02:43:14.224Z",
@@ -4129,10 +4130,12 @@
         }
       ],
       "aka": [
-        "아케론 복각 픽업 - 「결집된 명심」",
         "단항·음월 복각 픽업 - 「결집된 명심」",
         "경원 복각 픽업 - 「결집된 명심」",
-        "붕괴: 스타레일 - 결집된 명심 아케론, 단항·음월, 경원 복각 픽업"
+        "붕괴: 스타레일 - 결집된 명심 아케론, 단항·음월, 경원 복각 픽업",
+        "아케론 복각 워프",
+        "단항•음월 복각 워프",
+        "경원 복각 워프"
       ],
       "characters": [
         "아케론"
@@ -7233,8 +7236,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-12T02:31:10.612Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8218,12 +8221,13 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 23,
       "history": [],
       "aka": [
         "커널 헤드헌팅 - 안젤리나",
-        "커널 헤드헌팅 (안젤리나)"
+        "커널 헤드헌팅 (안젤리나)",
+        "커널 헤드헌팅 (안젤리나, 미즈키)"
       ],
       "characters": [
         "안젤리나",
@@ -8455,8 +8459,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 41,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 42,
       "history": [
         {
           "at": "2026-11-28T17:35:18.574Z",
@@ -8519,8 +8523,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 44,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 45,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8549,12 +8553,12 @@
         }
       ],
       "aka": [
-        "「밤을 태워 이룬 낮」 태양을 가져온 자 독점 채널 변조",
         "선브링어 독점 채널 「밤을 태워 이룬 낮」",
         "밤을 태워 이룬 낮 - 태양을 가져온 자",
         "태양을 가져온 자 픽업 (밤을 태워 이룬 낮)",
         "젠레스 존 제로 「밤을 태워 이룬 낮」 태양을 가져온 자 픽업",
-        "태양을 가져온 자 픽업"
+        "태양을 가져온 자 픽업",
+        "태양을 가져온 자 독점 채널 「밤을 태워 이룬 낮」"
       ],
       "characters": [
         "태양을 가져온 자"
@@ -8587,11 +8591,15 @@
         {
           "title": "뉴스탭 3.4 업데이트 기사",
           "url": "https://www.newstap.co.kr/news/articleView.html?idxno=338300"
+        },
+        {
+          "title": "젠레스 존 제로 픽업 일정 | 픽업지지",
+          "url": "https://pickupgg.com/game/zzz"
         }
       ],
       "firstSeen": "2026-11-25T07:54:27.191Z",
-      "lastSeen": "2026-11-26T03:34:39.425Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -8763,15 +8771,11 @@
         {
           "title": "승리의 여신: 니케, 12월 '겨울' 이벤트가 다가온다",
           "url": "https://www.thisisgame.com/articles/433511"
-        },
-        {
-          "title": "[니케] 12월 3일 업데이트 — 11~18시 점검, 겨울 이벤트·브래디 12월 24일까지·키리 12월 10일부터",
-          "url": "https://raoncommu.com/board/nikke/852"
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-12T02:31:10.612Z",
-      "seenCount": 11,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 12,
       "history": []
     },
     {
@@ -8813,11 +8817,15 @@
         {
           "title": "우마무스메 4.5주년 12월 3일 시작, 비블로스 픽업과 무료 뽑기 일정",
           "url": "https://kdicall.tistory.com/616"
+        },
+        {
+          "title": "우마무스메 프리티 더비, 4.5주년 캠페인 시작",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWVDg1bDlqUHM4ZUdrcVhlTE51UTc0TjRLaDB6RWZfTDNjX2xUZ25jb2xaXzdoMUlyTjd0VnRHVjJiME9aUVF5WDk0S2doQ21IUHBGWVFQZHdFVS1vZ2F6QTV5UjNldkpNVEE?oc=5"
         }
       ],
       "firstSeen": "2026-12-03T21:00:01.818Z",
-      "lastSeen": "2026-12-12T11:08:17.310Z",
-      "seenCount": 13,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 14,
       "history": [],
       "rewards": [
         {
@@ -9230,8 +9238,8 @@
       "game": "nikke",
       "server": "kr",
       "type": "banner",
-      "title": "브래디 픽업 - 「브래디 : 산타 슈톨렌」",
-      "description": "승리의 여신: 니케 겨울 신규 SSR 캐릭터 브래디(산타 슈톨렌) 특수 모집 진행.",
+      "title": "Pick Up 모집 - 브래디 : 산타 슈톨렌",
+      "description": "SSR 니케 브래디 : 산타 슈톨렌의 기간 한정 Pick Up 모집 이벤트가 진행됩니다.",
       "start": "2026-12-03T09:00:00.000Z",
       "end": "2026-12-23T19:59:00.000Z",
       "allDay": false,
@@ -9275,8 +9283,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 29,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 30,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9285,7 +9293,7 @@
         }
       ],
       "characters": [
-        "브래디(산타 슈톨렌)"
+        "브래디 : 산타 슈톨렌"
       ],
       "aka": [
         "브래디 픽업 모집",
@@ -9859,8 +9867,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 34,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -9880,6 +9888,9 @@
       ],
       "characters": [
         "코코로"
+      ],
+      "aka": [
+        "코코로·코토네 픽업"
       ]
     },
     {
@@ -10065,8 +10076,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 25,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10079,7 +10090,8 @@
       ],
       "aka": [
         "키리 픽업 모집",
-        "키리 : 블라인드 루돌프 픽업 모집"
+        "키리 : 블라인드 루돌프 픽업 모집",
+        "Pick Up 모집 - 키리 : 블라인드 루돌프"
       ]
     },
     {
@@ -10087,7 +10099,7 @@
       "game": "limbus",
       "server": "kr",
       "type": "banner",
-      "title": "흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘 픽업",
+      "title": "흑수 - 사 필두 뫼르소 및 오혈읍루 이스마엘 특정 추출",
       "description": "3성 흑수 - 사 필두 뫼르소, 3성 취수야객 싱클레어와 E.G.O 오혈읍루 이스마엘 등 신규 인격 및 E.G.O 특정 추출이 진행됩니다.",
       "start": "2026-12-10T03:00:00.000Z",
       "end": "2026-12-24T01:00:00.000Z",
@@ -10108,8 +10120,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 13,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 14,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -10148,13 +10160,14 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 8,
       "history": [],
       "aka": [
         "파우스트 특정 추출 픽업",
         "특정 추출: 파우스트",
-        "특정 추출 파우스트 픽업"
+        "특정 추출 파우스트 픽업",
+        "파우스트 특정 추출"
       ],
       "characters": [
         "파우스트"
@@ -10182,13 +10195,14 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 8,
       "history": [],
       "aka": [
         "홍루 특정 추출 픽업",
         "특정 추출: 홍원",
-        "특정 추출 홍원 픽업"
+        "특정 추출 홍원 픽업",
+        "홍원 특정 추출"
       ],
       "characters": [
         "홍루"
@@ -10226,7 +10240,7 @@
       "server": "kr",
       "type": "event",
       "title": "[위기 협약 시즌 #5] '적묵 작전' 훈장 획득 인증 이벤트",
-      "description": "위기 협약 시즌 #5 적묵 작전 이벤트가 시작되며 훈장 획득 인증 이벤트가 함께 진행됩니다.",
+      "description": "위기 협약 시즌 #5 적묵 작전 이벤트가 진행됩니다.",
       "start": "2026-12-10T07:00:00.000Z",
       "end": "2026-12-24T14:59:00.000Z",
       "allDay": false,
@@ -10254,8 +10268,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 15,
       "history": [
         {
           "at": "2026-12-10T09:40:23.265Z",
@@ -10310,7 +10324,7 @@
       "server": "kr",
       "type": "banner",
       "title": "특선 헤드헌팅 연합 작전",
-      "description": "지정된 6성 및 5성 오퍼레이터만 채용할 수 있는 특선 헤드헌팅 연합 작전이 개방됩니다.",
+      "description": "6성 오퍼레이터 르무엔, 불피스폴리아, 내스티, 님프만 획득 가능한 연합 작전 헤드헌팅입니다.",
       "start": "2026-12-10T07:00:00.000Z",
       "end": "2026-12-23T18:59:00.000Z",
       "allDay": false,
@@ -10327,27 +10341,30 @@
         {
           "title": "[공식 공지 · 작성 2026-12-08 12:07 KST] 위기 협약 시즌 #5 [적묵 작전] / '연합작전' 이벤트 헤드헌팅 / '물자 비축' 기간 한정 상시 개방 / 컬렉션 기간 한정 재판매 / 패키지 기간 한정 판매",
           "url": "https://cafe.naver.com/arknightskor/1251079"
+        },
+        {
+          "title": "[공식 공지] [명일방주 X 마이 리틀 포니] CROSSOVER 시리즈 - 지식과 마법(린)",
+          "url": "https://cafe.naver.com/arknightskor/1251229"
+        },
+        {
+          "title": "[공식 공지] [명일방주 X 마이 리틀 포니] CROSSOVER 시리즈 - 친절과 강인함(블레미샤인)",
+          "url": "https://cafe.naver.com/arknightskor/1251226"
         }
       ],
       "firstSeen": "2026-12-09T05:48:25.013Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 10,
       "history": [],
       "characters": [
         "르무엔",
         "불피스폴리아",
         "내스티",
-        "님프",
-        "베토치키",
-        "리프레사",
-        "아르모니",
-        "파이어휘슬",
-        "키치세이",
-        "팽 더 파이어 샤픈드"
+        "님프"
       ],
       "aka": [
         "연합작전 헤드헌팅",
-        "특선 헤드헌팅 '연합 작전'"
+        "특선 헤드헌팅 '연합 작전'",
+        "특선 헤드헌팅 [연합 작전] (르무엔, 불피스폴리아, 내스티, 님프)"
       ]
     },
     {
@@ -10474,8 +10491,8 @@
         }
       ],
       "community": {
-        "posts": 14,
-        "authors": 13,
+        "posts": 17,
+        "authors": 14,
         "recommended": 2,
         "reliable": 0,
         "sites": [
@@ -10483,23 +10500,23 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 14,
-            "authors": 13
+            "posts": 17,
+            "authors": 14
           }
         },
-        "at": "2026-12-11T10:54:54.381Z"
+        "at": "2026-12-13T09:06:54.965Z"
       },
       "firstSeen": "2026-11-18T18:06:42.836Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 47,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 48,
       "history": [],
       "aka": [
-        "스틸 인 러브 픽업 가챠",
         "진홍빛 염원의 서의 스틸 인 러브 픽업",
         "스테이 골드 및 어드마이어 그루브 서포트 카드 픽업",
         "스테이 골드 & 어드마이어 그루브 서포트 카드 픽업",
         "4.5th Anniv. 프리미엄 프리티 더비 픽업 (스틸 인 러브)",
-        "4.5th Anniv. 서포트 카드 픽업 (스테이 골드 & 어드마이어 그루브)"
+        "4.5th Anniv. 서포트 카드 픽업 (스테이 골드 & 어드마이어 그루브)",
+        "스틸 인 러브 픽업"
       ],
       "characters": [
         "스틸 인 러브"
@@ -10734,11 +10751,15 @@
         {
           "title": "원신 7.2 종말의 서막, 11월 4일 업데이트 - 인벤",
           "url": "https://www.inven.co.kr/webzine/news/?news=322566&site=indie"
+        },
+        {
+          "title": "원신 7.3 업데이트 12월 16일 출시! 아나스타샤·다니카 픽업 일정",
+          "url": "https://blog.naver.com/have_cloud/224507213315"
         }
       ],
       "firstSeen": "2026-11-25T06:22:24.261Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 16,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -10795,11 +10816,15 @@
         {
           "title": "원신 픽업 · 이벤트 · 업데이트 일정 · RE:CAL",
           "url": "https://recal.kr/ko/e/game/genshin"
+        },
+        {
+          "title": "원신 7.3 업데이트 12월 16일 출시! 아나스타샤·다니카 픽업 일정",
+          "url": "https://blog.naver.com/have_cloud/224507213315"
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 61,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 63,
       "history": [
         {
           "at": "2026-12-13T01:13:03.678Z",
@@ -10894,8 +10919,8 @@
       "game": "arknights",
       "server": "kr",
       "type": "maintenance",
-      "title": "버전 업데이트 점검",
-      "description": "시스템 최적화 및 신규 리소스 업데이트 등을 위한 점검 및 애플리케이션 업데이트가 진행됩니다.",
+      "title": "12/17 업데이트 및 점검",
+      "description": "시스템 최적화 및 신규 리소스 업데이트를 위한 점검이 진행됩니다.",
       "start": "2026-12-17T01:00:00.000Z",
       "end": "2026-12-17T07:00:00.000Z",
       "allDay": false,
@@ -10911,8 +10936,8 @@
         }
       ],
       "firstSeen": "2026-12-13T01:13:03.678Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -10920,8 +10945,8 @@
       "game": "arknights",
       "server": "kr",
       "type": "event",
-      "title": "명일방주 X 마이 리틀 포니 콜라보 이벤트 우정은 마법",
-      "description": "명일방주와 마이 리틀 포니의 대형 콜라보레이션 이벤트 우정은 마법이 개방됩니다.",
+      "title": "[명일방주 X 마이 리틀 포니] 콜라보 이벤트 '우정은 마법'",
+      "description": "마이 리틀 포니와의 콜라보 이벤트 우정은 마법 및 콜라보 컬렉션이 개방됩니다.",
       "start": "2026-12-17T07:00:00.000Z",
       "end": null,
       "allDay": false,
@@ -10941,8 +10966,8 @@
         }
       ],
       "firstSeen": "2026-12-11T00:30:15.339Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-12T11:08:17.310Z",
@@ -10977,8 +11002,8 @@
         }
       ],
       "firstSeen": "2026-12-03T11:39:26.224Z",
-      "lastSeen": "2026-12-11T10:54:54.381Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 10,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -10987,8 +11012,8 @@
         }
       ],
       "community": {
-        "posts": 4,
-        "authors": 4,
+        "posts": 8,
+        "authors": 5,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -10996,11 +11021,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 4,
-            "authors": 4
+            "posts": 8,
+            "authors": 5
           }
         },
-        "at": "2026-12-11T10:54:54.381Z"
+        "at": "2026-12-13T09:06:54.965Z"
       },
       "aka": [
         "가을 케이에스 미라클 픽업",
@@ -11058,20 +11083,20 @@
         }
       ],
       "community": {
-        "posts": 10,
-        "authors": 8,
-        "recommended": 0,
+        "posts": 16,
+        "authors": 11,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 10,
-            "authors": 8
+            "posts": 16,
+            "authors": 11
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
+        "at": "2026-12-13T09:06:54.965Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
@@ -11106,8 +11131,8 @@
         }
       ],
       "community": {
-        "posts": 7,
-        "authors": 6,
+        "posts": 6,
+        "authors": 5,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11115,11 +11140,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 7,
-            "authors": 6
+            "posts": 6,
+            "authors": 5
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
+        "at": "2026-12-13T09:06:54.965Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
@@ -11209,8 +11234,8 @@
         "세이아(수영복)"
       ],
       "community": {
-        "posts": 12,
-        "authors": 11,
+        "posts": 11,
+        "authors": 10,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11218,11 +11243,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 12,
-            "authors": 11
+            "posts": 11,
+            "authors": 10
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
+        "at": "2026-12-13T09:06:54.965Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
@@ -11254,8 +11279,8 @@
         "하스미(수영복)"
       ],
       "community": {
-        "posts": 20,
-        "authors": 14,
+        "posts": 16,
+        "authors": 13,
         "recommended": 1,
         "reliable": 0,
         "sites": [
@@ -11263,11 +11288,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 20,
-            "authors": 14
+            "posts": 16,
+            "authors": 13
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
+        "at": "2026-12-13T09:06:54.965Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
@@ -11301,7 +11326,23 @@
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
       "seenCount": 1,
-      "history": []
+      "history": [],
+      "community": {
+        "posts": 6,
+        "authors": 5,
+        "recommended": 2,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 6,
+            "authors": 5
+          }
+        },
+        "at": "2026-12-13T09:06:54.965Z"
+      }
     },
     {
       "id": "11568da0a4da",
@@ -11330,7 +11371,23 @@
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
       "seenCount": 1,
-      "history": []
+      "history": [],
+      "community": {
+        "posts": 16,
+        "authors": 12,
+        "recommended": 2,
+        "reliable": 0,
+        "sites": [
+          "dcinside"
+        ],
+        "by": {
+          "dcinside": {
+            "posts": 16,
+            "authors": 12
+          }
+        },
+        "at": "2026-12-13T09:06:54.965Z"
+      }
     },
     {
       "id": "a602a918e30c",
@@ -11362,8 +11419,95 @@
         }
       ],
       "firstSeen": "2026-11-25T09:51:07.031Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 6,
+      "history": []
+    },
+    {
+      "id": "c2c1175cdd9b",
+      "game": "starrail",
+      "server": "kr",
+      "type": "banner",
+      "title": "엘렌 워프",
+      "description": "신규 캐릭터 엘렌의 이벤트 워프 「심해, 방해 금지」가 진행될 예정입니다.",
+      "start": "2026-12-22T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "붕괴: 스타레일 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/hsr/"
+        }
+      ],
+      "characters": [
+        "엘렌"
+      ],
+      "firstSeen": "2026-12-13T09:06:54.965Z",
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "c2775b759bbe",
+      "game": "starrail",
+      "server": "kr",
+      "type": "banner",
+      "title": "아스트라 야오 워프",
+      "description": "신규 캐릭터 아스트라 야오의 이벤트 워프 「피어나는 찬란한 빛」이 진행될 예정입니다.",
+      "start": "2026-12-22T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "붕괴: 스타레일 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/hsr/"
+        }
+      ],
+      "characters": [
+        "아스트라 야오"
+      ],
+      "firstSeen": "2026-12-13T09:06:54.965Z",
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "2dd64281350b",
+      "game": "starrail",
+      "server": "kr",
+      "type": "banner",
+      "title": "로빈(서머레토) 워프",
+      "description": "이벤트 워프 「서머 앙상블」 로빈·서머레토가 진행될 예정입니다.",
+      "start": "2026-12-22T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "붕괴: 스타레일 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/hsr/"
+        }
+      ],
+      "characters": [
+        "로빈(서머레토)"
+      ],
+      "firstSeen": "2026-12-13T09:06:54.965Z",
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -11448,8 +11592,8 @@
         }
       ],
       "firstSeen": "2026-12-03T11:39:26.224Z",
-      "lastSeen": "2026-12-11T10:54:54.381Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 10,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11556,8 +11700,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 35,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 36,
       "history": [],
       "characters": [
         "카프카"
@@ -11608,8 +11752,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-13T01:13:03.678Z",
-      "seenCount": 26,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 27,
       "history": [],
       "aka": [
         "「고결한 백리향의 맹세」 앨리스 독점 채널 복각 변조",
@@ -11868,25 +12012,28 @@
         "빌리브"
       ],
       "firstSeen": "2026-12-11T00:30:15.339Z",
-      "lastSeen": "2026-12-11T10:54:54.381Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 4,
       "history": [],
       "community": {
-        "posts": 6,
-        "authors": 3,
-        "recommended": 1,
+        "posts": 7,
+        "authors": 4,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 6,
-            "authors": 3
+            "posts": 7,
+            "authors": 4
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
-      }
+        "at": "2026-12-13T09:06:54.965Z"
+      },
+      "aka": [
+        "빌리브 픽업"
+      ]
     },
     {
       "id": "465804215305",
@@ -12015,8 +12162,8 @@
         "히시 아케보노"
       ],
       "firstSeen": "2026-12-11T02:40:19.053Z",
-      "lastSeen": "2026-12-11T10:54:54.381Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-13T09:06:54.965Z",
+      "seenCount": 3,
       "history": [],
       "community": {
         "posts": 4,
@@ -12032,8 +12179,11 @@
             "authors": 4
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
-      }
+        "at": "2026-12-13T09:06:54.965Z"
+      },
+      "aka": [
+        "히시 아케보노(할로윈) 픽업"
+      ]
     },
     {
       "id": "22d60e68628d",
@@ -12058,6 +12208,35 @@
       ],
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "5a09b66dad39",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "banner",
+      "title": "토센 조던(할로윈) 픽업",
+      "description": "할로윈 의상 버전 육성 우마무스메 토센 조던 픽업 가챠가 진행될 예정입니다.",
+      "start": "2027-01-28T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "predicted",
+      "basis": "futuresight",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[우마무스메] 미래시 가이드 - 무소과금(26.12.13)",
+          "url": "https://swallow91.tistory.com/502"
+        }
+      ],
+      "characters": [
+        "토센 조던(할로윈)"
+      ],
+      "firstSeen": "2026-12-13T09:06:54.965Z",
+      "lastSeen": "2026-12-13T09:06:54.965Z",
       "seenCount": 1,
       "history": []
     },

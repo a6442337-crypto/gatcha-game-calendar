@@ -460,6 +460,11 @@
    "name": "단항•음월",
    "source": "StarRailRes"
   },
+  "로빈:서머레토": {
+   "file": "starrail/1309.png",
+   "name": "로빈",
+   "source": "StarRailRes"
+  },
   "블레이드": {
    "file": "starrail/1205.png",
    "name": "블레이드",
@@ -580,6 +585,11 @@
   "타마모크로스": {
    "file": "umamusume/1021.png",
    "name": "타마모 크로스",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "토센조던:할로윈": {
+   "file": "umamusume/1048.png",
+   "name": "토센 조던",
    "source": "GameTora·pretty-derby (이름: umamusumedb)"
   },
   "후사이치판도라": {
@@ -776,7 +786,9 @@
   "starrail": {
    "창해에서": "2026-12-12T05:32:00.776Z",
    "맺은": "2026-12-12T05:32:00.776Z",
-   "진주": "2026-12-12T05:32:00.776Z"
+   "진주": "2026-12-12T05:32:00.776Z",
+   "엘렌": "2026-12-13T09:21:38.510Z",
+   "아스트라야오": "2026-12-13T09:21:38.510Z"
   },
   "endfield": {
    "만물": "2026-12-12T05:32:01.000Z",
