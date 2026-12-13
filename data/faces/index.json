@@ -182,6 +182,11 @@
    "name": "마코토",
    "source": "SchaleDB"
   },
+  "모에:수영복": {
+   "file": "bluearchive/10097.webp",
+   "name": "모에(수영복)",
+   "source": "SchaleDB"
+  },
   "미사키": {
    "file": "bluearchive/10041.webp",
    "name": "미사키",
@@ -235,6 +240,16 @@
   "칸나": {
    "file": "bluearchive/20023.webp",
    "name": "칸나",
+   "source": "SchaleDB"
+  },
+  "하스미:수영복": {
+   "file": "bluearchive/13003.webp",
+   "name": "하스미",
+   "source": "SchaleDB"
+  },
+  "후부키:수영복": {
+   "file": "bluearchive/20037.webp",
+   "name": "후부키(수영복)",
    "source": "SchaleDB"
   },
   "히요리": {
