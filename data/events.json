@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:06:57.274Z",
+  "updatedAt": "2026-12-14T09:45:41.559Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -5655,6 +5655,40 @@
       "history": []
     },
     {
+      "id": "a1b01c368439",
+      "game": "nikke",
+      "server": "kr",
+      "type": "update",
+      "title": "다중 게임 업데이트 (니케 포함)",
+      "description": "니케를 포함한 여러 게임의 동시 업데이트, 새로운 콘텐츠와 시스템 개선 포함",
+      "start": "2026-11-18T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.8,
+      "status": "confirmed",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[게임 업데이트] 승리의 여신: 니케-마블 퓨처파이트-메이플스토리-어둠의전설-우마무스메 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SYm0teUo2d2UwS3ZveG0zMU9GNXFGLTcyemJEUVpTSlF6VmZBYkZEbHRDSlNZbEdlMkEyaHRCZWhuZG9LZVFFZDVkazlXVG54Z2FMa2hpNA?oc=5"
+        },
+        {
+          "title": "'승리의 여신: 니케' 신규 SSR 니케 '스카이' 업데이트 실시 - PNN",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NMU1oVW1lVFB5WWU3T01XSUV1dWNYNERKRkswd01RQlVCMHlFLXpkWFMyU282UU8tUWYxR2c3RXhMUmk5cUpNaGZ4RzczVzUtY2g0TkdBeXBNRnZkUzdwb2tXcEpjNkp2?oc=5"
+        },
+        {
+          "title": "승리의 여신: 니케, 신규 SSR ‘스카이’ 업데이트…한정 코스튬 2종 재판매 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zNU5iTmM3cUhzZ1ZwQlVtTXpDYm1oS0lGZ21hOGVzbzQ5VDJpVGhZSUxQN2gycmNuR3FNVnVxSEZLVXlLTkE5R1FVUHFlWGpkc0FfbGcxMGhpN29BYjVOd283VUsyTjItcEhxYQ?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-06T17:55:10.704Z",
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 2,
+      "history": []
+    },
+    {
       "id": "a4edf3f41f88",
       "game": "bluearchive",
       "server": "kr",
@@ -5730,32 +5764,6 @@
       "firstSeen": "2026-11-24T20:11:08.464Z",
       "lastSeen": "2026-12-05T02:55:06.176Z",
       "seenCount": 3,
-      "history": []
-    },
-    {
-      "id": "a1b01c368439",
-      "game": "nikke",
-      "server": "kr",
-      "type": "update",
-      "title": "다중 게임 업데이트 (니케 포함)",
-      "description": "니케를 포함한 여러 게임의 동시 업데이트, 새로운 콘텐츠와 시스템 개선 포함",
-      "start": "2026-11-18T15:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.8,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[게임 업데이트] 승리의 여신: 니케-마블 퓨처파이트-메이플스토리-어둠의전설-우마무스메 - 브릿지경제",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SYm0teUo2d2UwS3ZveG0zMU9GNXFGLTcyemJEUVpTSlF6VmZBYkZEbHRDSlNZbEdlMkEyaHRCZWhuZG9LZVFFZDVkazlXVG54Z2FMa2hpNA?oc=5"
-        }
-      ],
-      "firstSeen": "2026-12-06T17:55:10.704Z",
-      "lastSeen": "2026-12-06T17:55:10.704Z",
-      "seenCount": 1,
       "history": []
     },
     {
@@ -6129,8 +6137,8 @@
         }
       ],
       "firstSeen": "2026-11-14T01:27:43.409Z",
-      "lastSeen": "2026-12-14T00:58:05.543Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-11-15T16:23:58.252Z",
@@ -8386,8 +8394,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-11T02:40:19.053Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 34,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8428,6 +8436,36 @@
       "firstSeen": "2026-11-25T05:55:42.720Z",
       "lastSeen": "2026-12-11T00:30:15.339Z",
       "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "9b578a80142d",
+      "game": "starrail",
+      "server": "kr",
+      "type": "update",
+      "title": "3.4 버전 업데이트",
+      "description": "3.4 버전 업데이트, 로빈·카프카 합류",
+      "start": "2026-12-01T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.9,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "〈붕괴: 스타레일〉 공식 사이트-4.7 신규 버전 「지금, 뭇별을 ...",
+          "url": "https://hsr.hoyoverse.com/ko-kr/"
+        },
+        {
+          "title": "붕괴: 스타레일 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/hsr/"
+        }
+      ],
+      "firstSeen": "2026-12-14T09:31:18.272Z",
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -10285,8 +10323,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-14T00:58:05.543Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 16,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -10296,7 +10334,8 @@
       ],
       "aka": [
         "뫼르소 / 이스마엘 픽업 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)",
-        "특정 추출: 흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘"
+        "특정 추출: 흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘",
+        "뫼르소·이스마엘 기원"
       ],
       "characters": [
         "뫼르소",
@@ -10325,14 +10364,15 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-14T00:58:05.543Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 10,
       "history": [],
       "aka": [
         "파우스트 특정 추출 픽업",
         "특정 추출: 파우스트",
         "특정 추출 파우스트 픽업",
-        "파우스트 특정 추출"
+        "파우스트 특정 추출",
+        "파우스트 기원"
       ],
       "characters": [
         "파우스트"
@@ -10360,14 +10400,15 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-13T09:06:54.965Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 9,
       "history": [],
       "aka": [
         "홍루 특정 추출 픽업",
         "특정 추출: 홍원",
         "특정 추출 홍원 픽업",
-        "홍원 특정 추출"
+        "홍원 특정 추출",
+        "홍원 기원"
       ],
       "characters": [
         "홍루"
@@ -10854,6 +10895,32 @@
       }
     },
     {
+      "id": "43a680527f95",
+      "game": "arknights",
+      "server": "kr",
+      "type": "event",
+      "title": "커널 헤드헌팅 이벤트",
+      "description": "12월 15일 04:00부터 12월 29일 03:59까지 진행되는 커널 헤드헌팅 이벤트. 지정 오퍼레이터의 채용 확률이 상승합니다.",
+      "start": "2026-12-14T19:00:00.000Z",
+      "end": "2026-12-28T18:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "커널 헤드헌팅 이벤트 안내",
+          "url": "https://cafe.naver.com/arknightskor/1251293"
+        }
+      ],
+      "firstSeen": "2026-12-14T09:31:18.272Z",
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "a31612bfc465",
       "game": "genshin",
       "server": "kr",
@@ -11218,6 +11285,32 @@
       ]
     },
     {
+      "id": "c5502c48be92",
+      "game": "arknights",
+      "server": "kr",
+      "type": "event",
+      "title": "스토리 모음집 '밀림의 화근' 개방",
+      "description": "12월 17일 16:00부터 스토리 모음집 '밀림의 화근'이 개방됩니다.",
+      "start": "2026-12-17T07:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "스토리 모음집 '밀림의 화근' / 이벤트 헤드헌팅 '확정적 혼돈'",
+          "url": "https://cafe.naver.com/arknightskor/1251282"
+        }
+      ],
+      "firstSeen": "2026-12-14T09:31:18.272Z",
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "57e3d9231c6c",
       "game": "genshin",
       "server": "kr",
@@ -11358,7 +11451,7 @@
       "community": {
         "posts": 19,
         "authors": 14,
-        "recommended": 2,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
@@ -11369,7 +11462,7 @@
             "authors": 14
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
@@ -11417,7 +11510,7 @@
             "authors": 5
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-14T00:58:05.543Z",
@@ -11507,8 +11600,8 @@
         "세이아(수영복)"
       ],
       "community": {
-        "posts": 17,
-        "authors": 16,
+        "posts": 15,
+        "authors": 14,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11516,11 +11609,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 17,
-            "authors": 16
+            "posts": 15,
+            "authors": 14
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-14T00:58:05.543Z",
@@ -11552,20 +11645,20 @@
         "하스미(수영복)"
       ],
       "community": {
-        "posts": 16,
-        "authors": 13,
-        "recommended": 5,
+        "posts": 13,
+        "authors": 9,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 16,
-            "authors": 13
+            "posts": 13,
+            "authors": 9
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-14T00:58:05.543Z",
@@ -11601,20 +11694,20 @@
       "seenCount": 2,
       "history": [],
       "community": {
-        "posts": 5,
-        "authors": 4,
-        "recommended": 2,
+        "posts": 4,
+        "authors": 3,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 5,
-            "authors": 4
+            "posts": 4,
+            "authors": 3
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       }
     },
     {
@@ -11646,7 +11739,7 @@
       "seenCount": 2,
       "history": [],
       "community": {
-        "posts": 17,
+        "posts": 18,
         "authors": 15,
         "recommended": 4,
         "reliable": 0,
@@ -11655,11 +11748,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 17,
+            "posts": 18,
             "authors": 15
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       }
     },
     {
@@ -11693,11 +11786,19 @@
         {
           "title": "명조: 워더링 웨이브, 12월 22일 4.0 버전 업데이트 및 신규 챕터 개막",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZ2pzSTJ2RG1FcXJlUGRQdmhLaFp6Z0RiMmFlQVZWd1hBekdpYXRqTnZtdlh6cjVPcTZHOXZsTG00Y2JHeHpxNXJodFdFa2o2cGxTVjZIcVNFNlVoRGtxVExEcTdfcV9NWEpxbDd3dGh3R2dKd3c4T3F4VVA3ZGg2MjJucFNJOWd1RkwzUWJQSDVsOVpydzFTQ21WR2U0RGxxcFBTOWVGQ2t6cVNSQnVVYkRhZThBY09pQlVEREFpbkIza0dXUVVtTVZ0bUR0SzJKLWxqdDlwbGtoVkVLSE5MNXA1M1JDNEhYdEhXRHpNRVRhem14dEFvQjg0SnB4LW83akNTQ2tyX3JzQ1JDUUdsNGViU1l2YnJ0RzdWaHNZSi1VLTNMM1hjellKMlBvOXNPemZES2czOEFMWXd2YzJqQmhldw?oc=5"
+        },
+        {
+          "title": "『명조:워더링 웨이브』공식 홈페이지 - Wuthering Waves",
+          "url": "https://wutheringwaves.kurogames.com/kr/main"
+        },
+        {
+          "title": "명조:워더링 웨이브 : 네이버 게임",
+          "url": "https://game.naver.com/lounge/WutheringWaves/home"
         }
       ],
       "firstSeen": "2026-11-25T09:51:07.031Z",
-      "lastSeen": "2026-12-14T00:58:05.543Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 8,
       "history": []
     },
     {
@@ -11790,6 +11891,36 @@
       "firstSeen": "2026-12-13T09:06:54.965Z",
       "lastSeen": "2026-12-14T00:58:05.543Z",
       "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "1ff85bc250fb",
+      "game": "zzz",
+      "server": "kr",
+      "type": "event",
+      "title": "붕괴: 스타레일 콜라보 적용",
+      "description": "12월 23일부터 붕괴: 스타레일과의 콜라보 콘텐츠가 적용됩니다.",
+      "start": "2026-12-22T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "confirmed",
+      "basis": "community",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "〈젠레스 존 제로〉 공식 홈페이지 - HoYoverse",
+          "url": "https://zenless.hoyoverse.com/ko-kr/main"
+        },
+        {
+          "title": "뉴스 정보 |〈젠레스 존 제로〉 공식 홈페이지 - HoYoverse",
+          "url": "https://zenless.hoyoverse.com/ko-kr/news"
+        }
+      ],
+      "firstSeen": "2026-12-14T09:31:18.272Z",
+      "lastSeen": "2026-12-14T09:31:18.272Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -12339,8 +12470,8 @@
       "seenCount": 4,
       "history": [],
       "community": {
-        "posts": 9,
-        "authors": 5,
+        "posts": 6,
+        "authors": 4,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12348,11 +12479,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 9,
-            "authors": 5
+            "posts": 6,
+            "authors": 4
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       },
       "aka": [
         "빌리브 픽업"
@@ -12569,8 +12700,8 @@
       "seenCount": 1,
       "history": [],
       "community": {
-        "posts": 4,
-        "authors": 3,
+        "posts": 5,
+        "authors": 4,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12578,11 +12709,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 4,
-            "authors": 3
+            "posts": 5,
+            "authors": 4
           }
         },
-        "at": "2026-12-14T00:58:05.543Z"
+        "at": "2026-12-14T09:31:18.272Z"
       }
     },
     {
