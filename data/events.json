@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:52:26.094Z",
+  "updatedAt": "2026-12-15T15:40:57.628Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -9360,6 +9360,32 @@
       "history": []
     },
     {
+      "id": "cd365d74c422",
+      "game": "nikke",
+      "server": "kr",
+      "type": "maintenance",
+      "title": "12월 3일 서버 점검",
+      "description": "12월 3일 오전 11시부터 오후 6시까지 진행되는 서버 점검",
+      "start": "2026-12-03T02:00:00.000Z",
+      "end": "2026-12-03T09:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.8,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "니케 12월 3일 겨울 신캐 브래디 키리 픽업 일정 정리",
+          "url": "https://blog.naver.com/ifeellikewoo/224498608001"
+        }
+      ],
+      "firstSeen": "2026-12-15T15:25:51.219Z",
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "4e20f089dce2",
       "game": "umamusume",
       "server": "kr",
@@ -9483,15 +9509,11 @@
         {
           "title": "'승리의 여신: 니케', 크리스마스 맞이 대규모 업데이트 - 전자신문",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aVEdfSVNoeWRmdlZleTh3Q19vNDF3dTdmV1FHc0dlRFJDOVZsenQtMWlkUHdZUXNBcEppUjlqRlJfYU1sdkMwMy1TVEQ0QQ?oc=5"
-        },
-        {
-          "title": "[니케] 픽업 모집 안내 - 브래디 : 산타 슈톨렌",
-          "url": "https://m.ruliweb.com/news/board/320108/read/2297772"
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9504,7 +9526,8 @@
       ],
       "aka": [
         "브래디 픽업 모집",
-        "브래디(산타 슈톨렌) 픽업 모집"
+        "브래디(산타 슈톨렌) 픽업 모집",
+        "브래디·키리 크리스마스 한정 배너"
       ]
     },
     {
@@ -10388,8 +10411,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 18,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -10401,7 +10424,8 @@
         "뫼르소 / 이스마엘 픽업 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)",
         "특정 추출: 흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘",
         "뫼르소·이스마엘 기원",
-        "뫼르소 & 이스마엘 특정 추출 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)"
+        "뫼르소 & 이스마엘 특정 추출 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)",
+        "뫼르소·싱클레어 신규 인격 특정 추출 배너"
       ],
       "characters": [
         "뫼르소",
@@ -11136,7 +11160,7 @@
       "title": "원신 7.3 버전 전반부 기원 (아나스타샤, 다니카)",
       "description": "7.3 버전 전반부 이벤트 기원으로 신규 5성 번개 원소 양손검 캐릭터 다니카가 등장합니다.",
       "start": "2026-12-15T16:00:00.000Z",
-      "end": null,
+      "end": "2027-01-26T16:00:00.000Z",
       "allDay": true,
       "confidence": 0.9,
       "status": "confirmed",
@@ -11178,8 +11202,8 @@
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 67,
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 68,
       "history": [
         {
           "at": "2026-12-13T01:13:03.678Z",
@@ -11191,7 +11215,8 @@
         "아나스타샤 기원",
         "다니카 기원",
         "아나스타샤 픽업",
-        "다니카 픽업"
+        "다니카 픽업",
+        "아나스타샤·다니카·니콜라인·바르카 기원"
       ],
       "characters": [
         "다니카"
@@ -11231,8 +11256,8 @@
         }
       ],
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11243,11 +11268,38 @@
       "aka": [
         "로시 픽업",
         "로시 복각 픽업 - 「붉은색의 진주」",
-        "로시 복각 픽업"
+        "로시 복각 픽업",
+        "로시 (재구축) 픽업"
       ],
       "characters": [
         "로시"
       ]
+    },
+    {
+      "id": "8b8550d08b2b",
+      "game": "endfield",
+      "server": "kr",
+      "type": "event",
+      "title": "행군 부대의 도착 보고 이벤트",
+      "description": "12월 16일에 진행되는 한정 이벤트로, 특정 보상을 제공합니다.",
+      "start": "2026-12-15T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "명일방주: 엔드필드 픽업·이벤트·업데이트 일정 · RE:CAL",
+          "url": "https://recal.kr/ko/e/game/endfield"
+        }
+      ],
+      "firstSeen": "2026-12-15T15:25:51.219Z",
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 1,
+      "history": []
     },
     {
       "id": "31ddd3de51fd",
@@ -11610,20 +11662,20 @@
         }
       ],
       "community": {
-        "posts": 14,
-        "authors": 11,
-        "recommended": 2,
+        "posts": 18,
+        "authors": 14,
+        "recommended": 6,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 14,
-            "authors": 11
+            "posts": 18,
+            "authors": 14
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       },
       "firstSeen": "2026-12-04T10:39:44.731Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
@@ -11658,20 +11710,20 @@
         }
       ],
       "community": {
-        "posts": 6,
-        "authors": 4,
-        "recommended": 2,
+        "posts": 14,
+        "authors": 9,
+        "recommended": 6,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 6,
-            "authors": 4
+            "posts": 14,
+            "authors": 9
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-15T06:42:30.269Z",
@@ -11761,8 +11813,8 @@
         "세이아(수영복)"
       ],
       "community": {
-        "posts": 13,
-        "authors": 12,
+        "posts": 11,
+        "authors": 10,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -11770,11 +11822,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 12
+            "posts": 11,
+            "authors": 10
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-15T06:42:30.269Z",
@@ -11806,20 +11858,20 @@
         "하스미(수영복)"
       ],
       "community": {
-        "posts": 15,
-        "authors": 10,
-        "recommended": 5,
+        "posts": 13,
+        "authors": 11,
+        "recommended": 9,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 10
+            "posts": 13,
+            "authors": 11
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-15T06:42:30.269Z",
@@ -11855,20 +11907,20 @@
       "seenCount": 2,
       "history": [],
       "community": {
-        "posts": 4,
-        "authors": 4,
-        "recommended": 1,
+        "posts": 7,
+        "authors": 5,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 4,
-            "authors": 4
+            "posts": 7,
+            "authors": 5
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       }
     },
     {
@@ -11900,8 +11952,8 @@
       "seenCount": 2,
       "history": [],
       "community": {
-        "posts": 15,
-        "authors": 13,
+        "posts": 16,
+        "authors": 15,
         "recommended": 5,
         "reliable": 0,
         "sites": [
@@ -11909,11 +11961,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 15,
-            "authors": 13
+            "posts": 16,
+            "authors": 15
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       }
     },
     {
@@ -12021,9 +12073,12 @@
         "엘렌"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 3,
-      "history": []
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 4,
+      "history": [],
+      "aka": [
+        "엘렌·아스트라 야오 기원"
+      ]
     },
     {
       "id": "c2775b759bbe",
@@ -12668,8 +12723,8 @@
       "seenCount": 5,
       "history": [],
       "community": {
-        "posts": 6,
-        "authors": 4,
+        "posts": 4,
+        "authors": 3,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12677,11 +12732,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 6,
-            "authors": 4
+            "posts": 4,
+            "authors": 3
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       },
       "aka": [
         "빌리브 픽업"
@@ -12824,8 +12879,8 @@
       "seenCount": 4,
       "history": [],
       "community": {
-        "posts": 2,
-        "authors": 2,
+        "posts": 4,
+        "authors": 4,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12833,11 +12888,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 2,
-            "authors": 2
+            "posts": 4,
+            "authors": 4
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       },
       "aka": [
         "히시 아케보노(할로윈) 픽업"
@@ -12866,6 +12921,61 @@
       ],
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "85fdb8ca7ccd",
+      "game": "endfield",
+      "server": "kr",
+      "type": "banner",
+      "title": "레바테인 기원",
+      "description": "2027년 1월 22일부터 2월 7일까지 진행되는 레바테인 신규 픽업 배너.",
+      "start": "2027-01-21T16:00:00.000Z",
+      "end": "2027-02-07T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "픽업 일정 정리 - 명일방주 엔드필드 채널 - 아카라이브",
+          "url": "https://arca.live/b/akendfield/159788011"
+        }
+      ],
+      "characters": [
+        "레바테인"
+      ],
+      "firstSeen": "2026-12-15T15:25:51.219Z",
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "d5fa51806785",
+      "game": "starrail",
+      "server": "kr",
+      "type": "livestream",
+      "title": "특별 방송",
+      "description": "특별 방송(공방·특방) 예정",
+      "start": "2027-01-21T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.6,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "붕괴: 스타레일 픽업 일정 | 픽업지지",
+          "url": "https://pickupgg.com/game/hsr"
+        }
+      ],
+      "firstSeen": "2026-12-15T15:25:51.219Z",
+      "lastSeen": "2026-12-15T15:25:51.219Z",
       "seenCount": 1,
       "history": []
     },
@@ -12911,7 +13021,7 @@
             "authors": 4
           }
         },
-        "at": "2026-12-15T06:42:30.269Z"
+        "at": "2026-12-15T15:25:51.219Z"
       }
     },
     {
@@ -12941,6 +13051,35 @@
       "history": []
     },
     {
+      "id": "606dd87078dc",
+      "game": "endfield",
+      "server": "kr",
+      "type": "banner",
+      "title": "질베르타 기원",
+      "description": "2027년 2월 7일부터 2월 24일까지 진행되는 질베르타 복각 픽업 배너.",
+      "start": "2027-02-06T16:00:00.000Z",
+      "end": "2027-02-24T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": true,
+      "sources": [
+        {
+          "title": "픽업 일정 정리 - 명일방주 엔드필드 채널 - 아카라이브",
+          "url": "https://arca.live/b/akendfield/159788011"
+        }
+      ],
+      "characters": [
+        "질베르타"
+      ],
+      "firstSeen": "2026-12-15T15:25:51.219Z",
+      "lastSeen": "2026-12-15T15:25:51.219Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "222f85097aca",
       "game": "arknights",
       "server": "kr",
@@ -12963,6 +13102,35 @@
       ],
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-13T01:13:03.678Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "149728d64229",
+      "game": "endfield",
+      "server": "kr",
+      "type": "banner",
+      "title": "이본 기원",
+      "description": "2027년 2월 24일부터 다음 버전 업데이트까지 진행되는 이본 신규 픽업 배너.",
+      "start": "2027-02-23T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "픽업 일정 정리 - 명일방주 엔드필드 채널 - 아카라이브",
+          "url": "https://arca.live/b/akendfield/159788011"
+        }
+      ],
+      "characters": [
+        "이본"
+      ],
+      "firstSeen": "2026-12-15T15:25:51.219Z",
+      "lastSeen": "2026-12-15T15:25:51.219Z",
       "seenCount": 1,
       "history": []
     },

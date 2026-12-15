@@ -279,6 +279,11 @@
   }
  },
  "endfield": {
+  "레바테인": {
+   "file": "endfield/chr_0016_laevat.png",
+   "name": "레바테인",
+   "source": "Enka.Network 데이터"
+  },
   "로시": {
    "file": "endfield/chr_0028_wulfa.png",
    "name": "로시",
@@ -292,6 +297,11 @@
   "사": {
    "file": "endfield/chr_0036_jsspsi.png",
    "name": "사",
+   "source": "Enka.Network 데이터"
+  },
+  "이본": {
+   "file": "endfield/chr_0017_yvonne.png",
+   "name": "이본",
    "source": "Enka.Network 데이터"
   },
   "질베르타": {
