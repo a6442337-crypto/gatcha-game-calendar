@@ -1,24 +1,19 @@
 {
-  "startedAt": "2026-12-14T09:31:18.272Z",
-  "model": "groq:openai/gpt-oss-120b",
+  "startedAt": "2026-12-15T06:42:30.269Z",
+  "model": "gemini:gemini-flash-latest+groq:openai/gpt-oss-120b+gemini:gemini-3.6-flash",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 2,
-      "accepted": 0,
-      "rejected": [
-        "아나스타샤·다니카 기원: 시작일 해석 불가: 2026-12-16+08:00",
-        "버전 7.3 ‘그녀가 사랑한 세상’ 업데이트: 시작일 해석 불가: 2026-12-16+08:00"
-      ],
+      "found": 3,
+      "accepted": 3,
+      "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 1,
-            "results": 7,
-            "errors": [
-              "원신 픽업 기원 일정: HTTP 429"
-            ]
+            "ok": 2,
+            "results": 13,
+            "errors": []
           },
           "bing": {
             "ok": 2,
@@ -33,18 +28,18 @@
         },
         "pagesFetched": 2,
         "pageErrors": 4,
-        "irrelevant": 18,
+        "irrelevant": 29,
         "newsResolved": 6,
         "official": 0,
-        "results": 24,
+        "results": 25,
         "pages": 2
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 1,
-      "accepted": 1,
+      "found": 8,
+      "accepted": 8,
       "rejected": [],
       "search": {
         "providers": {
@@ -66,7 +61,7 @@
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 26,
+        "irrelevant": 27,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -83,7 +78,7 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 13,
+            "results": 12,
             "errors": []
           },
           "bing": {
@@ -99,8 +94,8 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 35,
-        "newsResolved": 0,
+        "irrelevant": 36,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
         "pages": 4
@@ -109,19 +104,22 @@
     {
       "game": "bluearchive",
       "server": "kr",
-      "found": 0,
-      "accepted": 0,
+      "found": 9,
+      "accepted": 9,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 3,
-            "results": 20,
-            "errors": []
+            "ok": 1,
+            "results": 0,
+            "errors": [
+              "블루아카이브 픽업 모집 일정: HTTP 429",
+              "블루아카이브 이벤트 업데이트 일정: HTTP 429"
+            ]
           },
           "bing": {
             "ok": 3,
-            "results": 3,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
@@ -132,18 +130,18 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 37,
+        "irrelevant": 15,
         "newsResolved": 0,
         "official": 0,
-        "results": 25,
+        "results": 18,
         "pages": 4
       }
     },
     {
       "game": "nikke",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -165,7 +163,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 23,
+        "irrelevant": 13,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -175,30 +173,30 @@
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 0,
-      "accepted": 0,
+      "found": 7,
+      "accepted": 7,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 9,
+            "results": 8,
             "errors": []
           },
           "bing": {
             "ok": 3,
-            "results": 30,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 27,
             "errors": []
           }
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 7,
+        "irrelevant": 38,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -208,8 +206,8 @@
     {
       "game": "arknights",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
@@ -231,7 +229,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 24,
+        "irrelevant": 21,
         "newsResolved": 0,
         "official": 15,
         "results": 21,
@@ -241,14 +239,14 @@
     {
       "game": "endfield",
       "server": "kr",
-      "found": 0,
-      "accepted": 0,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 15,
+            "results": 17,
             "errors": []
           },
           "bing": {
@@ -264,7 +262,7 @@
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 34,
+        "irrelevant": 31,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -274,16 +272,16 @@
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 2,
-      "accepted": 1,
+      "found": 3,
+      "accepted": 2,
       "rejected": [
-        "릴리 기원: 이미 지난 일정"
+        "릴리 픽업 튜닝: 이미 지난 일정"
       ],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 18,
+            "results": 21,
             "errors": []
           },
           "bing": {
@@ -299,7 +297,7 @@
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 14,
+        "irrelevant": 11,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -309,8 +307,8 @@
     {
       "game": "limbus",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -332,7 +330,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 39,
+        "irrelevant": 28,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -352,8 +350,8 @@
         "모에",
         "후부키"
       ],
-      "posts": 147,
-      "attached": 6,
+      "posts": 142,
+      "attached": 9,
       "errors": []
     },
     {
@@ -364,10 +362,11 @@
         "히시",
         "아케보노",
         "토센",
-        "조던"
+        "조던",
+        "케이에스"
       ],
-      "posts": 68,
-      "attached": 2,
+      "posts": 89,
+      "attached": 7,
       "errors": []
     },
     {
@@ -379,21 +378,20 @@
       "errors": []
     }
   ],
-  "apiCalls": 16,
+  "apiCalls": 15,
   "modelNotes": [
     "후보 모델: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest",
     "gemini-flash-latest: 응답 지연 60초 초과",
     "gemini-3.8-flash: 응답 지연 60초 초과",
     "gemini-3.7-flash: 응답 지연 60초 초과",
-    "gemini-3.7-flash: 503 반복 → 다른 모델 우선",
-    "gemini-3.6-flash: 응답 지연 60초 초과",
+    "gemini-3.7-flash: 응답 지연 60초 초과",
     "groq 후보: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b, allam-2-7b"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 4,
-    "updated": 0,
-    "unchanged": 7
+    "added": 7,
+    "updated": 6,
+    "unchanged": 34
   },
-  "finishedAt": "2026-12-14T09:45:41.559Z"
+  "finishedAt": "2026-12-15T06:52:26.094Z"
 }
