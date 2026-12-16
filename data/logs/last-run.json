@@ -1,19 +1,21 @@
 {
-  "startedAt": "2026-12-15T15:25:51.219Z",
-  "model": "groq:openai/gpt-oss-120b",
+  "startedAt": "2026-12-16T04:21:04.613Z",
+  "model": "gemini:gemini-3.8-flash+gemini:gemini-3.5-flash+groq:openai/gpt-oss-120b+gemini:gemini-3.1-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 1,
-      "accepted": 1,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 2,
-            "results": 13,
-            "errors": []
+            "ok": 1,
+            "results": 7,
+            "errors": [
+              "원신 픽업 기원 일정: HTTP 429"
+            ]
           },
           "bing": {
             "ok": 2,
@@ -28,7 +30,7 @@
         },
         "pagesFetched": 1,
         "pageErrors": 5,
-        "irrelevant": 19,
+        "irrelevant": 18,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -38,112 +40,8 @@
     {
       "game": "starrail",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 2,
-            "results": 16,
-            "errors": []
-          },
-          "bing": {
-            "ok": 2,
-            "results": 19,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 2,
-            "results": 19,
-            "errors": []
-          }
-        },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 9,
-        "newsResolved": 6,
-        "official": 0,
-        "results": 25,
-        "pages": 4
-      }
-    },
-    {
-      "game": "zzz",
-      "server": "kr",
-      "found": 4,
-      "accepted": 0,
-      "rejected": [
-        "태양을 가져온 자·로빈 픽업: 시작일 해석 불가: 2026-12-02+08:00",
-        "카프카 픽업: 시작일 해석 불가: 2027-01-01+08:00",
-        "3.5 특별 방송: 시작일 해석 불가: 2027-01-01+08:00",
-        "3.4 버전 ‘긴 나날의 끝자락’ 업데이트: 시작일 해석 불가: 2026-12-02+08:00"
-      ],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 2,
-            "results": 13,
-            "errors": []
-          },
-          "bing": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          }
-        },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 15,
-        "newsResolved": 0,
-        "official": 0,
-        "results": 25,
-        "pages": 4
-      }
-    },
-    {
-      "game": "bluearchive",
-      "server": "kr",
-      "found": 0,
-      "accepted": 0,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 3,
-            "results": 18,
-            "errors": []
-          },
-          "bing": {
-            "ok": 3,
-            "results": 27,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 3,
-            "results": 24,
-            "errors": []
-          }
-        },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 16,
-        "newsResolved": 0,
-        "official": 0,
-        "results": 25,
-        "pages": 5
-      }
-    },
-    {
-      "game": "nikke",
-      "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 8,
+      "accepted": 8,
       "rejected": [],
       "search": {
         "providers": {
@@ -165,7 +63,106 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 14,
+        "irrelevant": 17,
+        "newsResolved": 6,
+        "official": 0,
+        "results": 25,
+        "pages": 4
+      }
+    },
+    {
+      "game": "zzz",
+      "server": "kr",
+      "found": 5,
+      "accepted": 5,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 2,
+            "results": 13,
+            "errors": []
+          },
+          "bing": {
+            "ok": 2,
+            "results": 10,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 2,
+            "results": 20,
+            "errors": []
+          }
+        },
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 25,
+        "newsResolved": 6,
+        "official": 0,
+        "results": 25,
+        "pages": 5
+      }
+    },
+    {
+      "game": "bluearchive",
+      "server": "kr",
+      "found": 14,
+      "accepted": 14,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 3,
+            "results": 19,
+            "errors": []
+          },
+          "bing": {
+            "ok": 3,
+            "results": 26,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 3,
+            "results": 24,
+            "errors": []
+          }
+        },
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 15,
+        "newsResolved": 0,
+        "official": 0,
+        "results": 25,
+        "pages": 4
+      }
+    },
+    {
+      "game": "nikke",
+      "server": "kr",
+      "found": 4,
+      "accepted": 4,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 2,
+            "results": 17,
+            "errors": []
+          },
+          "bing": {
+            "ok": 2,
+            "results": 10,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 2,
+            "results": 20,
+            "errors": []
+          }
+        },
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 4,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -182,7 +179,7 @@
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 8,
+            "results": 7,
             "errors": []
           },
           "bing": {
@@ -192,13 +189,13 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 25,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 13,
+        "irrelevant": 16,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -208,8 +205,8 @@
     {
       "game": "arknights",
       "server": "kr",
-      "found": 0,
-      "accepted": 0,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -220,7 +217,7 @@
           },
           "bing": {
             "ok": 3,
-            "results": 30,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -231,7 +228,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 1,
+        "irrelevant": 11,
         "newsResolved": 0,
         "official": 15,
         "results": 25,
@@ -241,8 +238,8 @@
     {
       "game": "endfield",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -253,7 +250,7 @@
           },
           "bing": {
             "ok": 2,
-            "results": 20,
+            "results": 10,
             "errors": []
           },
           "duckduckgo": {
@@ -262,26 +259,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 6,
-        "pageErrors": 0,
+        "pagesFetched": 5,
+        "pageErrors": 1,
         "irrelevant": 10,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 6
+        "pages": 5
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 0,
-      "accepted": 0,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 18,
+            "results": 20,
             "errors": []
           },
           "bing": {
@@ -297,7 +294,7 @@
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 4,
+        "irrelevant": 2,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -307,8 +304,8 @@
     {
       "game": "limbus",
       "server": "kr",
-      "found": 1,
-      "accepted": 1,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -324,7 +321,7 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 28,
+            "results": 29,
             "errors": []
           }
         },
@@ -350,8 +347,8 @@
         "모에",
         "후부키"
       ],
-      "posts": 160,
-      "attached": 6,
+      "posts": 153,
+      "attached": 11,
       "errors": []
     },
     {
@@ -377,21 +374,28 @@
       "errors": []
     }
   ],
-  "apiCalls": 19,
+  "apiCalls": 22,
   "modelNotes": [
     "후보 모델: gemini-3.6-flash, gemini-3.8-flash, gemini-3.7-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-    "gemini-3.6-flash: 503 반복 → 다른 모델 우선",
-    "gemini-3.8-flash: 503 반복 → 다른 모델 우선",
-    "gemini-3.7-flash: 응답 지연 60초 초과",
-    "gemini-3.7-flash: 응답 지연 60초 초과",
+    "gemini-3.6-flash: 응답 지연 60초 초과",
+    "gemini-3.8-flash: 응답 지연 60초 초과",
+    "gemini-3.7-flash: 503 반복 → 다른 모델 우선",
     "gemini-3.5-flash: 응답 지연 60초 초과",
+    "gemini-3-flash-preview: 응답 지연 60초 초과",
+    "gemini-2.5-flash: 모델 사용 불가(404)",
+    "gemini-flash-latest: 응답 지연 60초 초과",
+    "gemini-flash-latest: 응답 지연 60초 초과",
+    "gemini-omni-1.1-flash: 무료 한도 0(이 모델/기능은 무료 미지원) — GenerateContentInputTokensPerModelPerMinute-FreeTier, GenerateRequestsPerMinutePerProjectPerModel-FreeTier, GenerateRequestsPerDayPerProjectPerModel-FreeTier — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
+    "gemini-omni-1.2-flash: 무료 한도 0(이 모델/기능은 무료 미지원) — GenerateContentInputTokensPerModelPerMinute-FreeTier, GenerateRequestsPerMinutePerProjectPerModel-FreeTier, GenerateRequestsPerDayPerProjectPerModel-FreeTier — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
+    "gemini-omni-flash-preview: 무료 한도 0(이 모델/기능은 무료 미지원) — GenerateContentInputTokensPerModelPerMinute-FreeTier, GenerateRequestsPerMinutePerProjectPerModel-FreeTier, GenerateRequestsPerDayPerProjectPerModel-FreeTier — You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
+    "gemini-3.5-flash-lite: 503 반복 → 다른 모델 우선",
     "groq 후보: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b, allam-2-7b"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 6,
-    "updated": 1,
-    "unchanged": 4
+    "added": 3,
+    "updated": 13,
+    "unchanged": 32
   },
-  "finishedAt": "2026-12-15T15:40:57.628Z"
+  "finishedAt": "2026-12-16T04:33:03.362Z"
 }
