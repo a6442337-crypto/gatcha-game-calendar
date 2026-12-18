@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:56:41.965Z",
+  "updatedAt": "2026-12-18T00:55:07.048Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -4055,16 +4055,16 @@
         }
       ],
       "firstSeen": "2026-11-03T02:55:38.900Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 67,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 68,
       "history": [],
       "aka": [
-        "붕괴: 스타레일 - 뭇별을 향한 희롱 에이언즈 아하 픽업",
         "붕괴: 스타레일 뭇별을 향한 희롱 에이언즈 아하 픽업",
         "에이언즈★아하 워프",
         "에이언즈★아하 워프 「뭇별을 향한 희롱」",
         "에이언즈★아하 픽업",
-        "아하 픽업"
+        "아하 픽업",
+        "아하 워프 「뭇별을 향한 희롱」"
       ],
       "characters": [
         "에이언즈★아하"
@@ -4120,8 +4120,8 @@
         }
       ],
       "firstSeen": "2026-10-31T14:28:00.518Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 193,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 196,
       "history": [
         {
           "at": "2026-11-30T02:43:14.224Z",
@@ -4130,12 +4130,12 @@
         }
       ],
       "aka": [
-        "단항•음월 복각 워프",
-        "경원 복각 워프",
-        "아케론 워프 「결집된 명심」",
         "단항•음월 워프 「결집된 명심」",
         "경원 워프 「결집된 명심」",
-        "아케론, 단항•음월, 경원 복각 픽업"
+        "아케론, 단항•음월, 경원 복각 픽업",
+        "아케론 복각 워프 「결집된 명심」",
+        "단항·음월 복각 워프 「결집된 명심」",
+        "경원 복각 워프 「결집된 명심」"
       ],
       "characters": [
         "아케론"
@@ -5685,11 +5685,19 @@
         {
           "title": "승리의 여신: 니케, 신규 SSR ‘스카이’ 업데이트…한정 코스튬 2종 재판매 - 뉴스탭",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zNU5iTmM3cUhzZ1ZwQlVtTXpDYm1oS0lGZ21hOGVzbzQ5VDJpVGhZSUxQN2gycmNuR3FNVnVxSEZLVXlLTkE5R1FVUHFlWGpkc0FfbGcxMGhpN29BYjVOd283VUsyTjItcEhxYQ?oc=5"
+        },
+        {
+          "title": "승리의 여신: 니케",
+          "url": "https://nikke-kr.com/events/4thinformationsite/index.html"
+        },
+        {
+          "title": "승리의 여신: 니케 | 절망에 맞서 승리로 향하는 소녀들의 건슈팅 Rpg",
+          "url": "https://nikke-kr.com/"
         }
       ],
       "firstSeen": "2026-12-06T17:55:10.704Z",
-      "lastSeen": "2026-12-14T09:31:18.272Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -8977,8 +8985,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 17,
       "history": []
     },
     {
@@ -9524,8 +9532,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 38,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 39,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9540,8 +9548,8 @@
         "브래디 픽업 모집",
         "브래디(산타 슈톨렌) 픽업 모집",
         "브래디·키리 크리스마스 한정 배너",
-        "브래디 : 산타 슈톨렌 픽업",
-        "브래디 픽업"
+        "브래디 픽업",
+        "브래디·키리 기원"
       ]
     },
     {
@@ -10048,6 +10056,32 @@
       ]
     },
     {
+      "id": "0ad91d12ba12",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "event",
+      "title": "4.5주년 캠페인 제2탄",
+      "description": "2026년 12월 2주차에 진행되는 4.5주년 기념 캠페인",
+      "start": "2026-12-07T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.6,
+      "status": "unverified",
+      "basis": "community",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "[게임리뷰] 카카오게임즈 우마무스메 4.5주년 캠페인 제2탄 개최 예고(12월2주차) - 더구루",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUWXo1cGNrUi1xbzNSaFRLR0VOa25rZGRjb2NPZXVlZ0lZSW9ZcmNlc1RpMTBlbXFBeE14QnZPSXJLWG5zbS05YlE0RlFvZDVIVHpqMldPTzB2cEdPZVJsQ1lnMA?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-18T00:36:32.536Z",
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "087b6a465aa2",
       "game": "bluearchive",
       "server": "kr",
@@ -10492,8 +10526,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -10502,12 +10536,12 @@
         }
       ],
       "aka": [
-        "특정 추출: 흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘",
         "뫼르소·이스마엘 기원",
         "뫼르소 & 이스마엘 특정 추출 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)",
         "뫼르소·싱클레어 신규 인격 특정 추출 배너",
         "흑수 - 사 필두 뫼르소·오혈읍루 이스마엘 기원",
-        "흑수 – 사 필두 뫼르소 / 오혈읍루 이스마엘"
+        "흑수 – 사 필두 뫼르소 / 오혈읍루 이스마엘",
+        "흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘"
       ],
       "characters": [
         "뫼르소",
@@ -10536,15 +10570,16 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 16,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 17,
       "history": [],
       "aka": [
         "파우스트 특정 추출 픽업",
         "특정 추출: 파우스트",
         "파우스트 특정 추출",
         "파우스트 기원",
-        "특정 추출 – 파우스트"
+        "특정 추출 – 파우스트",
+        "파우스트"
       ],
       "characters": [
         "파우스트"
@@ -10639,11 +10674,12 @@
         }
       ],
       "firstSeen": "2026-12-14T00:58:05.543Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 3,
       "history": [],
       "aka": [
-        "특정 추출 – 홍원"
+        "특정 추출 – 홍원",
+        "홍원"
       ],
       "characters": [
         "홍원"
@@ -11033,6 +11069,32 @@
       ]
     },
     {
+      "id": "ed02a07977b5",
+      "game": "umamusume",
+      "server": "kr",
+      "type": "update",
+      "title": "4.5주년 2탄 업데이트",
+      "description": "12월 13일(일) 진행되는 4.5주년 2탄 업데이트",
+      "start": "2026-12-12T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "12/13 (일) 우마무스메 4.5주년 2탄 업데이트·12월 픽업 일정 ...",
+          "url": "https://blog.naver.com/checklist24/224513342153"
+        }
+      ],
+      "firstSeen": "2026-12-18T00:36:32.536Z",
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "a62d0697a71f",
       "game": "bluearchive",
       "server": "kr",
@@ -11308,8 +11370,8 @@
         }
       ],
       "firstSeen": "2026-11-25T06:22:24.261Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11515,15 +11577,22 @@
         {
           "title": "명조:워더링 웨이브 : 네이버 게임",
           "url": "https://game.naver.com/lounge/WutheringWaves/home"
+        },
+        {
+          "title": "명조 시뮤시스 리크｜출시일·성능·뽑기 가이드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wM21fd3NOWjUzdjNiQnE3dGtHbWlJd1ozXzh2QjBYd2JQWWtYdkJQT2VjTklQeEtyMmJfZEc2UG9oV1AxVjE0eVpwcVVoQWJjN1BSbFhUVV9oX1pjVDYxTTN3?oc=5"
         }
       ],
       "characters": [
         "시뮤시스"
       ],
       "firstSeen": "2026-12-16T19:28:33.816Z",
-      "lastSeen": "2026-12-16T19:28:33.816Z",
-      "seenCount": 1,
-      "history": []
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 2,
+      "history": [],
+      "aka": [
+        "시뮤시스 픽업"
+      ]
     },
     {
       "id": "8b8550d08b2b",
@@ -11556,7 +11625,7 @@
       "game": "arknights",
       "server": "kr",
       "type": "event",
-      "title": "아프리사의 쪽지 시험",
+      "title": "전술 점검! 신규 오퍼레이터 '아프리사'의 쪽지 시험!",
       "description": "신규 오퍼레이터 아프리사 관련 전술 점검 이벤트입니다.",
       "start": "2026-12-16T15:00:00.000Z",
       "end": "2026-12-31T14:59:00.000Z",
@@ -11577,8 +11646,8 @@
         }
       ],
       "firstSeen": "2026-12-17T15:49:57.969Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -12077,20 +12146,20 @@
         }
       ],
       "community": {
-        "posts": 14,
-        "authors": 13,
-        "recommended": 2,
+        "posts": 13,
+        "authors": 12,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 14,
-            "authors": 13
+            "posts": 13,
+            "authors": 12
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -12128,8 +12197,8 @@
         "세이아(수영복)"
       ],
       "community": {
-        "posts": 10,
-        "authors": 8,
+        "posts": 12,
+        "authors": 11,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12137,11 +12206,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 10,
-            "authors": 8
+            "posts": 12,
+            "authors": 11
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -12173,20 +12242,20 @@
         "하스미(수영복)"
       ],
       "community": {
-        "posts": 14,
+        "posts": 13,
         "authors": 11,
-        "recommended": 10,
+        "recommended": 9,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 14,
+            "posts": 13,
             "authors": 11
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -12235,7 +12304,7 @@
             "authors": 6
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       }
     },
     {
@@ -12280,7 +12349,7 @@
             "authors": 2
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       }
     },
     {
@@ -12333,8 +12402,8 @@
         }
       ],
       "firstSeen": "2026-11-25T09:51:07.031Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 14,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 15,
       "history": []
     },
     {
@@ -12367,8 +12436,8 @@
         }
       ],
       "firstSeen": "2026-12-14T00:58:05.543Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 8,
       "history": [
         {
           "at": "2026-12-16T04:21:04.613Z",
@@ -12406,8 +12475,8 @@
         "엘렌"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 10,
       "history": [],
       "aka": [
         "엘렌·아스트라 야오 기원",
@@ -12447,8 +12516,8 @@
         "아스트라 야오"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 9,
       "history": [],
       "aka": [
         "아스트라 야오 픽업"
@@ -12460,7 +12529,7 @@
       "server": "kr",
       "type": "event",
       "title": "붕괴: 스타레일 콜라보 적용",
-      "description": "12월 23일부터 붕괴: 스타레일과의 콜라보 콘텐츠가 적용됩니다.",
+      "description": "2026년 12월 23일에 젠레스 존 제로에 붕괴: 스타레일 4.8 업데이트와 연동된 콜라보가 적용됩니다.",
       "start": "2026-12-22T16:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -12477,11 +12546,15 @@
         {
           "title": "뉴스 정보 |〈젠레스 존 제로〉 공식 홈페이지 - HoYoverse",
           "url": "https://zenless.hoyoverse.com/ko-kr/news"
+        },
+        {
+          "title": "3.3 버전 「다시 하늘을 향해」 업데이트 공지 |〈젠레스 존 제로 ...",
+          "url": "https://zenless.hoyoverse.com/ko-kr/news/166963"
         }
       ],
       "firstSeen": "2026-12-14T09:31:18.272Z",
-      "lastSeen": "2026-12-14T09:31:18.272Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -12539,12 +12612,13 @@
         "로빈·서머레토"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-18T00:36:32.536Z",
+      "seenCount": 9,
       "history": [],
       "aka": [
         "로빈·서머레토 워프",
-        "로빈•서머레토 픽업"
+        "로빈•서머레토 픽업",
+        "로빈(서머레토) 워프 「서머 앙상블」"
       ]
     },
     {
@@ -12570,6 +12644,48 @@
       ],
       "firstSeen": "2026-12-16T09:30:19.466Z",
       "lastSeen": "2026-12-16T09:30:19.466Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "740eb87ecf71",
+      "game": "endfield",
+      "server": "kr",
+      "type": "update",
+      "title": "버섯 동산 대모험 업데이트",
+      "description": "버섯 동산 대모험 콘텐츠가 포함된 1.7 버전 업데이트가 12월 25일에 진행됩니다.",
+      "start": "2026-12-24T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.75,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "‘명일방주: 엔드필드’ 25일 버섯 동산 업데이트 예고 - 게임인",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KSU9SRm1wbTBYenZnV2d4UkpBdjhkdWNOdmpJWTlQVHBTdHZUZVM3UWJZbnJMMzVDNmpYVWhSOExQZ1o1YW9VdTg1S25kQVliZVRyWlZKWmZpbzljcDUxNjMtZkUwTHpyRXfSAW5BVV95cUxOUXFCX0s3cFdGZWVCRmZMMjhaUlVtUTlUZ1hyZzZzV0o3SnN3YnZtdjdWQWI4dmdJRm04bG5xLXFOSTA2RFFhN0JiSGRLSWpMbmtoekpId29mNnlEc1A2bDl6eTM0WHROY21BU1ZVdw?oc=5"
+        },
+        {
+          "title": "다시 케르의 모험, 명일방주: 엔드필드 25일 업데이트 예고 - 게임메카",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PbDZwUTlYRVhWWVUyTU8wNm1uSWEyUnRvZVFyWVY1dmtPUVFnMUtTU3EzRnNhRzVDb0ZTSURCNnNMTDUtR1pEbW85dDhyZ3RQYldvVnB1VHbSAVtBVV95cUxPMzdIZXpycTJ4eWlmUVpvT25LZFlIUG1MY0FCc2pTRWN1Zk5sN2tzM1VabXV5SWQtV1JraTF4dVlyR1NpaDNHZnM2Z2JSOGJjaXZ1T0FXRTVjLVVZ?oc=5"
+        },
+        {
+          "title": "‘명일방주: 엔드필드’ 신규 업데이트 ‘버섯 동산 대모험’ 예고 - 아이러브PC방",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ReDdmTkZZS0ptb0pOTk1GdENQRUhiYjBzTFZFazZSUTE5b1ZNcDNoalV5ajMya1BqQ1E3RkVlaDRYdE1VYVZka1hLS2p2MnNrYWZpZE1EZWZfWkI4RWJkUkI5cTZMQUZSWTRLWDVtTQ?oc=5"
+        },
+        {
+          "title": "'명일방주: 엔드필드', 신규 업데이트…케르 합류·공장 콘텐츠 확장 - 파이낸셜신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50YWZHaWdONEppTW52MlowZFZLcnhhaWdlN0hjbkNVTWNQWkZXTWdzMVVsOXVqQzd3LUp4Z1VHeE1vN2tqMFJMWE8tTE83SkdLWHBjWjZ1dU5udlhDcW84VjRtMDJjVy1tRzhv?oc=5"
+        },
+        {
+          "title": "거대한 버섯 왕국으로 떠난다…‘명일방주: 엔드필드’, 25일 신규 업데이트 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54RExTSWNNaHVZVDd4bV94dTNMSHpjUW1tYUlPWXB4V3VxUGxmdldLRkpOV0NoSHN3Tm9OUW5XcW1XeURxRHBWMnk5TURUbm9qSzZ6a0ZtSG8wLThBUVZ1UTdOQTk2X3VoOUFUaw?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-18T00:36:32.536Z",
+      "lastSeen": "2026-12-18T00:36:32.536Z",
       "seenCount": 1,
       "history": []
     },
@@ -12910,8 +13026,8 @@
         "안나"
       ],
       "community": {
-        "posts": 13,
-        "authors": 13,
+        "posts": 10,
+        "authors": 10,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12919,11 +13035,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 13
+            "posts": 10,
+            "authors": 10
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       },
       "firstSeen": "2026-12-11T00:30:15.339Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -13101,7 +13217,7 @@
             "authors": 2
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       },
       "aka": [
         "빌리브 픽업"
@@ -13199,7 +13315,7 @@
             "authors": 8
           }
         },
-        "at": "2026-12-17T15:49:57.969Z"
+        "at": "2026-12-18T00:36:32.536Z"
       },
       "aka": [
         "히시 아케보노(할로윈) 픽업"
