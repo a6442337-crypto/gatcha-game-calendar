@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:55:07.048Z",
+  "updatedAt": "2026-12-18T16:02:29.257Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -6149,8 +6149,8 @@
         }
       ],
       "firstSeen": "2026-11-14T01:27:43.409Z",
-      "lastSeen": "2026-12-14T09:31:18.272Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-11-15T16:23:58.252Z",
@@ -6550,6 +6550,36 @@
       ],
       "firstSeen": "2026-12-04T18:01:44.964Z",
       "lastSeen": "2026-12-04T18:01:44.964Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "48a3c94b66ae",
+      "game": "zzz",
+      "server": "kr",
+      "type": "banner",
+      "title": "세실리아·명파 휴기 배너",
+      "description": "바람 지원 캐릭터 세실리아와 얼음 명파가 포함된 휴기 배너가 11월 23일에 시작되었습니다.",
+      "start": "2026-11-22T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.6,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "2026-11-23 젠존제 3.5 픽업 유출｜바람 지원 세실리아·얼음 명파 휴기",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42bHhqOGRNaWR0Zm9INWxMdXNhemVqZkt0N3RMNWJ3SDFCdVNZNHRfczd5emZRZVhQcW8wNDdYcUpKU18wVk1KNFIwb1hEZnRveG9BSDBaeldjUQ?oc=5"
+        }
+      ],
+      "characters": [
+        "세실리아",
+        "명파"
+      ],
+      "firstSeen": "2026-12-18T15:47:21.675Z",
+      "lastSeen": "2026-12-18T15:47:21.675Z",
       "seenCount": 1,
       "history": []
     },
@@ -7270,8 +7300,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 36,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 37,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8544,8 +8574,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 36,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 37,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8985,8 +9015,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 18,
       "history": []
     },
     {
@@ -10526,8 +10556,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 25,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -10536,12 +10566,12 @@
         }
       ],
       "aka": [
-        "뫼르소·이스마엘 기원",
         "뫼르소 & 이스마엘 특정 추출 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)",
         "뫼르소·싱클레어 신규 인격 특정 추출 배너",
         "흑수 - 사 필두 뫼르소·오혈읍루 이스마엘 기원",
         "흑수 – 사 필두 뫼르소 / 오혈읍루 이스마엘",
-        "흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘"
+        "흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘",
+        "특정 추출 – 사 필두 뫼르소·오혈읍루 이스마엘"
       ],
       "characters": [
         "뫼르소",
@@ -10570,8 +10600,8 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 18,
       "history": [],
       "aka": [
         "파우스트 특정 추출 픽업",
@@ -10674,8 +10704,8 @@
         }
       ],
       "firstSeen": "2026-12-14T00:58:05.543Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 4,
       "history": [],
       "aka": [
         "특정 추출 – 홍원",
@@ -11147,6 +11177,36 @@
       "history": []
     },
     {
+      "id": "2161a8012bbb",
+      "game": "zzz",
+      "server": "kr",
+      "type": "banner",
+      "title": "카프카·로빈 콜라보 배너",
+      "description": "3.4 버전과 함께 카프카와 로빈이 콜라보된 배너가 12월 15일에 시작됩니다.",
+      "start": "2026-12-14T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.6,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "2026-12-15 젠존제 3.4 × 붕스 콜라보 카프카·로빈, 업데이트 일정",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iSDRFV2xQald5dEhyVjFEZUkxXzc1MGVuZ3BSSnZaeHh5Z3RzTEdLd09LT1VBZ0JKOTJqNll4alotaHJUM0M3cnV3M0lRVnB2Yzh4b3hIdnlybTJ2a0E?oc=5"
+        }
+      ],
+      "characters": [
+        "카프카",
+        "로빈"
+      ],
+      "firstSeen": "2026-12-18T15:47:21.675Z",
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "7fb67aba1210",
       "game": "arknights",
       "server": "kr",
@@ -11370,8 +11430,8 @@
         }
       ],
       "firstSeen": "2026-11-25T06:22:24.261Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 23,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 24,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11646,8 +11706,8 @@
         }
       ],
       "firstSeen": "2026-12-17T15:49:57.969Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -11866,8 +11926,8 @@
         }
       ],
       "firstSeen": "2026-12-14T09:31:18.272Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 8,
       "history": [],
       "rewards": [
         {
@@ -12004,8 +12064,8 @@
         }
       ],
       "firstSeen": "2026-12-17T15:49:57.969Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -12146,20 +12206,20 @@
         }
       ],
       "community": {
-        "posts": 13,
-        "authors": 12,
-        "recommended": 1,
+        "posts": 15,
+        "authors": 14,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 12
+            "posts": 15,
+            "authors": 14
           }
         },
-        "at": "2026-12-18T00:36:32.536Z"
+        "at": "2026-12-18T15:47:21.675Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -12198,8 +12258,8 @@
       ],
       "community": {
         "posts": 12,
-        "authors": 11,
-        "recommended": 0,
+        "authors": 10,
+        "recommended": 2,
         "reliable": 0,
         "sites": [
           "dcinside"
@@ -12207,10 +12267,10 @@
         "by": {
           "dcinside": {
             "posts": 12,
-            "authors": 11
+            "authors": 10
           }
         },
-        "at": "2026-12-18T00:36:32.536Z"
+        "at": "2026-12-18T15:47:21.675Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -12242,20 +12302,20 @@
         "하스미(수영복)"
       ],
       "community": {
-        "posts": 13,
-        "authors": 11,
-        "recommended": 9,
+        "posts": 9,
+        "authors": 8,
+        "recommended": 2,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 11
+            "posts": 9,
+            "authors": 8
           }
         },
-        "at": "2026-12-18T00:36:32.536Z"
+        "at": "2026-12-18T15:47:21.675Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -12291,8 +12351,8 @@
       "seenCount": 3,
       "history": [],
       "community": {
-        "posts": 6,
-        "authors": 6,
+        "posts": 13,
+        "authors": 12,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -12300,11 +12360,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 6,
-            "authors": 6
+            "posts": 13,
+            "authors": 12
           }
         },
-        "at": "2026-12-18T00:36:32.536Z"
+        "at": "2026-12-18T15:47:21.675Z"
       }
     },
     {
@@ -12336,20 +12396,20 @@
       "seenCount": 3,
       "history": [],
       "community": {
-        "posts": 5,
-        "authors": 2,
-        "recommended": 1,
+        "posts": 8,
+        "authors": 5,
+        "recommended": 0,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 5,
-            "authors": 2
+            "posts": 8,
+            "authors": 5
           }
         },
-        "at": "2026-12-18T00:36:32.536Z"
+        "at": "2026-12-18T15:47:21.675Z"
       }
     },
     {
@@ -12402,8 +12462,8 @@
         }
       ],
       "firstSeen": "2026-11-25T09:51:07.031Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 15,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 16,
       "history": []
     },
     {
@@ -12419,7 +12479,7 @@
       "confidence": 0.95,
       "status": "confirmed",
       "basis": "official",
-      "major": false,
+      "major": true,
       "rerun": false,
       "sources": [
         {
@@ -12436,8 +12496,8 @@
         }
       ],
       "firstSeen": "2026-12-14T00:58:05.543Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-18T15:47:21.675Z",
+      "seenCount": 9,
       "history": [
         {
           "at": "2026-12-16T04:21:04.613Z",
@@ -13027,7 +13087,7 @@
       ],
       "community": {
         "posts": 10,
-        "authors": 10,
+        "authors": 9,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -13036,10 +13096,10 @@
         "by": {
           "dcinside": {
             "posts": 10,
-            "authors": 10
+            "authors": 9
           }
         },
-        "at": "2026-12-18T00:36:32.536Z"
+        "at": "2026-12-18T15:47:21.675Z"
       },
       "firstSeen": "2026-12-11T00:30:15.339Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -13071,8 +13131,8 @@
         "에리나"
       ],
       "community": {
-        "posts": 4,
-        "authors": 4,
+        "posts": 2,
+        "authors": 2,
         "recommended": 0,
         "reliable": 0,
         "sites": [
@@ -13080,11 +13140,11 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 4,
-            "authors": 4
+            "posts": 2,
+            "authors": 2
           }
         },
-        "at": "2026-12-13T01:13:03.678Z"
+        "at": "2026-12-18T15:47:21.675Z"
       },
       "firstSeen": "2026-12-11T00:30:15.339Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -13176,54 +13236,6 @@
       "history": []
     },
     {
-      "id": "db7c07f8df61",
-      "game": "umamusume",
-      "server": "kr",
-      "type": "banner",
-      "title": "빌리브 픽업 가챠",
-      "description": "단거리 선행 주자 빌리브 및 셀렉트 픽업 가챠 일정.",
-      "start": "2027-01-07T15:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.8,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.03)",
-          "url": "https://swallow91.tistory.com/502"
-        }
-      ],
-      "characters": [
-        "빌리브"
-      ],
-      "firstSeen": "2026-12-11T00:30:15.339Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 5,
-      "history": [],
-      "community": {
-        "posts": 2,
-        "authors": 2,
-        "recommended": 0,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 2,
-            "authors": 2
-          }
-        },
-        "at": "2026-12-18T00:36:32.536Z"
-      },
-      "aka": [
-        "빌리브 픽업"
-      ]
-    },
-    {
       "id": "465804215305",
       "game": "endfield",
       "server": "kr",
@@ -13271,212 +13283,6 @@
       "firstSeen": "2026-11-03T01:37:35.318Z",
       "lastSeen": "2026-12-11T02:40:19.053Z",
       "seenCount": 8,
-      "history": []
-    },
-    {
-      "id": "5702939e3a75",
-      "game": "umamusume",
-      "server": "kr",
-      "type": "banner",
-      "title": "할로윈 히시 아케보노 픽업 가챠",
-      "description": "할로윈 버전 히시 아케보노 픽업 가챠 일정.",
-      "start": "2027-01-17T15:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.8,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[우마무스메] 미래시 가이드 - 무소과금 (26.12.13)",
-          "url": "https://swallow91.tistory.com/502"
-        }
-      ],
-      "characters": [
-        "히시 아케보노"
-      ],
-      "firstSeen": "2026-12-11T02:40:19.053Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 4,
-      "history": [],
-      "community": {
-        "posts": 12,
-        "authors": 8,
-        "recommended": 1,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 12,
-            "authors": 8
-          }
-        },
-        "at": "2026-12-18T00:36:32.536Z"
-      },
-      "aka": [
-        "히시 아케보노(할로윈) 픽업"
-      ]
-    },
-    {
-      "id": "85fdb8ca7ccd",
-      "game": "endfield",
-      "server": "kr",
-      "type": "banner",
-      "title": "레바테인 기원",
-      "description": "2027년 1월 22일부터 2월 7일까지 진행되는 레바테인 신규 픽업 배너.",
-      "start": "2027-01-21T16:00:00.000Z",
-      "end": "2027-02-07T16:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "픽업 일정 정리 - 명일방주 엔드필드 채널 - 아카라이브",
-          "url": "https://arca.live/b/akendfield/159788011"
-        }
-      ],
-      "characters": [
-        "레바테인"
-      ],
-      "firstSeen": "2026-12-15T15:25:51.219Z",
-      "lastSeen": "2026-12-15T15:25:51.219Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "d5fa51806785",
-      "game": "starrail",
-      "server": "kr",
-      "type": "livestream",
-      "title": "특별 방송",
-      "description": "특별 방송(공방·특방) 예정",
-      "start": "2027-01-21T16:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.6,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "붕괴: 스타레일 픽업 일정 | 픽업지지",
-          "url": "https://pickupgg.com/game/hsr"
-        }
-      ],
-      "firstSeen": "2026-12-15T15:25:51.219Z",
-      "lastSeen": "2026-12-15T15:25:51.219Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "5a09b66dad39",
-      "game": "umamusume",
-      "server": "kr",
-      "type": "banner",
-      "title": "토센 조던(할로윈) 픽업",
-      "description": "할로윈 의상 버전의 토센 조던 픽업 가챠가 진행됩니다.",
-      "start": "2027-01-28T15:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.75,
-      "status": "predicted",
-      "basis": "futuresight",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "[우마무스메] 미래시 가이드 - 무소과금(26.12.13)",
-          "url": "https://swallow91.tistory.com/502"
-        }
-      ],
-      "characters": [
-        "토센 조던(할로윈)"
-      ],
-      "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 2,
-      "history": [],
-      "community": {
-        "posts": 3,
-        "authors": 3,
-        "recommended": 0,
-        "reliable": 0,
-        "sites": [
-          "dcinside"
-        ],
-        "by": {
-          "dcinside": {
-            "posts": 3,
-            "authors": 3
-          }
-        },
-        "at": "2026-12-17T01:47:21.879Z"
-      }
-    },
-    {
-      "id": "606dd87078dc",
-      "game": "endfield",
-      "server": "kr",
-      "type": "banner",
-      "title": "질베르타 기원",
-      "description": "2027년 2월 7일부터 2월 24일까지 진행되는 질베르타 복각 픽업 배너.",
-      "start": "2027-02-06T16:00:00.000Z",
-      "end": "2027-02-24T16:00:00.000Z",
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": true,
-      "sources": [
-        {
-          "title": "픽업 일정 정리 - 명일방주 엔드필드 채널 - 아카라이브",
-          "url": "https://arca.live/b/akendfield/159788011"
-        }
-      ],
-      "characters": [
-        "질베르타"
-      ],
-      "firstSeen": "2026-12-15T15:25:51.219Z",
-      "lastSeen": "2026-12-15T15:25:51.219Z",
-      "seenCount": 1,
-      "history": []
-    },
-    {
-      "id": "149728d64229",
-      "game": "endfield",
-      "server": "kr",
-      "type": "banner",
-      "title": "이본 기원",
-      "description": "2027년 2월 24일부터 다음 버전 업데이트까지 진행되는 이본 신규 픽업 배너.",
-      "start": "2027-02-23T16:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "unverified",
-      "basis": "community",
-      "major": false,
-      "rerun": false,
-      "sources": [
-        {
-          "title": "픽업 일정 정리 - 명일방주 엔드필드 채널 - 아카라이브",
-          "url": "https://arca.live/b/akendfield/159788011"
-        }
-      ],
-      "characters": [
-        "이본"
-      ],
-      "firstSeen": "2026-12-15T15:25:51.219Z",
-      "lastSeen": "2026-12-15T15:25:51.219Z",
-      "seenCount": 1,
       "history": []
     }
   ]
