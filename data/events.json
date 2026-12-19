@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:02:29.257Z",
+  "updatedAt": "2026-12-19T00:45:23.133Z",
   "events": [
     {
       "id": "0ce40d1a53e3",
@@ -7300,8 +7300,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 37,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 38,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -7454,8 +7454,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 49,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 50,
       "history": [
         {
           "at": "2026-11-22T17:10:58.255Z",
@@ -7464,12 +7464,12 @@
         }
       ],
       "aka": [
-        "케르 픽업 - 「모루, 배낭, 그리고 벌꿀」",
         "케르 픽업 「모루, 배낭, 그리고 벌꿀」",
         "명일방주: 엔드필드 - 「모루, 배낭, 그리고 벌꿀」 케르 픽업",
         "케르 신규 픽업 (모루, 배낭, 그리고 벌꿀)",
         "모루, 배낭, 그리고 벌꿀 - 케르",
-        "모루, 배낭, 그리고 벌꿀 (케르 픽업)"
+        "모루, 배낭, 그리고 벌꿀 (케르 픽업)",
+        "「모루, 배낭, 그리고 벌꿀」 케르 픽업"
       ],
       "characters": [
         "케르"
@@ -8529,14 +8529,14 @@
       "game": "zzz",
       "server": "kr",
       "type": "update",
-      "title": "3.4 버전 「긴 나날의 끝자락」",
-      "description": "젠레스 존 제로 3.4 버전으로 붕괴: 스타레일 콜라보와 신규 에이전트가 추가됩니다.",
+      "title": "3.4 버전 「긴 나날의 끝자락」 업데이트",
+      "description": "신규 에이전트 태양을 가져온 자, 카프카, 로빈이 추가되며 붕괴: 스타레일과의 콜라보레이션이 진행되는 3.4 버전 업데이트입니다.",
       "start": "2026-12-02T03:00:00.000Z",
       "end": "2027-01-12T22:00:00.000Z",
       "allDay": false,
       "confidence": 0.95,
       "status": "confirmed",
-      "basis": "community",
+      "basis": "official",
       "major": false,
       "rerun": false,
       "sources": [
@@ -8574,8 +8574,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 37,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 38,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8594,10 +8594,10 @@
       "game": "zzz",
       "server": "kr",
       "type": "banner",
-      "title": "3.4 특별한 손님 콜라보 에이전트 「로빈」 무료 배포 및 픽업",
-      "description": "3.4 버전 스타레일 콜라보레이션 특별한 손님으로 로빈 픽업이 진행됩니다.",
+      "title": "로빈 픽업 (빛에 실린 맑은 선율)",
+      "description": "붕괴: 스타레일 콜라보 S급 에이전트 로빈의 독점 채널 변조가 진행됩니다.",
       "start": "2026-12-02T03:00:00.000Z",
-      "end": "2027-02-23T21:59:00.000Z",
+      "end": "2027-01-12T06:59:00.000Z",
       "allDay": false,
       "confidence": 0.95,
       "status": "confirmed",
@@ -8639,8 +8639,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 48,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 49,
       "history": [
         {
           "at": "2026-11-28T17:35:18.574Z",
@@ -8651,6 +8651,11 @@
           "at": "2026-11-29T02:05:44.400Z",
           "start": "2026-12-02T04:00:00.000Z",
           "end": "2027-02-23T22:59:00.000Z"
+        },
+        {
+          "at": "2026-12-19T00:30:54.488Z",
+          "start": "2026-12-02T03:00:00.000Z",
+          "end": "2027-02-23T21:59:00.000Z"
         }
       ],
       "aka": [
@@ -8670,8 +8675,8 @@
       "game": "zzz",
       "server": "kr",
       "type": "banner",
-      "title": "태양을 가져온 자 기원 (밤을 태워 피운 낮)",
-      "description": "3.4 버전 상반기 신규 S급 에이전트 선브링어(태양을 가져온 자) 픽업 배너가 시작됩니다.",
+      "title": "태양을 가져온 자 픽업 (밤을 태워 이룬 낮)",
+      "description": "S급 에이전트 태양을 가져온 자의 독점 채널 변조가 진행됩니다.",
       "start": "2026-12-02T03:00:00.000Z",
       "end": "2027-01-12T06:59:00.000Z",
       "allDay": false,
@@ -8703,8 +8708,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 51,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 52,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -8743,6 +8748,36 @@
       "characters": [
         "태양을 가져온 자"
       ]
+    },
+    {
+      "id": "a4fdbd703598",
+      "game": "zzz",
+      "server": "kr",
+      "type": "event",
+      "title": "붕괴: 스타레일 콜라보 및 S급 에이전트 로빈 무료 지급",
+      "description": "3.4 버전 업데이트를 기념하여 모든 유저에게 S급 콜라보 에이전트 로빈을 무료로 지급합니다.",
+      "start": "2026-12-02T03:00:00.000Z",
+      "end": "2027-02-24T14:59:59.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "〈젠레스 존 제로〉 공식 홈페이지 - HoYoverse",
+          "url": "https://zenless.hoyoverse.com/ko-kr/main"
+        },
+        {
+          "title": "3.3 버전 「다시 하늘을 향해」 업데이트 공지 |〈젠레스 존 제로 ...",
+          "url": "https://zenless.hoyoverse.com/ko-kr/news/166963"
+        }
+      ],
+      "firstSeen": "2026-12-19T00:30:54.488Z",
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 1,
+      "history": []
     },
     {
       "id": "506c716d7594",
@@ -9015,8 +9050,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 19,
       "history": []
     },
     {
@@ -9562,8 +9597,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 39,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 40,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -9620,8 +9655,8 @@
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 8,
       "history": [
         {
           "at": "2026-12-11T00:30:15.339Z",
@@ -9635,7 +9670,8 @@
       "aka": [
         "브리드 : 사일런트 트랙 픽업 복각",
         "브리드 : 사일런트 트랙 픽업",
-        "브리드 픽업"
+        "브리드 픽업",
+        "브리드(사일런트 트랙) 복각 픽업 모집"
       ]
     },
     {
@@ -9680,8 +9716,8 @@
         }
       ],
       "firstSeen": "2026-12-01T09:56:41.428Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 9,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 10,
       "history": [
         {
           "at": "2026-12-11T00:30:15.339Z",
@@ -9695,7 +9731,8 @@
       "aka": [
         "픽업 모집 (재합류) - 디젤 : 윈터 스위츠",
         "디젤 : 윈터 스위츠 픽업",
-        "디젤 픽업"
+        "디젤 픽업",
+        "디젤(윈터 스위츠) 복각 픽업 모집"
       ]
     },
     {
@@ -10032,8 +10069,8 @@
         }
       ],
       "firstSeen": "2026-11-25T04:13:00.420Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 29,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 30,
       "history": []
     },
     {
@@ -10070,8 +10107,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 48,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 49,
       "history": [
         {
           "at": "2026-12-17T01:47:21.879Z",
@@ -10173,8 +10210,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 41,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 42,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10261,8 +10298,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 40,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 41,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10505,8 +10542,8 @@
         }
       ],
       "firstSeen": "2026-11-28T17:35:18.574Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-11-29T02:05:44.400Z",
@@ -10522,7 +10559,6 @@
         "키리 : 블라인드 루돌프 픽업 모집",
         "Pick Up 모집 - 키리 : 블라인드 루돌프",
         "키리(블라인드 루돌프) 픽업 모집",
-        "키리 : 블라인드 루돌프 픽업",
         "키리 픽업"
       ]
     },
@@ -10556,8 +10592,8 @@
         }
       ],
       "firstSeen": "2026-12-08T07:07:17.793Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 25,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 26,
       "history": [
         {
           "at": "2026-12-08T21:24:17.146Z",
@@ -10566,12 +10602,12 @@
         }
       ],
       "aka": [
-        "뫼르소 & 이스마엘 특정 추출 (흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘)",
         "뫼르소·싱클레어 신규 인격 특정 추출 배너",
         "흑수 - 사 필두 뫼르소·오혈읍루 이스마엘 기원",
         "흑수 – 사 필두 뫼르소 / 오혈읍루 이스마엘",
         "흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘",
-        "특정 추출 – 사 필두 뫼르소·오혈읍루 이스마엘"
+        "특정 추출 – 사 필두 뫼르소·오혈읍루 이스마엘",
+        "흑수 - 사 필두 뫼르소 / 오혈읍루 이스마엘 특정 추출"
       ],
       "characters": [
         "뫼르소",
@@ -10600,16 +10636,16 @@
         }
       ],
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 18,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 19,
       "history": [],
       "aka": [
-        "파우스트 특정 추출 픽업",
         "특정 추출: 파우스트",
         "파우스트 특정 추출",
         "파우스트 기원",
         "특정 추출 – 파우스트",
-        "파우스트"
+        "파우스트",
+        "특정 추출 파우스트"
       ],
       "characters": [
         "파우스트"
@@ -10683,16 +10719,16 @@
       "game": "limbus",
       "server": "kr",
       "type": "banner",
-      "title": "홍원 특정 추출",
-      "description": "절차탁춘 복각과 맞추어 홍원 조직 관련 인격의 등장 확률이 상승하는 특정 추출 배너입니다.",
+      "title": "특정 추출 홍원",
+      "description": "홍원 특정 추출 진행",
       "start": "2026-12-10T03:00:00.000Z",
       "end": "2026-12-24T01:00:00.000Z",
       "allDay": false,
-      "confidence": 0.8,
+      "confidence": 0.9,
       "status": "unverified",
-      "basis": "community",
+      "basis": "official",
       "major": false,
-      "rerun": true,
+      "rerun": false,
       "sources": [
         {
           "title": "림버스 컴퍼니 픽업·이벤트 일정 | 픽업캘린더",
@@ -10704,8 +10740,8 @@
         }
       ],
       "firstSeen": "2026-12-14T00:58:05.543Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 5,
       "history": [],
       "aka": [
         "특정 추출 – 홍원",
@@ -11430,8 +11466,8 @@
         }
       ],
       "firstSeen": "2026-11-25T06:22:24.261Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 24,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 25,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -11505,8 +11541,8 @@
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 78,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 80,
       "history": [
         {
           "at": "2026-12-13T01:13:03.678Z",
@@ -11593,8 +11629,8 @@
         }
       ],
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 10,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 11,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11603,12 +11639,12 @@
         }
       ],
       "aka": [
-        "로시 픽업",
         "로시 복각 픽업 - 「붉은색의 진주」",
         "로시 복각 픽업",
         "로시 (재구축) 픽업",
         "로시 픽업 (재구축)",
-        "붉은색의 진주 - 로시"
+        "붉은색의 진주 - 로시",
+        "「붉은색의 진주」 로시 복각 픽업"
       ],
       "characters": [
         "로시"
@@ -11706,8 +11742,8 @@
         }
       ],
       "firstSeen": "2026-12-17T15:49:57.969Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 4,
       "history": []
     },
     {
@@ -11715,7 +11751,7 @@
       "game": "arknights",
       "server": "kr",
       "type": "event",
-      "title": "통합 전략 침몰자의 블랙 플로우 탄생 이야기",
+      "title": "통합 전략 '침몰자의 블랙 플로우' 탄생 이야기 웹 이벤트",
       "description": "통합 전략 '침몰자의 블랙 플로우' 이벤트 페이지에서 진행되는 탄생 이야기 이벤트입니다.",
       "start": "2026-12-16T15:00:00.000Z",
       "end": "2027-01-06T07:00:00.000Z",
@@ -11732,8 +11768,8 @@
         }
       ],
       "firstSeen": "2026-12-17T15:49:57.969Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -11926,8 +11962,8 @@
         }
       ],
       "firstSeen": "2026-12-14T09:31:18.272Z",
-      "lastSeen": "2026-12-18T15:47:21.675Z",
-      "seenCount": 8,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 9,
       "history": [],
       "rewards": [
         {
@@ -11966,8 +12002,8 @@
         "페드로"
       ],
       "firstSeen": "2026-12-15T06:42:30.269Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 7,
       "history": [
         {
           "at": "2026-12-16T04:21:04.613Z",
@@ -11977,7 +12013,8 @@
       ],
       "aka": [
         "이벤트 헤드헌팅 '확정적 혼돈' (아프리사, 페드로)",
-        "이벤트 헤드헌팅 확정적 혼돈"
+        "이벤트 헤드헌팅 확정적 혼돈",
+        "아프리사·페드로 픽업 헤드헌팅 '확정적 혼돈'"
       ]
     },
     {
@@ -12154,8 +12191,8 @@
         }
       ],
       "firstSeen": "2026-12-15T06:42:30.269Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 7,
       "history": []
     },
     {
@@ -12180,8 +12217,8 @@
         }
       ],
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 34,
       "history": []
     },
     {
@@ -12219,11 +12256,11 @@
             "authors": 14
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
+        "at": "2026-12-19T00:30:54.488Z"
       },
       "firstSeen": "2026-12-08T21:24:17.146Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 7,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 8,
       "history": [],
       "aka": [
         "카스미(수영복) 픽업 모집"
@@ -12257,8 +12294,8 @@
         "세이아(수영복)"
       ],
       "community": {
-        "posts": 12,
-        "authors": 10,
+        "posts": 11,
+        "authors": 11,
         "recommended": 2,
         "reliable": 0,
         "sites": [
@@ -12266,16 +12303,19 @@
         ],
         "by": {
           "dcinside": {
-            "posts": 12,
-            "authors": 10
+            "posts": 11,
+            "authors": 11
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
+        "at": "2026-12-19T00:30:54.488Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 4,
-      "history": []
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 5,
+      "history": [],
+      "aka": [
+        "세이아(수영복) 복각 픽업 모집"
+      ]
     },
     {
       "id": "6a131352bfa6",
@@ -12302,25 +12342,28 @@
         "하스미(수영복)"
       ],
       "community": {
-        "posts": 9,
-        "authors": 8,
-        "recommended": 2,
+        "posts": 12,
+        "authors": 10,
+        "recommended": 3,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 9,
-            "authors": 8
+            "posts": 12,
+            "authors": 10
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
+        "at": "2026-12-19T00:30:54.488Z"
       },
       "firstSeen": "2026-12-13T01:13:03.678Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 4,
-      "history": []
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 5,
+      "history": [],
+      "aka": [
+        "하스미(수영복) 복각 픽업 모집"
+      ]
     },
     {
       "id": "19dae622cf11",
@@ -12347,25 +12390,28 @@
         "모에(수영복)"
       ],
       "firstSeen": "2026-12-13T01:13:03.678Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 4,
       "history": [],
       "community": {
-        "posts": 13,
-        "authors": 12,
-        "recommended": 0,
+        "posts": 15,
+        "authors": 13,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
         ],
         "by": {
           "dcinside": {
-            "posts": 13,
-            "authors": 12
+            "posts": 15,
+            "authors": 13
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
-      }
+        "at": "2026-12-19T00:30:54.488Z"
+      },
+      "aka": [
+        "모에(수영복) 복각 픽업 모집"
+      ]
     },
     {
       "id": "11568da0a4da",
@@ -12392,8 +12438,8 @@
         "후부키(수영복)"
       ],
       "firstSeen": "2026-12-13T01:13:03.678Z",
-      "lastSeen": "2026-12-16T04:21:04.613Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 4,
       "history": [],
       "community": {
         "posts": 8,
@@ -12409,8 +12455,11 @@
             "authors": 5
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
-      }
+        "at": "2026-12-19T00:30:54.488Z"
+      },
+      "aka": [
+        "후부키(수영복) 복각 픽업 모집"
+      ]
     },
     {
       "id": "a602a918e30c",
@@ -12464,6 +12513,38 @@
       "firstSeen": "2026-11-25T09:51:07.031Z",
       "lastSeen": "2026-12-18T15:47:21.675Z",
       "seenCount": 16,
+      "history": []
+    },
+    {
+      "id": "d07cc345084f",
+      "game": "bluearchive",
+      "server": "kr",
+      "type": "maintenance",
+      "title": "12/22 업데이트 정기점검",
+      "description": "정기 업데이트 점검으로, 점검 시간 동안 게임 접속이 불가하며 점검 보상으로 청휘석 480개가 지급됩니다.",
+      "start": "2026-12-22T02:00:00.000Z",
+      "end": "2026-12-22T06:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "블루 아카이브 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/bluearchive/"
+        }
+      ],
+      "rewards": [
+        {
+          "currency": "청휘석",
+          "amount": 480
+        }
+      ],
+      "firstSeen": "2026-12-19T00:30:54.488Z",
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -12708,6 +12789,36 @@
       "history": []
     },
     {
+      "id": "b00e2cf234fd",
+      "game": "limbus",
+      "server": "kr",
+      "type": "banner",
+      "title": "오트쿠튀르:: 르누아르 B2F 염색실 이스마엘 / 특별 편성 : 크리스마스의 노동 돈키호테",
+      "description": "오트쿠튀르:: 르누아르 B2F 염색실 이스마엘 및 특별 편성 크리스마스의 노동 돈키호테 확정 픽업",
+      "start": "2026-12-24T03:00:00.000Z",
+      "end": "2027-01-07T01:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "픽업캘린더",
+          "url": "https://www.pickupcal.com/games/limbus/"
+        }
+      ],
+      "characters": [
+        "이스마엘",
+        "돈키호테"
+      ],
+      "firstSeen": "2026-12-19T00:30:54.488Z",
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "740eb87ecf71",
       "game": "endfield",
       "server": "kr",
@@ -12776,6 +12887,32 @@
       ],
       "firstSeen": "2026-12-11T00:30:15.339Z",
       "lastSeen": "2026-12-11T00:30:15.339Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "9a072152c5d3",
+      "game": "nikke",
+      "server": "kr",
+      "type": "livestream",
+      "title": "새해 기념 특별 방송",
+      "description": "승리의 여신: 니케 공식 채널을 통해 새해 기념 특별 방송이 송출됩니다.",
+      "start": "2026-12-27T09:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "confidence": 0.85,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "니케 픽업 일정: 브래디 : 산타 슈톨렌 +3 ~12/24 | GAGETHER",
+          "url": "https://gagether.wiki/ko/games/nikke"
+        }
+      ],
+      "firstSeen": "2026-12-19T00:30:54.488Z",
+      "lastSeen": "2026-12-19T00:30:54.488Z",
       "seenCount": 1,
       "history": []
     },
@@ -12907,8 +13044,8 @@
         }
       ],
       "firstSeen": "2026-12-14T00:58:05.543Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 3,
       "history": [
         {
           "at": "2026-12-17T01:47:21.879Z",
@@ -12948,18 +13085,44 @@
       "history": []
     },
     {
+      "id": "a437f145c943",
+      "game": "zzz",
+      "server": "kr",
+      "type": "livestream",
+      "title": "3.5 버전 특별 방송",
+      "description": "3.5 버전을 소개하는 공식 특별 방송이 진행될 것으로 예상되는 날짜입니다.",
+      "start": "2026-12-31T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.5,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "젠레스 존 제로 픽업 일정 | 픽업지지",
+          "url": "https://pickupgg.com/game/zzz"
+        }
+      ],
+      "firstSeen": "2026-12-19T00:30:54.488Z",
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "558f48b62946",
       "game": "zzz",
       "server": "kr",
       "type": "banner",
-      "title": "카프카 독점 채널",
-      "description": "붕괴: 스타레일 컬래버레이션 신규 S급 에이전트 카프카의 독점 채널 픽업 배너입니다.",
+      "title": "카프카 픽업 (종막을 향한 야상곡)",
+      "description": "붕괴: 스타레일 콜라보 S급 에이전트 카프카의 독점 채널 변조가 진행됩니다.",
       "start": "2027-01-01T04:00:00.000Z",
       "end": "2027-01-21T06:59:00.000Z",
       "allDay": false,
-      "confidence": 0.9,
+      "confidence": 0.95,
       "status": "confirmed",
-      "basis": "community",
+      "basis": "official",
       "major": false,
       "rerun": false,
       "sources": [
@@ -12993,8 +13156,8 @@
         }
       ],
       "firstSeen": "2026-11-22T17:10:58.255Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 42,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 43,
       "history": [],
       "characters": [
         "카프카"
@@ -13046,8 +13209,8 @@
         }
       ],
       "firstSeen": "2026-11-23T01:44:55.939Z",
-      "lastSeen": "2026-12-17T15:49:57.969Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 34,
       "history": [],
       "aka": [
         "고결한 백리향의 맹세 - 앨리스",
@@ -13088,7 +13251,7 @@
       "community": {
         "posts": 10,
         "authors": 9,
-        "recommended": 0,
+        "recommended": 1,
         "reliable": 0,
         "sites": [
           "dcinside"
@@ -13099,7 +13262,7 @@
             "authors": 9
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
+        "at": "2026-12-19T00:30:54.488Z"
       },
       "firstSeen": "2026-12-11T00:30:15.339Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -13144,7 +13307,7 @@
             "authors": 2
           }
         },
-        "at": "2026-12-18T15:47:21.675Z"
+        "at": "2026-12-19T00:30:54.488Z"
       },
       "firstSeen": "2026-12-11T00:30:15.339Z",
       "lastSeen": "2026-12-16T04:21:04.613Z",
@@ -13202,8 +13365,8 @@
         "바르카"
       ],
       "firstSeen": "2026-12-17T01:47:21.879Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -13231,8 +13394,8 @@
         "니콜"
       ],
       "firstSeen": "2026-12-17T01:47:21.879Z",
-      "lastSeen": "2026-12-17T01:47:21.879Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-19T00:30:54.488Z",
+      "seenCount": 2,
       "history": []
     },
     {
