@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-12-19T14:59:57.751Z",
+  "startedAt": "2026-12-19T23:52:46.069Z",
   "model": "gemini:gemini-3.5-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
@@ -17,7 +17,7 @@
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -26,13 +26,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 30,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 10,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 2
       }
     },
     {
@@ -45,12 +45,12 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 19,
+            "results": 20,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 10,
+            "results": 19,
             "errors": []
           },
           "duckduckgo": {
@@ -61,7 +61,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 17,
+        "irrelevant": 6,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -71,63 +71,63 @@
     {
       "game": "zzz",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 19,
+            "results": 17,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
             "ok": 2,
             "results": 20,
-            "errors": []
-          }
-        },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 11,
-        "newsResolved": 6,
-        "official": 0,
-        "results": 25,
-        "pages": 3
-      }
-    },
-    {
-      "game": "bluearchive",
-      "server": "kr",
-      "found": 7,
-      "accepted": 7,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 3,
-            "results": 20,
-            "errors": []
-          },
-          "bing": {
-            "ok": 3,
-            "results": 25,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 3,
-            "results": 27,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 12,
+        "irrelevant": 13,
+        "newsResolved": 6,
+        "official": 0,
+        "results": 25,
+        "pages": 4
+      }
+    },
+    {
+      "game": "bluearchive",
+      "server": "kr",
+      "found": 10,
+      "accepted": 10,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 3,
+            "results": 21,
+            "errors": []
+          },
+          "bing": {
+            "ok": 3,
+            "results": 27,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 3,
+            "results": 26,
+            "errors": []
+          }
+        },
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 11,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -143,15 +143,13 @@
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 1,
-            "results": 5,
-            "errors": [
-              "승리의 여신 니케 업데이트 이벤트: HTTP 429"
-            ]
+            "ok": 2,
+            "results": 19,
+            "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 8,
+            "results": 19,
             "errors": []
           },
           "duckduckgo": {
@@ -160,20 +158,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
+        "pagesFetched": 4,
+        "pageErrors": 2,
         "irrelevant": 2,
-        "newsResolved": 5,
+        "newsResolved": 6,
         "official": 0,
-        "results": 24,
-        "pages": 3
+        "results": 25,
+        "pages": 4
       }
     },
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -184,22 +182,22 @@
           },
           "bing": {
             "ok": 3,
-            "results": 9,
+            "results": 17,
             "errors": []
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 28,
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 9,
-        "newsResolved": 0,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 19,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 5
       }
     },
     {
@@ -217,21 +215,21 @@
           },
           "bing": {
             "ok": 3,
-            "results": 19,
+            "results": 29,
             "errors": []
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 29,
+            "results": 30,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 4,
+        "irrelevant": 3,
         "newsResolved": 0,
         "official": 15,
-        "results": 22,
+        "results": 18,
         "pages": 19
       }
     },
@@ -250,7 +248,7 @@
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -259,20 +257,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 33,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 13,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 2,
+      "accepted": 2,
       "rejected": [],
       "search": {
         "providers": {
@@ -283,7 +281,7 @@
           },
           "bing": {
             "ok": 2,
-            "results": 0,
+            "results": 10,
             "errors": []
           },
           "duckduckgo": {
@@ -292,20 +290,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 2,
-        "pageErrors": 4,
+        "pagesFetched": 3,
+        "pageErrors": 3,
         "irrelevant": 14,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 2
+        "pages": 3
       }
     },
     {
       "game": "limbus",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -321,13 +319,13 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 29,
+            "results": 27,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 9,
+        "irrelevant": 10,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -345,17 +343,17 @@
         "하스미",
         "모에",
         "후부키",
-        "안나"
+        "이치카"
       ],
-      "posts": 122,
-      "attached": 7,
+      "posts": 126,
+      "attached": 10,
       "errors": []
     },
     {
       "game": "umamusume",
       "gallery": "umamusu",
       "searched": [],
-      "posts": 56,
+      "posts": 57,
       "attached": 0,
       "errors": []
     },
@@ -368,15 +366,15 @@
       "errors": []
     }
   ],
-  "apiCalls": 13,
+  "apiCalls": 10,
   "modelNotes": [
     "후보 모델: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 5,
-    "updated": 12,
-    "unchanged": 33
+    "added": 1,
+    "updated": 13,
+    "unchanged": 36
   },
-  "finishedAt": "2026-12-19T15:03:52.029Z"
+  "finishedAt": "2026-12-19T23:55:50.693Z"
 }
