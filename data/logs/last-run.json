@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-12-19T23:52:46.069Z",
+  "startedAt": "2026-12-20T15:15:57.360Z",
   "model": "gemini:gemini-3.5-flash-lite",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -17,7 +17,7 @@
           },
           "bing": {
             "ok": 2,
-            "results": 20,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
@@ -26,13 +26,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 2,
-        "pageErrors": 4,
-        "irrelevant": 10,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 9,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 2
+        "pages": 3
       }
     },
     {
@@ -45,12 +45,12 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 20,
+            "results": 16,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 19,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
@@ -61,7 +61,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 6,
+        "irrelevant": 29,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -78,27 +78,27 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 17,
+            "results": 20,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 20,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 20,
+            "results": 19,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 13,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 21,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 3
       }
     },
     {
@@ -116,7 +116,7 @@
           },
           "bing": {
             "ok": 3,
-            "results": 27,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
@@ -127,7 +127,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 11,
+        "irrelevant": 19,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -144,111 +144,12 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 19,
+            "results": 18,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 19,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          }
-        },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 2,
-        "newsResolved": 6,
-        "official": 0,
-        "results": 25,
-        "pages": 4
-      }
-    },
-    {
-      "game": "umamusume",
-      "server": "kr",
-      "found": 4,
-      "accepted": 4,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 3,
-            "results": 7,
-            "errors": []
-          },
-          "bing": {
-            "ok": 3,
-            "results": 17,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 3,
-            "results": 28,
-            "errors": []
-          }
-        },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 19,
-        "newsResolved": 6,
-        "official": 0,
-        "results": 25,
-        "pages": 5
-      }
-    },
-    {
-      "game": "arknights",
-      "server": "kr",
-      "found": 4,
-      "accepted": 4,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 3,
             "results": 0,
-            "errors": []
-          },
-          "bing": {
-            "ok": 3,
-            "results": 29,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 3,
-            "results": 30,
-            "errors": []
-          }
-        },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 3,
-        "newsResolved": 0,
-        "official": 15,
-        "results": 18,
-        "pages": 19
-      }
-    },
-    {
-      "game": "endfield",
-      "server": "kr",
-      "found": 3,
-      "accepted": 3,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 2,
-            "results": 17,
-            "errors": []
-          },
-          "bing": {
-            "ok": 2,
-            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -260,14 +161,14 @@
         "pagesFetched": 5,
         "pageErrors": 1,
         "irrelevant": 13,
-        "newsResolved": 0,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
         "pages": 5
       }
     },
     {
-      "game": "wuwa",
+      "game": "umamusume",
       "server": "kr",
       "found": 2,
       "accepted": 2,
@@ -275,13 +176,112 @@
       "search": {
         "providers": {
           "googleNews": {
+            "ok": 3,
+            "results": 7,
+            "errors": []
+          },
+          "bing": {
+            "ok": 3,
+            "results": 0,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 3,
+            "results": 28,
+            "errors": []
+          }
+        },
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 4,
+        "newsResolved": 6,
+        "official": 0,
+        "results": 25,
+        "pages": 5
+      }
+    },
+    {
+      "game": "arknights",
+      "server": "kr",
+      "found": 3,
+      "accepted": 3,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 3,
+            "results": 0,
+            "errors": []
+          },
+          "bing": {
+            "ok": 3,
+            "results": 0,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 3,
+            "results": 30,
+            "errors": []
+          }
+        },
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 20,
+        "newsResolved": 0,
+        "official": 15,
+        "results": 18,
+        "pages": 19
+      }
+    },
+    {
+      "game": "endfield",
+      "server": "kr",
+      "found": 1,
+      "accepted": 1,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
             "ok": 2,
-            "results": 20,
+            "results": 17,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 10,
+            "results": 0,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 2,
+            "results": 20,
+            "errors": []
+          }
+        },
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 23,
+        "newsResolved": 0,
+        "official": 0,
+        "results": 25,
+        "pages": 4
+      }
+    },
+    {
+      "game": "wuwa",
+      "server": "kr",
+      "found": 1,
+      "accepted": 1,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 2,
+            "results": 21,
+            "errors": []
+          },
+          "bing": {
+            "ok": 2,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
@@ -292,7 +292,7 @@
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 14,
+        "irrelevant": 24,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -314,7 +314,7 @@
           },
           "bing": {
             "ok": 3,
-            "results": 30,
+            "results": 0,
             "errors": []
           },
           "duckduckgo": {
@@ -323,13 +323,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 10,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 29,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 3
       }
     }
   ],
@@ -345,15 +345,15 @@
         "후부키",
         "이치카"
       ],
-      "posts": 126,
-      "attached": 10,
+      "posts": 154,
+      "attached": 12,
       "errors": []
     },
     {
       "game": "umamusume",
       "gallery": "umamusu",
       "searched": [],
-      "posts": 57,
+      "posts": 59,
       "attached": 0,
       "errors": []
     },
@@ -366,15 +366,15 @@
       "errors": []
     }
   ],
-  "apiCalls": 10,
+  "apiCalls": 12,
   "modelNotes": [
     "후보 모델: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ],
   "quotaStop": null,
   "stats": {
     "added": 1,
-    "updated": 13,
-    "unchanged": 36
+    "updated": 6,
+    "unchanged": 34
   },
-  "finishedAt": "2026-12-19T23:55:50.693Z"
+  "finishedAt": "2026-12-20T15:19:32.596Z"
 }
