@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-20T15:15:57.360Z",
+  "startedAt": "2026-12-21T00:24:38.486Z",
   "model": "gemini:gemini-3.5-flash-lite",
   "runs": [
     {
@@ -12,7 +12,7 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 13,
+            "results": 11,
             "errors": []
           },
           "bing": {
@@ -26,26 +26,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 9,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 30,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 2
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 8,
-      "accepted": 8,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 16,
+            "results": 19,
             "errors": []
           },
           "bing": {
@@ -61,7 +61,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 29,
+        "irrelevant": 27,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -78,7 +78,7 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 20,
+            "results": 19,
             "errors": []
           },
           "bing": {
@@ -88,13 +88,13 @@
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 19,
+            "results": 20,
             "errors": []
           }
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 21,
+        "irrelevant": 31,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -121,13 +121,13 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 26,
+            "results": 27,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 19,
+        "irrelevant": 37,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -137,14 +137,14 @@
     {
       "game": "nikke",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 1,
+      "accepted": 1,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 18,
+            "results": 17,
             "errors": []
           },
           "bing": {
@@ -158,20 +158,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
+        "pagesFetched": 4,
+        "pageErrors": 2,
         "irrelevant": 13,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 5
+        "pages": 4
       }
     },
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 2,
-      "accepted": 2,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
@@ -191,20 +191,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 5,
-        "pageErrors": 1,
-        "irrelevant": 4,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 34,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 5
+        "pages": 3
       }
     },
     {
       "game": "arknights",
       "server": "kr",
-      "found": 3,
-      "accepted": 3,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
@@ -226,18 +226,18 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 20,
+        "irrelevant": 22,
         "newsResolved": 0,
         "official": 15,
-        "results": 18,
+        "results": 17,
         "pages": 19
       }
     },
     {
       "game": "endfield",
       "server": "kr",
-      "found": 1,
-      "accepted": 1,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -276,7 +276,7 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 21,
+            "results": 19,
             "errors": []
           },
           "bing": {
@@ -290,13 +290,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 24,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 5,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 2
       }
     },
     {
@@ -323,13 +323,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
+        "pagesFetched": 4,
+        "pageErrors": 2,
         "irrelevant": 29,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 4
       }
     }
   ],
@@ -345,7 +345,7 @@
         "후부키",
         "이치카"
       ],
-      "posts": 154,
+      "posts": 155,
       "attached": 12,
       "errors": []
     },
@@ -366,15 +366,15 @@
       "errors": []
     }
   ],
-  "apiCalls": 12,
+  "apiCalls": 10,
   "modelNotes": [
     "후보 모델: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 1,
-    "updated": 6,
-    "unchanged": 34
+    "added": 0,
+    "updated": 9,
+    "unchanged": 33
   },
-  "finishedAt": "2026-12-20T15:19:32.596Z"
+  "finishedAt": "2026-12-21T00:27:45.693Z"
 }
