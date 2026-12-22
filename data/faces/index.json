@@ -557,6 +557,11 @@
    "name": "골드 시티",
    "source": "GameTora·pretty-derby (이름: umamusumedb)"
   },
+  "뒤랑달": {
+   "file": "umamusume/1121.png",
+   "name": "뒤랑달",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
   "라인크라프트": {
    "file": "umamusume/1109.png",
    "name": "라인 크라프트",
@@ -627,6 +632,11 @@
    "name": "카와카미 프린세스",
    "source": "GameTora·pretty-derby (이름: umamusumedb)"
   },
+  "칼스톤라이트오": {
+   "file": "umamusume/1120.png",
+   "name": "칼스톤 라이트 오",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
   "케이에스미라클": {
    "file": "umamusume/1093.png",
    "name": "케이에스 미라클",
@@ -650,6 +660,11 @@
   "후사이치판도라": {
    "file": "umamusume/1113.png",
    "name": "후사이치 판도라",
+   "source": "GameTora·pretty-derby (이름: umamusumedb)"
+  },
+  "히시미라클": {
+   "file": "umamusume/1106.png",
+   "name": "히시 미라클",
    "source": "GameTora·pretty-derby (이름: umamusumedb)"
   },
   "히시아케보노": {
@@ -850,8 +865,8 @@
    "창해에서": "2026-12-21T19:05:30.260Z",
    "맺은": "2026-12-21T19:05:30.260Z",
    "진주": "2026-12-21T19:05:30.260Z",
-   "엘렌": "2026-12-19T15:03:52.364Z",
-   "아스트라야오": "2026-12-19T15:03:52.364Z",
+   "엘렌": "2026-12-22T17:04:24.514Z",
+   "아스트라야오": "2026-12-22T17:04:24.514Z",
    "서머레토": "2026-12-16T19:37:21.723Z"
   },
   "endfield": {
