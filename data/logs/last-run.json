@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-23T01:24:46.236Z",
+  "startedAt": "2026-12-23T16:39:53.319Z",
   "model": "gemini:gemini-3.1-flash-lite-preview",
   "runs": [
     {
@@ -12,7 +12,40 @@
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 10,
+            "results": 9,
+            "errors": []
+          },
+          "bing": {
+            "ok": 2,
+            "results": 0,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 2,
+            "results": 19,
+            "errors": []
+          }
+        },
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 32,
+        "newsResolved": 6,
+        "official": 0,
+        "results": 24,
+        "pages": 2
+      }
+    },
+    {
+      "game": "starrail",
+      "server": "kr",
+      "found": 1,
+      "accepted": 1,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 2,
+            "results": 22,
             "errors": []
           },
           "bing": {
@@ -28,7 +61,7 @@
         },
         "pagesFetched": 2,
         "pageErrors": 4,
-        "irrelevant": 30,
+        "irrelevant": 13,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -36,49 +69,16 @@
       }
     },
     {
-      "game": "starrail",
-      "server": "kr",
-      "found": 4,
-      "accepted": 4,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          },
-          "bing": {
-            "ok": 2,
-            "results": 0,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          }
-        },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 25,
-        "newsResolved": 6,
-        "official": 0,
-        "results": 25,
-        "pages": 3
-      }
-    },
-    {
       "game": "zzz",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 19,
+            "results": 23,
             "errors": []
           },
           "bing": {
@@ -92,26 +92,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 11,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 27,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 4
       }
     },
     {
       "game": "bluearchive",
       "server": "kr",
-      "found": 8,
-      "accepted": 8,
+      "found": 9,
+      "accepted": 9,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 20,
+            "results": 18,
             "errors": []
           },
           "bing": {
@@ -127,7 +127,7 @@
         },
         "pagesFetched": 4,
         "pageErrors": 2,
-        "irrelevant": 15,
+        "irrelevant": 37,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
@@ -158,26 +158,26 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 14,
-        "newsResolved": 6,
+        "pagesFetched": 4,
+        "pageErrors": 2,
+        "irrelevant": 23,
+        "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 4
       }
     },
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 3,
-            "results": 6,
+            "results": 9,
             "errors": []
           },
           "bing": {
@@ -187,17 +187,17 @@
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 29,
+            "results": 27,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 22,
-        "newsResolved": 6,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 38,
+        "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 3
       }
     },
     {
@@ -224,20 +224,53 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 12,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 22,
         "newsResolved": 0,
         "official": 15,
-        "results": 19,
-        "pages": 19
+        "results": 18,
+        "pages": 18
       }
     },
     {
       "game": "endfield",
       "server": "kr",
-      "found": 1,
-      "accepted": 1,
+      "found": 2,
+      "accepted": 2,
+      "rejected": [],
+      "search": {
+        "providers": {
+          "googleNews": {
+            "ok": 2,
+            "results": 19,
+            "errors": []
+          },
+          "bing": {
+            "ok": 2,
+            "results": 0,
+            "errors": []
+          },
+          "duckduckgo": {
+            "ok": 2,
+            "results": 20,
+            "errors": []
+          }
+        },
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 31,
+        "newsResolved": 0,
+        "official": 0,
+        "results": 25,
+        "pages": 5
+      }
+    },
+    {
+      "game": "wuwa",
+      "server": "kr",
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
@@ -253,46 +286,13 @@
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 19,
-            "errors": []
-          }
-        },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 23,
-        "newsResolved": 0,
-        "official": 0,
-        "results": 25,
-        "pages": 4
-      }
-    },
-    {
-      "game": "wuwa",
-      "server": "kr",
-      "found": 1,
-      "accepted": 1,
-      "rejected": [],
-      "search": {
-        "providers": {
-          "googleNews": {
-            "ok": 2,
-            "results": 18,
-            "errors": []
-          },
-          "bing": {
-            "ok": 2,
-            "results": 20,
-            "errors": []
-          },
-          "duckduckgo": {
-            "ok": 2,
             "results": 20,
             "errors": []
           }
         },
         "pagesFetched": 3,
         "pageErrors": 3,
-        "irrelevant": 5,
+        "irrelevant": 14,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -302,8 +302,8 @@
     {
       "game": "limbus",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -323,13 +323,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 17,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 27,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 3
       }
     }
   ],
@@ -337,25 +337,26 @@
     {
       "game": "bluearchive",
       "gallery": "projectmx",
-      "searched": [
-        "이치카"
-      ],
-      "posts": 79,
-      "attached": 1,
+      "searched": [],
+      "posts": 60,
+      "attached": 0,
       "errors": [
-        "view 20142761: HTTP 403",
+        "view 20148809: HTTP 403",
         "view 19958395: HTTP 403"
       ]
     },
     {
       "game": "umamusume",
       "gallery": "umamusu",
-      "searched": [],
-      "posts": 61,
-      "attached": 0,
+      "searched": [
+        "에스푸아르",
+        "시티"
+      ],
+      "posts": 80,
+      "attached": 1,
       "errors": [
-        "view 6351441: HTTP 403",
-        "view 6338151: HTTP 403"
+        "view 6353970: HTTP 403",
+        "view 6353055: HTTP 403"
       ]
     },
     {
@@ -366,19 +367,19 @@
       "attached": 0,
       "errors": [
         "view 6215618: HTTP 403",
-        "view 6214439: HTTP 403"
+        "view 6215911: HTTP 403"
       ]
     }
   ],
-  "apiCalls": 10,
+  "apiCalls": 11,
   "modelNotes": [
     "후보 모델: gemini-3.1-flash-lite-preview, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 6,
-    "updated": 15,
-    "unchanged": 17
+    "added": 10,
+    "updated": 3,
+    "unchanged": 24
   },
-  "finishedAt": "2026-12-23T01:27:29.505Z"
+  "finishedAt": "2026-12-23T16:43:49.123Z"
 }
