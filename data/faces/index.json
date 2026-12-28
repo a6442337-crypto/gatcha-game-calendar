@@ -25,6 +25,11 @@
    "name": "르무엔",
    "source": "ArknightsGameData (한국 서버)"
   },
+  "머드락": {
+   "file": "arknights/char_311_mudrok.png",
+   "name": "머드락",
+   "source": "ArknightsGameData (한국 서버)"
+  },
   "미즈키": {
    "file": "arknights/char_437_mizuki.png",
    "name": "미즈키",
@@ -193,6 +198,11 @@
   "플린트": {
    "file": "arknights/char_415_flint.png",
    "name": "플린트",
+   "source": "ArknightsGameData (한국 서버)"
+  },
+  "헬라그": {
+   "file": "arknights/char_188_helage.png",
+   "name": "헬라그",
    "source": "ArknightsGameData (한국 서버)"
   }
  },
@@ -906,7 +916,8 @@
    "아프리사": "2026-12-25T01:24:37.751Z",
    "페드로": "2026-12-25T01:24:37.751Z",
    "일반": "2026-12-27T16:16:50.750Z",
-   "UP": "2026-12-27T16:16:50.750Z"
+   "UP": "2026-12-27T16:16:50.750Z",
+   "단독": "2026-12-28T01:17:56.535Z"
   },
   "limbus": {
    "홍루": "2026-12-27T00:53:41.578Z",
