@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-30T01:55:37.745Z",
+  "updatedAt": "2026-12-30T17:10:01.702Z",
   "events": [
+    {
+      "id": "3816559aab52",
+      "game": "limbus",
+      "server": "kr",
+      "type": "event",
+      "title": "Season 8: PUNCTUM",
+      "description": "림버스 컴퍼니의 8번째 시즌 PUNCTUM 진행 기간입니다.",
+      "start": "2026-09-17T03:00:00.000Z",
+      "end": "2027-05-05T15:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "림버스 컴퍼니(림컴) 픽업·이벤트 일정 | 픽업캘린더",
+          "url": "https://www.pickupcal.com/games/limbus/"
+        }
+      ],
+      "firstSeen": "2026-12-30T17:02:57.886Z",
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 1,
+      "history": []
+    },
     {
       "id": "0ce40d1a53e3",
       "game": "genshin",
@@ -8676,8 +8702,8 @@
         }
       ],
       "firstSeen": "2026-11-21T16:49:03.496Z",
-      "lastSeen": "2026-12-22T02:41:04.183Z",
-      "seenCount": 41,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 42,
       "history": [
         {
           "at": "2026-11-25T04:13:00.420Z",
@@ -10425,8 +10451,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-28T20:03:13.057Z",
-      "seenCount": 48,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 49,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10513,8 +10539,8 @@
         "at": "2026-12-08T21:24:17.146Z"
       },
       "firstSeen": "2026-11-20T17:50:09.319Z",
-      "lastSeen": "2026-12-21T19:01:27.605Z",
-      "seenCount": 46,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 47,
       "history": [
         {
           "at": "2026-12-08T07:07:17.793Z",
@@ -10956,8 +10982,8 @@
       "game": "limbus",
       "server": "kr",
       "type": "event",
-      "title": "절차탁춘 BokGak 이벤트",
-      "description": "8.5장 절차탁춘 BokGak의 전투 스테이지, 거울 던전, 육성 및 업적으로 보상을 교환하는 이벤트입니다.",
+      "title": "8.5장 절차탁춘 BokGak 복각 이벤트",
+      "description": "전투 스테이지 및 거울 던전 등에서 이벤트 재화를 모아 다양한 보상으로 교환하는 8.5장 복각 이벤트입니다.",
       "start": "2026-12-10T03:00:00.000Z",
       "end": "2027-01-07T01:00:00.000Z",
       "allDay": false,
@@ -10977,8 +11003,8 @@
         }
       ],
       "firstSeen": "2026-12-22T16:49:56.013Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 6,
       "history": []
     },
     {
@@ -11238,8 +11264,8 @@
         }
       ],
       "firstSeen": "2026-12-12T11:08:17.310Z",
-      "lastSeen": "2026-12-24T16:32:00.997Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 7,
       "history": []
     },
     {
@@ -11564,8 +11590,8 @@
         }
       ],
       "firstSeen": "2026-12-04T10:39:44.731Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 22,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 23,
       "history": [
         {
           "at": "2026-12-06T02:21:14.553Z",
@@ -11925,8 +11951,8 @@
         }
       ],
       "firstSeen": "2026-11-17T03:55:27.871Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 124,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 126,
       "history": [
         {
           "at": "2026-12-13T01:13:03.678Z",
@@ -12160,6 +12186,38 @@
           "end": "2027-01-04T16:00:00.000Z"
         }
       ]
+    },
+    {
+      "id": "62bac708052c",
+      "game": "endfield",
+      "server": "kr",
+      "type": "event",
+      "title": "울프펄의 메시지 경품 이벤트",
+      "description": "로시의 새해 행운 메시지 GIF를 캡처해 공유하면 추첨을 통해 오로베릴을 지급합니다.",
+      "start": "2026-12-16T04:00:00.000Z",
+      "end": "2027-01-03T15:59:00.000Z",
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/endfield/"
+        }
+      ],
+      "rewards": [
+        {
+          "currency": "오로베릴",
+          "amount": 500
+        }
+      ],
+      "firstSeen": "2026-12-30T17:02:57.886Z",
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 1,
+      "history": []
     },
     {
       "id": "8b8550d08b2b",
@@ -13484,8 +13542,8 @@
         }
       ],
       "firstSeen": "2026-11-25T09:51:07.031Z",
-      "lastSeen": "2026-12-29T17:17:48.604Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-12-26T01:11:55.675Z",
@@ -13964,6 +14022,38 @@
       "history": []
     },
     {
+      "id": "f3659433986b",
+      "game": "genshin",
+      "server": "kr",
+      "type": "event",
+      "title": "지맥 제압전",
+      "description": "지맥 제압전 이벤트",
+      "start": "2026-12-22T16:00:00.000Z",
+      "end": "2027-01-26T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "얼음 여왕 ‘아나스타샤’ 마침내 합류… ‘원신’ 7.3 업데이트 핵심 정리 - 게임메카",
+          "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1786198"
+        }
+      ],
+      "rewards": [
+        {
+          "currency": "원석",
+          "amount": 450
+        }
+      ],
+      "firstSeen": "2026-12-30T17:02:57.886Z",
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "36306ef03d49",
       "game": "starrail",
       "server": "kr",
@@ -14202,8 +14292,8 @@
         "엘렌"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 30,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 31,
       "history": [
         {
           "at": "2026-12-19T14:59:57.751Z",
@@ -14276,8 +14366,8 @@
         "아스트라 야오"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 29,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 30,
       "history": [
         {
           "at": "2026-12-19T14:59:57.751Z",
@@ -14327,14 +14417,18 @@
         {
           "title": "팟벤 : 붕괴: 스타레일 | 4.8 「필름에서 온 여행객」 업데이트 ...",
           "url": "https://www.inven.co.kr/board/party/6553/793"
+        },
+        {
+          "title": "붕괴 스타레일, 이벤트 두 번 마치면 5성 한 명 무료 교환…1년이면 네 명 채운다 - 위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1185545"
         }
       ],
       "characters": [
         "로빈(서머레토)"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 28,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 30,
       "history": [
         {
           "at": "2026-12-19T14:59:57.751Z",
@@ -14348,12 +14442,12 @@
         }
       ],
       "aka": [
-        "로빈(서머레토) 워프 「서머 앙상블」",
-        "로빈 픽업: 서머레토",
         "로빈 복각 워프",
         "서머레토 픽업 워프",
         "로빈·서머레토 기원",
-        "로빈·서머레토 복각 픽업"
+        "로빈·서머레토 복각 픽업",
+        "로빈 픽업",
+        "서머레토 픽업"
       ]
     },
     {
@@ -14620,8 +14714,8 @@
       "game": "limbus",
       "server": "kr",
       "type": "banner",
-      "title": "오트쿠튀르:: 르누아르 B2F 염색실 이스마엘 / 특별 편성 : 크리스마스의 노동 돈키호테 픽업",
-      "description": "시즌 8 신규 3성 이스마엘 인격과 HE 돈키호테 E.G.O 특정 추출입니다.",
+      "title": "신규 특정 추출 - 이스마엘 & 돈키호테",
+      "description": "시즌 8 신규 3성 '오트쿠튀르:: 르누아르 B2F 염색실 이스마엘' 인격과 HE '특별 편성 : 크리스마스의 노동 돈키호테' E.G.O 특정 추출 배너입니다.",
       "start": "2026-12-24T03:00:00.000Z",
       "end": "2027-01-07T01:00:00.000Z",
       "allDay": false,
@@ -14641,8 +14735,8 @@
         "돈키호테"
       ],
       "firstSeen": "2026-12-19T00:30:54.488Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 27,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 28,
       "history": [],
       "aka": [
         "오트쿠튀르:: 르누아르 B2F 염색실 이스마엘 픽업",
@@ -14655,8 +14749,8 @@
       "game": "limbus",
       "server": "kr",
       "type": "banner",
-      "title": "특정 추출 [오티스]",
-      "description": "차원찢개 오티스, 홀리데이 오티스, 공즉시색 오티스 등 오티스의 인격과 E.G.O 등장 확률이 상승합니다.",
+      "title": "특정 추출 - 오티스",
+      "description": "차원찢개, 홀리데이, 공즉시색 등 오티스의 인격 및 E.G.O 등장 확률이 상승하는 픽업 배너입니다.",
       "start": "2026-12-24T03:00:00.000Z",
       "end": "2027-01-07T01:00:00.000Z",
       "allDay": false,
@@ -14675,8 +14769,8 @@
         "오티스"
       ],
       "firstSeen": "2026-12-21T19:01:27.605Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 17,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 18,
       "history": [],
       "aka": [
         "오티스 특정 추출"
@@ -14751,8 +14845,8 @@
       "game": "limbus",
       "server": "kr",
       "type": "banner",
-      "title": "특정 추출 [검지]",
-      "description": "거미집 검지 아비 이상, 검지 대행자 - 개화 E.G.O::대행 돈키호테, 검지 수행자: 【쪽지】 파우스트의 등장 확률이 상승합니다.",
+      "title": "특정 추출 - 검지 (이상, 돈키호테, 파우스트)",
+      "description": "거미집 검지 아비 이상, 검지 대행자 돈키호테, 검지 수행자 파우스트의 등장 확률이 상승하는 특정 추출 배너입니다.",
       "start": "2026-12-24T03:00:00.000Z",
       "end": "2027-01-07T01:00:00.000Z",
       "allDay": false,
@@ -14773,8 +14867,8 @@
         "파우스트"
       ],
       "firstSeen": "2026-12-28T20:03:13.057Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -14783,7 +14877,7 @@
       "server": "kr",
       "type": "event",
       "title": "크리스마스 기념 출석 이벤트",
-      "description": "매일 출석을 통해 보상을 획득하며 7일차 UI 스킨, 14일차 오티스 외형 투영을 지급합니다.",
+      "description": "매일 로그인하여 UI 스킨과 오티스 외형 투영 등 출석 보상을 획득하는 이벤트입니다.",
       "start": "2026-12-24T03:00:00.000Z",
       "end": "2027-01-20T21:00:00.000Z",
       "allDay": false,
@@ -14799,8 +14893,8 @@
         }
       ],
       "firstSeen": "2026-12-28T20:03:13.057Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -14970,11 +15064,11 @@
       "game": "arknights",
       "server": "kr",
       "type": "event",
-      "title": "나만의 랭크우드 스튜디오 꾸미기 이벤트",
-      "description": "랭크우드 스튜디오 테마 가구 배치 인증 이벤트입니다.",
+      "title": "나만의 랭크우드 스튜디오 꾸미기",
+      "description": "랭크우드 스튜디오 테마 가구를 배치하고 인증하는 이벤트입니다.",
       "start": "2026-12-25T15:00:00.000Z",
-      "end": "2027-01-09T14:59:00.000Z",
-      "allDay": false,
+      "end": "2027-01-09T15:00:00.000Z",
+      "allDay": true,
       "confidence": 0.95,
       "status": "confirmed",
       "basis": "official",
@@ -14991,13 +15085,18 @@
         }
       ],
       "firstSeen": "2026-12-26T15:43:26.565Z",
-      "lastSeen": "2026-12-27T16:13:59.644Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 4,
       "history": [
         {
           "at": "2026-12-27T00:50:49.096Z",
           "start": "2026-12-25T15:00:00.000Z",
           "end": "2027-01-09T15:00:00.000Z"
+        },
+        {
+          "at": "2026-12-30T17:02:57.886Z",
+          "start": "2026-12-25T15:00:00.000Z",
+          "end": "2027-01-09T14:59:00.000Z"
         }
       ]
     },
@@ -15009,8 +15108,8 @@
       "title": "명일방주 BINGO 이벤트 '붉게 물든 벨벳' 편",
       "description": "빙고 임무를 완성하고 인증하는 이벤트입니다.",
       "start": "2026-12-25T15:00:00.000Z",
-      "end": "2027-01-09T14:59:00.000Z",
-      "allDay": false,
+      "end": "2027-01-09T15:00:00.000Z",
+      "allDay": true,
       "confidence": 0.95,
       "status": "confirmed",
       "basis": "official",
@@ -15023,13 +15122,18 @@
         }
       ],
       "firstSeen": "2026-12-26T15:43:26.565Z",
-      "lastSeen": "2026-12-27T16:13:59.644Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 4,
       "history": [
         {
           "at": "2026-12-27T00:50:49.096Z",
           "start": "2026-12-25T15:00:00.000Z",
           "end": "2027-01-09T15:00:00.000Z"
+        },
+        {
+          "at": "2026-12-30T17:02:57.886Z",
+          "start": "2026-12-25T15:00:00.000Z",
+          "end": "2027-01-09T14:59:00.000Z"
         }
       ]
     },
@@ -15089,8 +15193,8 @@
         "티피"
       ],
       "firstSeen": "2026-12-25T16:37:17.783Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 10,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 11,
       "history": [],
       "aka": [
         "재개방 이벤트 헤드헌팅 - 내려지지 않는 막",
@@ -15229,11 +15333,15 @@
         {
           "title": "원신 픽업·이벤트 일정 | 픽업캘린더",
           "url": "https://www.pickupcal.com/games/genshin/"
+        },
+        {
+          "title": "얼음 여왕 ‘아나스타샤’ 마침내 합류… ‘원신’ 7.3 업데이트 핵심 정리 - 게임메카",
+          "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1786198"
         }
       ],
       "firstSeen": "2026-12-30T01:52:52.345Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -15284,8 +15392,8 @@
         }
       ],
       "firstSeen": "2026-12-29T17:17:48.604Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -15410,8 +15518,8 @@
         "프틸롭시스"
       ],
       "firstSeen": "2026-12-28T01:06:52.133Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 5,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 6,
       "history": [
         {
           "at": "2026-12-28T20:03:13.057Z",
@@ -15763,7 +15871,7 @@
       "server": "kr",
       "type": "maintenance",
       "title": "2026년 12월 31일 정기 업데이트 및 점검",
-      "description": "상영관 도감 열람과 도상구축 E.G.O 자동 사용 기능을 추가합니다.",
+      "description": "상영관 도감 열람 및 도상구축 E.G.O 자동 사용 기능 추가 정기 점검입니다. 점검 완료 후 우편으로 광기 300개가 보상 지급됩니다.",
       "start": "2026-12-31T01:00:00.000Z",
       "end": "2026-12-31T03:00:00.000Z",
       "allDay": false,
@@ -15785,8 +15893,8 @@
         }
       ],
       "firstSeen": "2026-12-28T20:03:13.057Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -15834,6 +15942,10 @@
         {
           "title": "원신 픽업·이벤트 일정 | 픽업캘린더",
           "url": "https://www.pickupcal.com/games/genshin/"
+        },
+        {
+          "title": "원신 7.3 '그녀가 사랑한 세상' 천리와의 최종 결전, 얼음 여왕 아나 - 디스이즈게임",
+          "url": "https://www.thisisgame.com/community/32/posts/402465"
         }
       ],
       "rewards": [
@@ -15843,8 +15955,40 @@
         }
       ],
       "firstSeen": "2026-12-29T17:17:48.604Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 3,
+      "history": []
+    },
+    {
+      "id": "44a4560df2c0",
+      "game": "endfield",
+      "server": "kr",
+      "type": "event",
+      "title": "창백의 이상 현상 출석 체크",
+      "description": "3일 출석 체크를 통해 헤드헌팅 허가증과 오로베릴을 획득할 수 있습니다.",
+      "start": "2026-12-31T04:00:00.000Z",
+      "end": "2027-01-06T15:00:00.000Z",
+      "allDay": false,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/endfield/"
+        }
+      ],
+      "rewards": [
+        {
+          "currency": "오로베릴",
+          "amount": 500
+        }
+      ],
+      "firstSeen": "2026-12-30T17:02:57.886Z",
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -15896,17 +16040,22 @@
         {
           "title": "'니케' 근본 '도로시'의 귀환, 신년 방송 총정리 - 게임플",
           "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217377"
+        },
+        {
+          "title": "마침내 방주로 돌아온 갓데스! '승리의 여신: 니케', 도로시: 갓데스와 'FAIRY TALE’S END' 발표 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNTNlOHdFUFk1bWMyLVZkeDBpQ19FTVZXdks5cWhHakpnUTJ4aXUtZTlBbXBkbENPZ2dXcmpKSm5GcTNqRnVBcE11dlhUcjVPUFVGWE9oTnVOWXFJSHFkZmRGMXh1YXo2VlE?oc=5"
         }
       ],
       "characters": [
         "도로시"
       ],
       "firstSeen": "2026-12-27T16:13:59.644Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 6,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 7,
       "history": [],
       "aka": [
-        "도로시(갓데스) 픽업 모집"
+        "도로시(갓데스) 픽업 모집",
+        "도로시: 갓데스 픽업"
       ]
     },
     {
@@ -15965,6 +16114,32 @@
       "firstSeen": "2026-12-29T17:17:48.604Z",
       "lastSeen": "2026-12-30T01:52:52.345Z",
       "seenCount": 2,
+      "history": []
+    },
+    {
+      "id": "35272a30a285",
+      "game": "nikke",
+      "server": "kr",
+      "type": "update",
+      "title": "2027년 신년 대형 업데이트",
+      "description": "1부 에필로그 스토리와 신규 캐릭터가 포함된 2027년 첫 대형 업데이트입니다.",
+      "start": "2026-12-31T15:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "'1부 에필로그·신규 캐릭터로 흥행 가속'...'니케' 새해 첫날 대형 이벤트 전개 - 테크M",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95U0FibkJBRGF3VzdaTkl2VldTRF84V1VzR05sSnFmTVhLa2szN3VuNWI1X2VSdnN0enpWUlg0WjV3SFUwaUFDZnE1OTVhTV81SFZLSWNZVzUyRHZ0ZU5oallQR3RsZ9IBakFVX3lxTE1oMVlYdjYzUDhGYzYzQVJpWFdjSDNoN3kyS0xWWS14cE9RNXNSaXNTWlVmVGozQnNHZ195RXR2RVhsOUZ2Zmw2ang5bkJPbTdqWFY1WWZqeXEtZi1mcGR4LURKMU13N1JWanc?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-30T17:02:57.886Z",
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 1,
       "history": []
     },
     {
@@ -16365,7 +16540,7 @@
       "server": "kr",
       "type": "banner",
       "title": "로도스 아일랜드의 혈통 - 와파린 픽업",
-      "description": "와파린 픽업 배너가 진행됩니다.",
+      "description": "와파린의 획득 확률이 증가하는 신규 픽업입니다.",
       "start": "2027-01-06T15:00:00.000Z",
       "end": "2027-01-28T03:59:00.000Z",
       "allDay": false,
@@ -16384,8 +16559,8 @@
         "와파린"
       ],
       "firstSeen": "2026-12-29T17:17:48.604Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 3,
       "history": []
     },
     {
@@ -16393,11 +16568,11 @@
       "game": "endfield",
       "server": "kr",
       "type": "update",
-      "title": "창백의 종말 업데이트",
+      "title": "창백의 종말 대규모 업데이트",
       "description": "1주년을 맞이하여 진행되는 대규모 업데이트입니다.",
-      "start": "2027-01-06T16:00:00.000Z",
+      "start": "2027-01-06T15:00:00.000Z",
       "end": null,
-      "allDay": true,
+      "allDay": false,
       "confidence": 0.9,
       "status": "unverified",
       "basis": "official",
@@ -16410,17 +16585,23 @@
         }
       ],
       "firstSeen": "2026-12-30T01:52:52.345Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 1,
-      "history": []
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 2,
+      "history": [
+        {
+          "at": "2026-12-30T17:02:57.886Z",
+          "start": "2027-01-06T16:00:00.000Z",
+          "end": null
+        }
+      ]
     },
     {
       "id": "3285aeb0da05",
       "game": "limbus",
       "server": "kr",
-      "type": "update",
+      "type": "event",
       "title": "Chapter 10.5 - Raindrops Keep Falling on My Head",
-      "description": "신규 스토리 챕터 10.5 업데이트입니다.",
+      "description": "림버스 컴퍼니 10.5장 신규 스토리 이벤트입니다.",
       "start": "2027-01-07T03:00:00.000Z",
       "end": "2027-02-04T01:00:00.000Z",
       "allDay": false,
@@ -16436,8 +16617,8 @@
         }
       ],
       "firstSeen": "2026-12-28T20:03:13.057Z",
-      "lastSeen": "2026-12-29T17:17:48.604Z",
-      "seenCount": 3,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 4,
       "history": []
     },
     {
@@ -16459,6 +16640,10 @@
         {
           "title": "원신 픽업·이벤트 일정 | 픽업캘린더",
           "url": "https://www.pickupcal.com/games/genshin/"
+        },
+        {
+          "title": "얼음 여왕 ‘아나스타샤’ 마침내 합류… ‘원신’ 7.3 업데이트 핵심 정리 - 게임메카",
+          "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1786198"
         }
       ],
       "rewards": [
@@ -16468,8 +16653,8 @@
         }
       ],
       "firstSeen": "2026-12-30T01:52:52.345Z",
-      "lastSeen": "2026-12-30T01:52:52.345Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -16740,6 +16925,32 @@
       "history": []
     },
     {
+      "id": "d29ef1f1b52c",
+      "game": "genshin",
+      "server": "kr",
+      "type": "event",
+      "title": "축성의 격류",
+      "description": "축성의 격류 이벤트",
+      "start": "2027-01-17T16:00:00.000Z",
+      "end": "2027-01-25T16:00:00.000Z",
+      "allDay": true,
+      "confidence": 0.95,
+      "status": "unverified",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "얼음 여왕 ‘아나스타샤’ 마침내 합류… ‘원신’ 7.3 업데이트 핵심 정리 - 게임메카",
+          "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1786198"
+        }
+      ],
+      "firstSeen": "2026-12-30T17:02:57.886Z",
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "9a7e70433e8f",
       "game": "starrail",
       "server": "kr",
@@ -16773,7 +16984,7 @@
       "title": "우마무스메 서울 공연",
       "description": "2027년 3월 한국 서울에서 개최 예정인 우마무스메 오프라인 공연입니다.",
       "start": "2027-02-28T15:00:00.000Z",
-      "end": null,
+      "end": "2027-03-31T15:00:00.000Z",
       "allDay": true,
       "confidence": 0.85,
       "status": "confirmed",
@@ -16792,11 +17003,15 @@
         {
           "title": "우마무스메 서울 공연, 2027년 3월 개최",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RLTZnRkVuUDYyNnVtOFV4NXdFeTVFY0NCaDBWSnN3VHdBUWN5S19uMHp3ODJmSHVGMi1HNFF5MDk5UXk5MHdwVkdlVHhRZlNnMXZDX3Y0aW1QcjBGZWpkYjhxbGZaSnMyTnc?oc=5"
+        },
+        {
+          "title": "우마무스메 서울 공연, 2027년 3월 개최",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2N0RBSThSQlBTQkk2QW5yaHNRc3hpUGVSUTg5Y1VyUmh5SXFNaFk2bU96VTNLTEFDYW5TSTZHbG00bzFEZDBaOUo3TmRla2M5S2VsV3ZtSm1ERmlqOWc?oc=5"
         }
       ],
       "firstSeen": "2026-12-22T16:49:56.013Z",
-      "lastSeen": "2026-12-24T16:32:00.997Z",
-      "seenCount": 2,
+      "lastSeen": "2026-12-30T17:02:57.886Z",
+      "seenCount": 3,
       "history": []
     }
   ]
