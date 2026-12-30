@@ -1,18 +1,18 @@
 {
-  "startedAt": "2026-12-29T17:17:48.604Z",
+  "startedAt": "2026-12-30T01:52:52.345Z",
   "model": "gemini:gemini-3.1-flash-lite-preview",
   "runs": [
     {
       "game": "genshin",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
+      "found": 9,
+      "accepted": 9,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 14,
+            "results": 12,
             "errors": []
           },
           "bing": {
@@ -26,31 +26,33 @@
             "errors": []
           }
         },
-        "pagesFetched": 3,
-        "pageErrors": 3,
-        "irrelevant": 20,
+        "pagesFetched": 2,
+        "pageErrors": 4,
+        "irrelevant": 11,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 3
+        "pages": 2
       }
     },
     {
       "game": "starrail",
       "server": "kr",
-      "found": 12,
-      "accepted": 12,
+      "found": 4,
+      "accepted": 4,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 2,
-            "results": 17,
-            "errors": []
+            "ok": 1,
+            "results": 11,
+            "errors": [
+              "스타레일 워프 픽업 일정: HTTP 429"
+            ]
           },
           "bing": {
             "ok": 2,
-            "results": 9,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -59,13 +61,13 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 18,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 4,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     },
     {
@@ -104,8 +106,8 @@
     {
       "game": "bluearchive",
       "server": "kr",
-      "found": 10,
-      "accepted": 10,
+      "found": 11,
+      "accepted": 11,
       "rejected": [],
       "search": {
         "providers": {
@@ -116,7 +118,7 @@
           },
           "bing": {
             "ok": 3,
-            "results": 25,
+            "results": 17,
             "errors": []
           },
           "duckduckgo": {
@@ -125,31 +127,31 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 20,
+        "pagesFetched": 5,
+        "pageErrors": 1,
+        "irrelevant": 28,
         "newsResolved": 6,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     },
     {
       "game": "nikke",
       "server": "kr",
-      "found": 6,
-      "accepted": 6,
+      "found": 5,
+      "accepted": 5,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
             "ok": 2,
-            "results": 21,
+            "results": 20,
             "errors": []
           },
           "bing": {
             "ok": 2,
-            "results": 19,
+            "results": 20,
             "errors": []
           },
           "duckduckgo": {
@@ -160,8 +162,8 @@
         },
         "pagesFetched": 5,
         "pageErrors": 1,
-        "irrelevant": 3,
-        "newsResolved": 0,
+        "irrelevant": 4,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
         "pages": 5
@@ -170,31 +172,33 @@
     {
       "game": "umamusume",
       "server": "kr",
-      "found": 4,
-      "accepted": 4,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
           "googleNews": {
-            "ok": 3,
-            "results": 8,
-            "errors": []
+            "ok": 2,
+            "results": 7,
+            "errors": [
+              "우마무스메 한섭 미래시 픽업: HTTP 429"
+            ]
           },
           "bing": {
             "ok": 3,
-            "results": 8,
+            "results": 17,
             "errors": []
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 25,
+            "results": 26,
             "errors": []
           }
         },
         "pagesFetched": 4,
         "pageErrors": 2,
         "irrelevant": 18,
-        "newsResolved": 0,
+        "newsResolved": 6,
         "official": 0,
         "results": 25,
         "pages": 4
@@ -229,15 +233,15 @@
         "irrelevant": 2,
         "newsResolved": 0,
         "official": 15,
-        "results": 20,
+        "results": 19,
         "pages": 18
       }
     },
     {
       "game": "endfield",
       "server": "kr",
-      "found": 5,
-      "accepted": 5,
+      "found": 3,
+      "accepted": 3,
       "rejected": [],
       "search": {
         "providers": {
@@ -257,20 +261,20 @@
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
+        "pagesFetched": 5,
+        "pageErrors": 1,
         "irrelevant": 12,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 5
       }
     },
     {
       "game": "wuwa",
       "server": "kr",
-      "found": 9,
-      "accepted": 9,
+      "found": 7,
+      "accepted": 7,
       "rejected": [],
       "search": {
         "providers": {
@@ -286,24 +290,24 @@
           },
           "duckduckgo": {
             "ok": 2,
-            "results": 20,
+            "results": 19,
             "errors": []
           }
         },
-        "pagesFetched": 4,
-        "pageErrors": 2,
-        "irrelevant": 6,
+        "pagesFetched": 3,
+        "pageErrors": 3,
+        "irrelevant": 7,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
-        "pages": 4
+        "pages": 3
       }
     },
     {
       "game": "limbus",
       "server": "kr",
-      "found": 7,
-      "accepted": 7,
+      "found": 6,
+      "accepted": 6,
       "rejected": [],
       "search": {
         "providers": {
@@ -314,18 +318,18 @@
           },
           "bing": {
             "ok": 3,
-            "results": 29,
+            "results": 28,
             "errors": []
           },
           "duckduckgo": {
             "ok": 3,
-            "results": 28,
+            "results": 29,
             "errors": []
           }
         },
         "pagesFetched": 6,
         "pageErrors": 0,
-        "irrelevant": 8,
+        "irrelevant": 7,
         "newsResolved": 0,
         "official": 0,
         "results": 25,
@@ -339,7 +343,8 @@
       "gallery": "projectmx",
       "searched": [
         "안나",
-        "에리나"
+        "에리나",
+        "예상"
       ],
       "posts": 0,
       "attached": 0,
@@ -372,15 +377,15 @@
       ]
     }
   ],
-  "apiCalls": 13,
+  "apiCalls": 10,
   "modelNotes": [
     "후보 모델: gemini-3.1-flash-lite-preview, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ],
   "quotaStop": null,
   "stats": {
-    "added": 15,
+    "added": 5,
     "updated": 20,
-    "unchanged": 33
+    "unchanged": 32
   },
-  "finishedAt": "2026-12-29T17:22:34.902Z"
+  "finishedAt": "2026-12-30T01:55:37.745Z"
 }
