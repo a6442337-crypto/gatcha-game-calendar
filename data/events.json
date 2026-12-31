@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:53:07.310Z",
+  "updatedAt": "2026-12-31T17:28:41.202Z",
   "events": [
     {
       "id": "3816559aab52",
@@ -9280,8 +9280,8 @@
         }
       ],
       "firstSeen": "2026-11-30T22:39:13.283Z",
-      "lastSeen": "2026-12-29T17:17:48.604Z",
-      "seenCount": 28,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 29,
       "history": []
     },
     {
@@ -10390,6 +10390,32 @@
       "history": []
     },
     {
+      "id": "83b995e156de",
+      "game": "zzz",
+      "server": "kr",
+      "type": "update",
+      "title": "3.4 버전 업데이트",
+      "description": "젠레스 존 제로 3.4 버전이 12월 8일에 업데이트됩니다.",
+      "start": "2026-12-07T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "젠레스 존 제로 3.4 업데이트, S급 로빈 무료 지급…선브링어 운용 및 추천 조합은?",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbkJmNWI0N2x2R1hyTnUxcmNKYVV6X3NJNmEzNWp5NTgyOEVia0p4X0pSbUg1YnRHMUlMSUwzTC1nX3JHaWdKS0dUdDl4eHpSVk5rakVPa3VGbUxDbmtQa1pn?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "087b6a465aa2",
       "game": "bluearchive",
       "server": "kr",
@@ -11169,11 +11195,15 @@
         {
           "title": "「단청도」 버전 업데이트 설명 | 명일방주: 엔드필드",
           "url": "https://endfield.gryphline.com/ko-kr/news/9560"
+        },
+        {
+          "title": "그리프라인, '명일방주: 엔드필드' 1주년 페스티벌 개최한다",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BMWZNSFRoTG1LQjRSRUo1TEpqSmlPQ2hPRGpLN3gtcEhOam4yQ0JsTF9XalZNRml6ZDFfaUlGT1cwYVhCWDhQcXJfM3dUTFNJdEo2U0lEaTVISkxyNWZDRmJTSXRiRW5u?oc=5"
         }
       ],
       "firstSeen": "2026-12-31T01:43:11.679Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 1,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 2,
       "history": []
     },
     {
@@ -11911,8 +11941,8 @@
         }
       ],
       "firstSeen": "2026-11-25T06:22:24.261Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 33,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 34,
       "history": [
         {
           "at": "2026-12-07T22:55:42.067Z",
@@ -13161,6 +13191,40 @@
       "history": []
     },
     {
+      "id": "1c412aaf47e5",
+      "game": "zzz",
+      "server": "kr",
+      "type": "banner",
+      "title": "엘렌·아스트라 야오 콜라보 배너",
+      "description": "엘렌과 아스트라 야오가 등장하는 콜라보 배너가 12월 21일부터 진행됩니다.",
+      "start": "2026-12-20T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "confirmed",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "〈젠레스 존 제로〉 공식 홈페이지 - HoYoverse",
+          "url": "https://zenless.hoyoverse.com/ko-kr/main"
+        },
+        {
+          "title": "2.5 버전 기간 한정 특가 이벤트 및 「상점」 업데이트 일람",
+          "url": "https://zenless.hoyoverse.com/ko-kr/news/161722"
+        }
+      ],
+      "characters": [
+        "엘렌",
+        "아스트라 야오"
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "dc0742a28207",
       "game": "bluearchive",
       "server": "kr",
@@ -13588,6 +13652,32 @@
       ]
     },
     {
+      "id": "9bf69a0431ac",
+      "game": "endfield",
+      "server": "kr",
+      "type": "update",
+      "title": "엔드필드 2.0 버전 업데이트",
+      "description": "2026년 12월 22일에 엔드필드 2.0 버전이 출시되었습니다.",
+      "start": "2026-12-21T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "‘명일방주: 엔드필드’ 2.0, 전작과의 연결로 지평선 넓힌다",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pMWJZNkZPS2NJRF9yUXpLSzducmlseFZtdVduSzNVbHVpZDhIRHAzalUyRm53S3hYSGxxRjFoNHJuMHBQWVZqQUY4SF85M01CVG14T0FXR1jSAVtBVV95cUxNY2tkSUxPZTZBNnRmREdKSVZYajFPWHp1YnM2aVI0QWNlekFzRDdvSnpjMHZGTWF3WTNsZFRpa2FGYTRodDFwclppV0Q1WENVYzE3RHR2YW9YS3FR?oc=5"
+        }
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "d07cc345084f",
       "game": "bluearchive",
       "server": "kr",
@@ -13997,8 +14087,8 @@
       "game": "zzz",
       "server": "kr",
       "type": "event",
-      "title": "붕괴: 스타레일 콜라보 적용",
-      "description": "2026년 12월 23일에 젠레스 존 제로에 붕괴: 스타레일 4.8 업데이트와 연동된 콜라보가 적용됩니다.",
+      "title": "12월 23일 ‘붕괴: 스타레일’ 콜라보 이벤트",
+      "description": "붕괴: 스타레일 4.8 업데이트와 맞물려 젠레스 존 제로와 콜라보 이벤트가 12월 23일에 진행됩니다.",
       "start": "2026-12-22T16:00:00.000Z",
       "end": null,
       "allDay": true,
@@ -14019,41 +14109,19 @@
         {
           "title": "3.3 버전 「다시 하늘을 향해」 업데이트 공지 |〈젠레스 존 제로 ...",
           "url": "https://zenless.hoyoverse.com/ko-kr/news/166963"
-        }
-      ],
-      "firstSeen": "2026-12-14T09:31:18.272Z",
-      "lastSeen": "2026-12-18T00:36:32.536Z",
-      "seenCount": 2,
-      "history": []
-    },
-    {
-      "id": "7672494fa3df",
-      "game": "zzz",
-      "server": "kr",
-      "type": "event",
-      "title": "12월 23일 ‘붕괴: 스타레일’ 콜라보 이벤트",
-      "description": "12월 23일에 붕괴: 스타레일과의 콜라보 이벤트가 진행되어 특별 보상과 신규 콘텐츠가 제공됩니다.",
-      "start": "2026-12-22T16:00:00.000Z",
-      "end": null,
-      "allDay": true,
-      "confidence": 0.7,
-      "status": "confirmed",
-      "basis": "community",
-      "major": true,
-      "rerun": false,
-      "sources": [
+        },
+        {
+          "title": "2.5 버전 기간 한정 특가 이벤트 및 「상점」 업데이트 일람",
+          "url": "https://zenless.hoyoverse.com/ko-kr/news/161722"
+        },
         {
           "title": "‘젠레스 존 제로’ 3.4 버전 ‘긴 나날의 끝자락’, 12월 2일 업데이트 - www.hoyoverse.com",
           "url": "https://www.hoyoverse.com/ko-kr/news/167445"
-        },
-        {
-          "title": "〈젠레스 존 제로〉 공식 홈페이지 - HoYoverse",
-          "url": "https://zenless.hoyoverse.com/ko-kr/main"
         }
       ],
-      "firstSeen": "2026-12-15T06:42:30.269Z",
-      "lastSeen": "2026-12-15T06:42:30.269Z",
-      "seenCount": 1,
+      "firstSeen": "2026-12-14T09:31:18.272Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 4,
       "history": []
     },
     {
@@ -14345,8 +14413,8 @@
         "엘렌"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 32,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 33,
       "history": [
         {
           "at": "2026-12-19T14:59:57.751Z",
@@ -14363,7 +14431,8 @@
         "엘렌·아스트라 야오 기원",
         "엘렌 워프",
         "엘렌 픽업 워프",
-        "엘렌 기원"
+        "엘렌 기원",
+        "심해, 방해 금지 – 엘렌"
       ]
     },
     {
@@ -14419,8 +14488,8 @@
         "아스트라 야오"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-12-19T14:59:57.751Z",
@@ -14436,7 +14505,8 @@
       "aka": [
         "아스트라 야오 워프",
         "아스트라 야오 픽업 워프",
-        "아스트라 야오 기원"
+        "아스트라 야오 기원",
+        "피어나는 찬란한 빛 – 아스트라 야오"
       ]
     },
     {
@@ -14484,8 +14554,8 @@
         "로빈·서머레토"
       ],
       "firstSeen": "2026-12-13T09:06:54.965Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 31,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 32,
       "history": [
         {
           "at": "2026-12-19T14:59:57.751Z",
@@ -14499,12 +14569,12 @@
         }
       ],
       "aka": [
-        "서머레토 픽업 워프",
         "로빈·서머레토 기원",
         "로빈·서머레토 복각 픽업",
         "로빈 픽업",
         "서머레토 픽업",
-        "로빈·서머레토 픽업 (서머 앙상블)"
+        "로빈·서머레토 픽업 (서머 앙상블)",
+        "서머 앙상블 – 로빈·서머레토"
       ]
     },
     {
@@ -15055,6 +15125,32 @@
       "history": []
     },
     {
+      "id": "d570865206c9",
+      "game": "zzz",
+      "server": "kr",
+      "type": "update",
+      "title": "2주년 기념 업데이트",
+      "description": "젠레스 존 제로 2주년을 맞아 한정 S급 에이전트와 전용 W-엔진이 무료로 제공됩니다.",
+      "start": "2026-12-24T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "‘젠레스 존 제로’ 2주년 업데이트 온다…한정 S급 에이전트·전용 W-엔진 무료",
+          "url": "https://www.newstap.co.kr/news/articleView.html?idxno=330591"
+        }
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
       "id": "db3aefa0a37e",
       "game": "bluearchive",
       "server": "kr",
@@ -15466,8 +15562,8 @@
         }
       ],
       "firstSeen": "2026-12-29T17:17:48.604Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 4,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 5,
       "history": []
     },
     {
@@ -15847,6 +15943,62 @@
           "end": "2026-12-29T13:30:00.000Z"
         }
       ]
+    },
+    {
+      "id": "38dae1e6b3f0",
+      "game": "endfield",
+      "server": "kr",
+      "type": "event",
+      "title": "1주년 확장",
+      "description": "1주년 확장 콘텐츠가 12월 30일부터 시작되어 백악주와 로도스 아일랜드가 본함에 합류합니다.",
+      "start": "2026-12-29T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "confirmed",
+      "basis": "community",
+      "major": true,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "",
+          "url": "https://www.pickupcal.com/games/endfield/"
+        },
+        {
+          "title": "명일방주: 엔드필드 - 변경을 넘어 최전방으로",
+          "url": "https://endfield.gryphline.com/ko-kr/news"
+        }
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "87fef2ee95dd",
+      "game": "zzz",
+      "server": "kr",
+      "type": "update",
+      "title": "3.5 버전 업데이트 및 세실리아·휴기 배너",
+      "description": "3.5 버전이 12월 30일에 출시되며, 세실리아와 휴기 캐릭터가 포함된 배너가 동시에 진행됩니다.",
+      "start": "2026-12-29T16:00:00.000Z",
+      "end": null,
+      "allDay": true,
+      "confidence": 0.7,
+      "status": "unverified",
+      "basis": "community",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "젠존제 3.5 버전, ‘세실리아·휴기’ 출시하고 66억 폴리크롬 쏜다",
+          "url": "http://www.newstoon.co.kr/news/articleView.html?idxno=82407"
+        }
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 1,
+      "history": []
     },
     {
       "id": "55f235cbff3b",
@@ -16258,6 +16410,32 @@
       ],
       "firstSeen": "2026-11-25T05:55:42.720Z",
       "lastSeen": "2026-11-25T05:55:42.720Z",
+      "seenCount": 1,
+      "history": []
+    },
+    {
+      "id": "23392de0122a",
+      "game": "arknights",
+      "server": "kr",
+      "type": "event",
+      "title": "일반 헤드헌팅 확률 UP 이벤트",
+      "description": "2027년 1월 1일 04:00부터 시작되는 일반 헤드헌팅 확률 상승 이벤트입니다.",
+      "start": "2026-12-31T19:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "confidence": 0.9,
+      "status": "confirmed",
+      "basis": "official",
+      "major": false,
+      "rerun": false,
+      "sources": [
+        {
+          "title": "일반 헤드헌팅 확률 UP 이벤트 안내",
+          "url": "https://cafe.naver.com/arknightskor/1252099"
+        }
+      ],
+      "firstSeen": "2026-12-31T17:14:41.591Z",
+      "lastSeen": "2026-12-31T17:14:41.591Z",
       "seenCount": 1,
       "history": []
     },
@@ -17019,12 +17197,13 @@
         "어벤츄린·웨이브"
       ],
       "firstSeen": "2026-12-24T16:32:00.997Z",
-      "lastSeen": "2026-12-31T01:43:11.679Z",
-      "seenCount": 11,
+      "lastSeen": "2026-12-31T17:14:41.591Z",
+      "seenCount": 12,
       "history": [],
       "aka": [
         "어벤츄린·웨이브 기원",
-        "어벤츄린·웨이브 복각 픽업"
+        "어벤츄린·웨이브 복각 픽업",
+        "넘실대는 금빛 파도 – 어벤츄린·웨이브"
       ]
     },
     {
